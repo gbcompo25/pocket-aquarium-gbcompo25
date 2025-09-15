@@ -1,0 +1,197 @@
+{
+  "_resourceType": "scene",
+  "id": "e77c6e33-6f88-4962-bbf8-807d2c182109",
+  "_index": 18,
+  "type": "TOPDOWN",
+  "name": "Reef Tank/Minigames/Angelfish Vengeance/V3/Cutscene",
+  "symbol": "scene_25",
+  "labelColor": "blue",
+  "x": 1704,
+  "y": 1568,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "b86fa479-8b78-4905-ab1b-58457064d1eb",
+  "tilesetId": "",
+  "paletteIds": [
+    "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+    "19fd40d0-a7f4-475d-92b9-b5e309cee87d",
+    "84f17bf8-2b58-4fd4-948c-de95b68f1ae4"
+  ],
+  "spritePaletteIds": [
+    "8abc5a63-e06b-43a4-9438-79ae8bde3e7f",
+    "",
+    "",
+    "",
+    "5252982c-aec2-472a-860c-9d352d41c58b"
+  ],
+  "autoFadeSpeed": 1,
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "8a8d7131-5400-4b47-b554-257e7653b32e",
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "52fbf1b8-9896-4a7d-90a6-351696838e07"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+        "__collapse": true
+      },
+      "id": "8f701b85-f483-461c-a416-1ffd6ad46029"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "a4013caf-3795-4ec8-93b6-0f1419fc49f5",
+        "x": {
+          "type": "number",
+          "value": 7
+        },
+        "y": {
+          "type": "number",
+          "value": 8
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": true
+      },
+      "id": "fc590b54-87f3-44a4-a307-b9a449f16e44"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "1912b6f7-0fc4-4dae-bd08-9125bc168efe",
+        "spriteStateId": "AF Vengeance - Takeoff!",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "5298a73e-d8f4-430b-853e-bf5d9f0292f6"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "a4013caf-3795-4ec8-93b6-0f1419fc49f5",
+        "__collapse": true
+      },
+      "id": "fc7f340e-feb6-459d-a6f1-c460b98c2201"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "f1558989-b11e-4a1c-820e-30d6b72b9b4d",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 50,
+        "duration": 1,
+        "wait": false,
+        "effect": 0,
+        "__collapse": false
+      },
+      "id": "e869e3c8-27ef-4df2-8979-b0675ceb005f"
+    },
+    {
+      "command": "EVENT_CAMERA_SHAKE",
+      "args": {
+        "time": 1,
+        "frames": 30,
+        "shakeDirection": "horizontal",
+        "magnitude": {
+          "type": "number",
+          "value": 4
+        },
+        "__collapse": true
+      },
+      "id": "cf46d055-9084-4bb7-b7f0-48ad7557a2ab"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "1912b6f7-0fc4-4dae-bd08-9125bc168efe",
+        "x": {
+          "type": "number",
+          "value": 11
+        },
+        "y": {
+          "type": "number",
+          "value": 7
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": true
+      },
+      "id": "832102a9-a6aa-418b-ad10-90b760a25b88"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "args": {
+        "actorId": "1912b6f7-0fc4-4dae-bd08-9125bc168efe",
+        "speed": 6,
+        "__collapse": true
+      },
+      "id": "420accea-d0c6-4503-84cb-1e68432cf012"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "1912b6f7-0fc4-4dae-bd08-9125bc168efe",
+        "spriteStateId": "FLY!",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "1d440343-d882-4dd9-97cc-91c1e045efb4"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "1912b6f7-0fc4-4dae-bd08-9125bc168efe",
+        "x": {
+          "type": "number",
+          "value": 22
+        },
+        "y": {
+          "type": "number",
+          "value": 7
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": true
+      },
+      "id": "83629758-3d3b-4c25-9f21-c4a5aee370fc"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "1912b6f7-0fc4-4dae-bd08-9125bc168efe",
+        "__collapse": true
+      },
+      "id": "04dd44fe-4547-491c-af76-ba01f9dd213b"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "a3b78dfb-b8f3-44ad-8e80-2f9899df1f1e",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 17
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "badc3cf2-af7e-4c3b-a72b-aa952433f580"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

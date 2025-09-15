@@ -1,0 +1,175 @@
+{
+  "_resourceType": "script",
+  "id": "4f7250f0-679d-403f-8212-93d768a08cfc",
+  "name": "Store/Buying Script",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_26",
+  "script": [
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "58",
+        "items": 3,
+        "option1": "Buy Fish",
+        "option2": "Buy Food",
+        "option3": "Leave",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "__collapse": true,
+        "cancelOnLastOption": true
+      },
+      "id": "5f81495e-f5cb-4144-aed8-00ecf2b5dec7"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "58"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true,
+        "__disableElse": true,
+        "__label": "Buy Fish"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "62"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [],
+              "false": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "f167786e-5e3e-498a-8ac0-93e6ca97f382",
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 8
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2",
+                    "__collapse": true
+                  },
+                  "id": "61ae9d50-61f3-438d-bc10-d95ab343969e"
+                }
+              ]
+            },
+            "id": "a5810a04-5a61-434a-9769-af641289350f"
+          }
+        ],
+        "false": []
+      },
+      "id": "0bb93c2c-543a-4db8-88e4-dfed87cbb055"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "58"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true,
+        "__disableElse": true,
+        "__label": "Buy Food"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "0d521908-c750-4148-b431-92f1396bdcc2"
+            },
+            "id": "204a7b4c-3eaf-4da7-80be-0473dc573c6a"
+          }
+        ],
+        "false": []
+      },
+      "id": "5ed0e764-b71b-44a8-8790-1e38023b258e"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "58"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true,
+        "__disableElse": true,
+        "__label": "Go Back"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 15
+              },
+              "direction": "up",
+              "fadeSpeed": "2"
+            },
+            "id": "25a481ab-d882-417a-a796-795f00c97cdf"
+          }
+        ],
+        "false": []
+      },
+      "id": "94e598f5-5a48-48af-a077-e97476d21391"
+    }
+  ]
+}

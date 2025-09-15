@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "id": "74d454f7-6b81-4fda-a95c-44518f330056",
+  "name": "Test Click",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_54",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "5ead3a36-79e7-4f5d-9b3a-dcbcafae8412"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 18,
+  "y": 17,
+  "_index": 2
+}

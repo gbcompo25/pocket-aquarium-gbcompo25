@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "52f050df-876f-4bd3-88f9-0b3138f2628b",
+  "_index": 10,
+  "name": "River Tank/Fish Details/Definitely Reel Fish Info",
+  "backgroundId": "cb85c459-8ba7-43cf-b30b-9acd4e1014d0",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_10",
+  "x": 272,
+  "y": 960,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

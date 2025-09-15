@@ -1,0 +1,42 @@
+{
+  "_resourceType": "actor",
+  "id": "be179f52-9697-413e-b6c4-e1e7ff1cb79c",
+  "name": "Down",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "68a31a20-0f80-40d0-9d3f-0648bba81624",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_49",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "20c0b1bf-3546-48c4-b074-81292c259f66"
+    },
+    {
+      "command": "EVENT_ACTOR_START_UPDATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "898204d0-3be9-4539-8b99-4378bea95f5e"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 9,
+  "y": 3,
+  "_index": 4
+}

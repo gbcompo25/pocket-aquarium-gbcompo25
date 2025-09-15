@@ -1,0 +1,45 @@
+{
+  "_resourceType": "script",
+  "id": "17c2d14c-8789-4bc1-90cf-5a0671066e12",
+  "name": "Minigames/Seahorse Racing/SH Close Out",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_23",
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f9432b6a-c9d7-4060-9310-b27ae6e2636d",
+        "__collapse": true
+      },
+      "id": "5c4844fe-7e68-4895-9dde-f33d5310d70f"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "bb64713f-4336-4ad0-8c42-bcfdce0b3620",
+        "__collapse": true
+      },
+      "id": "790ce23d-3e73-4015-88f8-8e79c8faa63d"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "90d68ef0-f778-40dd-961e-25a8e48a4f3c"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "_resourceType": "actor",
+  "id": "b1a617c8-551c-4a7a-ba94-4c6e9dc98ebc",
+  "name": "Blue Tang",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "61993aed-ea2b-47e7-964c-653206181840",
+  "prefabId": "",
+  "direction": "right",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_5",
+  "script": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "projectile",
+        "spriteSheetId": "cc26d6c3-f596-4be9-8561-5dbf53429d68",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 8,
+        "y": 8,
+        "directionType": "direction",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 0,
+        "animSpeed": 15,
+        "lifeTime": 0.9,
+        "loopAnim": true,
+        "destroyOnHit": false,
+        "collisionGroup": "3",
+        "collisionMask": [],
+        "__label": "Bubbles on Click"
+      },
+      "id": "fd20c7e4-d096-491a-823c-74762aa92ed1"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "fe26db5e-401a-4d7e-8970-e52590a0a74a"
+          }
+        ],
+        "false": []
+      },
+      "id": "bb4ea794-cf01-4361-805e-49e11ee62dca"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 2,
+  "y": 7,
+  "_index": 2
+}

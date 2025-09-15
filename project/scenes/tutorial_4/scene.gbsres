@@ -1,0 +1,200 @@
+{
+  "_resourceType": "scene",
+  "id": "2a125d84-d443-46f1-ae47-661ad16b60f2",
+  "_index": 28,
+  "type": "TOPDOWN",
+  "name": "Tutorial 4",
+  "symbol": "scene_29",
+  "x": 880,
+  "y": 48,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "b0a5ba3f-1e1e-4b3e-8d17-44bd8ac73500",
+  "tilesetId": "",
+  "paletteIds": [
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "",
+    "",
+    "",
+    "",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6"
+  ],
+  "spritePaletteIds": [
+    "",
+    "7f3f2cb7-9a8e-4abb-bc5d-c215482755bb",
+    "36b5a23d-9f30-4eab-8a24-5824e4852f8c",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "",
+    "",
+    "",
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "autoFadeSpeed": 1,
+  "autoFadeEventCollapse": true,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "64705b24-c528-49f0-a452-17bfcf6f57ca"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "4005b78b-20b0-4880-982f-585bc7a41f0b"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "This is the info\npage.",
+          "Here you can see\nyour fish's mood,",
+          "play a game, and\nread some facts!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "ecdbcb30-7a65-4e43-b582-90b7f04c6a3a"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "74d454f7-6b81-4fda-a95c-44518f330056",
+        "x": {
+          "type": "number",
+          "value": 15
+        },
+        "y": {
+          "type": "number",
+          "value": 9
+        },
+        "__collapse": true
+      },
+      "id": "c5a7914a-e936-408a-8eca-8f6bff9cb94c"
+    },
+    {
+      "command": "EVENT_ACTOR_ACTIVATE",
+      "args": {
+        "actorId": "74d454f7-6b81-4fda-a95c-44518f330056",
+        "__collapse": true
+      },
+      "id": "6c90b0e1-5b4e-468c-a1ea-75ef5fb37a0c"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Your fish has\nfive stages of\nhappiness.",
+          "Every day, it \ndrops a little, \nbut will be ",
+          "replenished after \neating and \nplaying."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "4e59ffaa-17c8-488e-b658-06f7b15cf8a3"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "96d70236-8e62-4278-9fb4-871924e9fb94",
+        "spriteStateId": "Happiness - 1",
+        "loopAnim": false,
+        "__collapse": true
+      },
+      "id": "31221862-cfe3-42fa-b549-d1dea38a1a17"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "If happiness drops\nlower than 1, your\nfish will die.",
+          "If it does, you\ncan always buy\na new one, but",
+          "don't use that as\nan excuse to\nneglect your fish!",
+          "In addition to \nraising happiness,",
+          "playing games can\nearn you money.\n(Don't ask how!)",
+          "You can spend your\nmoney at the store\nto buy new fish",
+          "and unlock more\nminigames.",
+          "There are some \nfish that are \nnocturnal and",
+          "may prefer to only\nplay at night."
+        ],
+        "__section": "layout",
+        "avatarId": "",
+        "minHeight": 3,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": false
+      },
+      "id": "ff9875f1-9100-4a4b-a8ab-ae79294bb8a9"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "8deddc42-946e-4536-8aa1-c5b95f141af4",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "b32e2943-2ac3-4bff-9e53-9c7ca15c5479"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

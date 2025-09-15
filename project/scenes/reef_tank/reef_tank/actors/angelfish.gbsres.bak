@@ -1,0 +1,153 @@
+{
+  "_resourceType": "actor",
+  "id": "970c0226-d9ea-421d-9760-4ac5176dbf86",
+  "name": "Angelfish",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "82836585-b37a-4398-8f1b-cd5e05d65947",
+  "prefabId": "",
+  "direction": "right",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_30",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "7"
+        },
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "true"
+              }
+            },
+            "id": "403ad772-6aa9-4256-a607-b72aa3030ce0"
+          },
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2"
+            },
+            "id": "56e77e6e-670d-4c0b-9c3c-6372e02bb534"
+          }
+        ],
+        "false": []
+      },
+      "id": "3ffa449e-3ad7-4bdf-b502-623d411fdfd3"
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "cc26d6c3-f596-4be9-8561-5dbf53429d68",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 8,
+        "y": 8,
+        "directionType": "direction",
+        "otherActorId": "$self$",
+        "direction": "left",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 0,
+        "animSpeed": 15,
+        "lifeTime": 0.85,
+        "loopAnim": true,
+        "destroyOnHit": false,
+        "collisionGroup": "3",
+        "collisionMask": [],
+        "__label": "Bubbles on Click",
+        "__collapse": true
+      },
+      "id": "b5e0f447-1920-4aa5-8fb0-8e316f791b32"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "3"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "3f6aade6-927d-455d-a027-20badbd1a68f"
+          }
+        ],
+        "false": []
+      },
+      "id": "7acbda09-3029-415a-ad03-90366aa4d809"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "3"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "d244e9d6-62b4-47e6-8423-6b5b04d6d748"
+          }
+        ],
+        "false": []
+      },
+      "id": "78d26fad-141a-4361-ac6e-8f388ec9e93c"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 8,
+  "y": 9,
+  "_index": 7
+}

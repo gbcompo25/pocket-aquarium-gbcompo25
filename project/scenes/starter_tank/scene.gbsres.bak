@@ -1,0 +1,85 @@
+{
+  "_resourceType": "scene",
+  "id": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+  "_index": 0,
+  "type": "POINTNCLICK",
+  "name": "Starter Tank",
+  "symbol": "scene_1",
+  "labelColor": "blue",
+  "x": 136,
+  "y": 416,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "b5042ee6-2bba-4772-92fc-c6ae279fc572",
+  "tilesetId": "",
+  "paletteIds": [
+    "50e505e0-ada3-4a68-b30c-7b928190e67c",
+    "68a07b32-b957-4c3b-9749-31ce95368ef2",
+    "6e33d6b7-e330-4849-aa03-e95513c73e64",
+    "646fb058-ef91-4d0f-8955-f019c778669f",
+    "",
+    "",
+    "",
+    "default-bg-5"
+  ],
+  "spritePaletteIds": [
+    "68a07b32-b957-4c3b-9749-31ce95368ef2",
+    "dmg",
+    "default-sprite",
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "4a2c125c-ee76-4dab-baf6-be714f6e34c5",
+    "dmg",
+    "50e505e0-ada3-4a68-b30c-7b928190e67c"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 16
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              }
+            },
+            "id": "2a0dc9fe-753e-498c-b22d-36a12c302005"
+          }
+        ]
+      },
+      "id": "c00c02c7-5199-4629-aeb1-da6338586119"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "9",
+        "value": {
+          "type": "number",
+          "value": 5
+        }
+      },
+      "id": "665e167e-ebe5-40e6-b6a8-26b7e3f33165"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f15+002+0f!00f+0f6+00e+0f2+0012+0f2+0012+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f29+"
+}

@@ -1,0 +1,294 @@
+{
+  "_resourceType": "scene",
+  "id": "c35952ed-6ac6-47fa-937f-627f7d67d1fd",
+  "_index": 24,
+  "type": "POINTNCLICK",
+  "name": "Reef Tank/Fish Details/Pufferfish Details",
+  "symbol": "scene_20",
+  "labelColor": "blue",
+  "x": 840,
+  "y": 640,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "45edd06b-ce77-4147-a383-40ac84e75a8d",
+  "tilesetId": "",
+  "paletteIds": [
+    "6e33d6b7-e330-4849-aa03-e95513c73e64",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6"
+  ],
+  "spritePaletteIds": [
+    "",
+    "7f3f2cb7-9a8e-4abb-bc5d-c215482755bb",
+    "36b5a23d-9f30-4eab-8a24-5824e4852f8c",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "",
+    "",
+    "",
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "34578e0c-b46a-4149-b0e6-cf5542b04f5c"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "18",
+        "operation": "set",
+        "other": "rnd",
+        "vectorY": "V0",
+        "value": "0",
+        "minValue": 1,
+        "maxValue": 3,
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "361f244d-ecdf-4e48-b28b-6e8ded665533"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "18"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "There are over 120\nspecies referred to\nas \"Pufferfish.\"",
+              "x": 0,
+              "y": 15,
+              "location": "background",
+              "__collapse": false
+            },
+            "id": "c9aa3a3f-e453-4cda-9291-3d74ed55f0e4"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "Pufferfish expand up\nto 3 to 4 times\ntheir normal size.",
+                    "x": 0,
+                    "y": 15,
+                    "location": "background",
+                    "__collapse": true
+                  },
+                  "id": "1651f7ab-b8cb-42fc-b892-9559eaf022ad"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "18"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT_DRAW",
+                        "args": {
+                          "text": "Pufferfish construct\nintricate nests to \nimpress mates.",
+                          "x": 0,
+                          "y": 15,
+                          "location": "background",
+                          "__collapse": false
+                        },
+                        "id": "3ba4ac1b-ba4e-4948-9ba4-3416b7060e34"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "",
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "4c3e22c4-5764-4745-9a3b-c649ea4ee1bc"
+                      }
+                    ]
+                  },
+                  "id": "782c0630-3ea2-4c9b-9a61-5467ca4d5183"
+                }
+              ]
+            },
+            "id": "79d40763-d711-4581-a032-dd618ecae4c8"
+          }
+        ]
+      },
+      "id": "cd49d68c-423b-493f-8e97-65607e034269"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MUTE_CHANNEL",
+            "args": {
+              "channels": [
+                0,
+                1,
+                3,
+                2
+              ],
+              "__collapse": true
+            },
+            "id": "1dcf5b96-9401-415f-8c27-0931b7ff6ddd"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "81fb5f0f-6842-495f-9cad-9b1b2d8692d4"
+          }
+        ]
+      },
+      "id": "72b15a89-27b7-4358-8969-2c52d91faba4"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Click",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "938fee07-fc52-4b31-b66b-06820f24a846"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.8,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "d92839f7-8e9e-46b8-a805-605a040a3e7f"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "3116e539-9353-4a21-a319-40f13dfb69e4"
+          }
+        ]
+      },
+      "id": "5de9fd15-3b01-4f2e-889f-3ee8c4fe2467"
+    },
+    {
+      "command": "EVENT_MUTE_CHANNEL",
+      "args": {
+        "channels": [
+          2,
+          0
+        ],
+        "__collapse": true
+      },
+      "id": "699eee51-e268-44a0-8bdd-bbcb53ff47c0"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

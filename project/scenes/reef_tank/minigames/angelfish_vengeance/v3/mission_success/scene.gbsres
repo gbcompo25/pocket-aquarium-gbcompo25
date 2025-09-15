@@ -1,0 +1,121 @@
+{
+  "_resourceType": "scene",
+  "id": "a3b78dfb-b8f3-44ad-8e80-2f9899df1f1e",
+  "_index": 19,
+  "name": "Reef Tank/Minigames/Angelfish Vengeance/V3/Mission Success",
+  "backgroundId": "4d7eefa3-6a62-40b0-9e71-c5f3a7c3ed89",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+    "84f17bf8-2b58-4fd4-948c-de95b68f1ae4"
+  ],
+  "spritePaletteIds": [
+    "8abc5a63-e06b-43a4-9438-79ae8bde3e7f",
+    "ac6ba8ee-0395-489b-af61-604cecde3bea"
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_26",
+  "x": 1888,
+  "y": 1568,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "599bb891-2fa6-4e11-8192-1afab8a09485"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "32526434-e058-40bd-9a73-705fcb0240c1",
+        "__collapse": true
+      },
+      "id": "ed6b318b-43de-4531-ae44-dc29c58cc1dc"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "!F:33f23dc1-66ca-48bd-a70c-57e83e64701d!Good job soldier!\nAll scientists \nare safe.",
+                "!F:33f23dc1-66ca-48bd-a70c-57e83e64701d!This simulation is\nover. Hopefully\nthis training is\nnever needed..."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 6,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "09474e2a-3880-44c2-8e16-c271db72defc"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "17",
+              "operation": "add",
+              "other": "val",
+              "vectorY": "L0",
+              "value": 2,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": true,
+              "__collapse": true
+            },
+            "id": "2c7c867a-06d3-49e8-96ca-428009d13e1d"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "6bae828e-40ae-46dd-a090-d77a411edaf9",
+              "__collapse": true
+            },
+            "id": "2c631800-2bff-4118-b5c2-1fa95611cd1a"
+          }
+        ]
+      },
+      "id": "beeb6c6f-8e0f-4278-8ed7-52c8f2d7e814"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "args": {
+        "actorId": "$self$",
+        "speed": 1
+      },
+      "id": "c717cb67-1199-455e-8239-462579b447b9"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6"
+}

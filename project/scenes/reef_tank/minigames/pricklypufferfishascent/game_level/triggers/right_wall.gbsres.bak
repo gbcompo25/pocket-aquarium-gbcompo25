@@ -1,0 +1,23 @@
+{
+  "_resourceType": "trigger",
+  "id": "cb9b7140-fdf3-4092-bfb4-a80f83d052b2",
+  "name": "Right Wall",
+  "prefabId": "",
+  "x": 18,
+  "y": 0,
+  "symbol": "trigger_19",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 124,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "b5c97da2-dc78-464d-b65b-43ee0712f986"
+      },
+      "id": "b14a98dc-b367-4816-a5a6-4c62bc8daee6"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 1
+}

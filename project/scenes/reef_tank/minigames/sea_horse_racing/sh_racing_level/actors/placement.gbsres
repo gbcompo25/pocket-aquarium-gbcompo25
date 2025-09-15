@@ -1,0 +1,150 @@
+{
+  "_resourceType": "actor",
+  "id": "3bb817c0-b560-469e-bc43-f472f54023eb",
+  "name": "Placement",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "94dd5461-1f1b-4cc3-b0bc-ca1ad9f3a48f",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": true,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_73",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "4",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "1cc84db1-8d84-4b80-86a3-b878c2624c9b"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "34"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 4
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "SH Racing - 4",
+              "loopAnim": true
+            },
+            "id": "ce9eedd9-5029-4891-8cc0-57f7d137d8b0"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "34"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "SH Racing - 3",
+                    "loopAnim": true
+                  },
+                  "id": "d5911f2f-d59f-40af-948a-5cef3b8900c1"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "34"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "SH Racing - 2",
+                          "loopAnim": true
+                        },
+                        "id": "c5ab105d-f1b2-4d2e-8978-47ce30368c52"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "SH Racing - 1",
+                          "loopAnim": true
+                        },
+                        "id": "c30a3385-80b8-480c-bc58-9ffbc2f71258"
+                      }
+                    ]
+                  },
+                  "id": "f8823d5d-f970-4c1d-9503-b7b337a97663"
+                }
+              ]
+            },
+            "id": "a12457bc-30dc-46da-b282-db55ac4ed7ac"
+          }
+        ]
+      },
+      "id": "00c6d519-9db1-4a5b-bbce-b8c012cd5323"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 3,
+  "y": 1,
+  "_index": 5
+}

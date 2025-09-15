@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "96d70236-8e62-4278-9fb4-871924e9fb94",
+  "name": "Test Happy",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "47b06c00-fbc5-4d51-89a4-81260470d30f",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_52",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Happiness - 3",
+        "loopAnim": false
+      },
+      "id": "a5cc39aa-6be6-4c1d-95b6-6ed89e38ffe8"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 15,
+  "y": 7,
+  "_index": 0
+}

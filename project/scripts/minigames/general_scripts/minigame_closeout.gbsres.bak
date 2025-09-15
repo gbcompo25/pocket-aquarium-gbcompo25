@@ -1,0 +1,75 @@
+{
+  "_resourceType": "script",
+  "id": "bb64713f-4336-4ad0-8c42-bcfdce0b3620",
+  "name": "Minigames/General Scripts/Minigame Closeout",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_11",
+  "script": [
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "26",
+        "operation": "set",
+        "other": "var",
+        "vectorY": "17",
+        "value": "0",
+        "minValue": "0",
+        "maxValue": "32767",
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "d1fd41c7-f528-4fd4-a143-90ac907d0253"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "You get $$26$!\n\nPress any button\nto exit."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 6,
+        "maxHeight": 8,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 8,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "any",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "d549ef20-7750-4e01-ae9a-f6a453e58d57"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "0",
+        "operation": "add",
+        "other": "var",
+        "vectorY": "26",
+        "value": "0",
+        "minValue": "0",
+        "maxValue": "32767",
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "33b8ba52-21c5-4fad-8fa0-7b0b5ce7a1ce"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+        "__collapse": false
+      },
+      "id": "3cd32bef-98e7-4620-83fd-4b5152f248bb"
+    }
+  ]
+}

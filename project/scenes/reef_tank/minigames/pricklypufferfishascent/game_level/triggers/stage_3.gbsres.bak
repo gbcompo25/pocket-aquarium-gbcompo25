@@ -1,0 +1,23 @@
+{
+  "_resourceType": "trigger",
+  "id": "fb32b678-9c88-408d-8593-f52ad01245c7",
+  "name": "Stage 3",
+  "prefabId": "",
+  "x": 2,
+  "y": 86,
+  "symbol": "trigger_46",
+  "prefabScriptOverrides": {},
+  "width": 16,
+  "height": 3,
+  "script": [
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "17"
+      },
+      "id": "6a0a041f-a2f5-4f53-908f-81bcf6884221"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 18
+}

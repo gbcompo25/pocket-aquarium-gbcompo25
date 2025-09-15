@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "f9797237-d2bf-454d-bdd2-d7dfa0cc10a6",
+  "name": "Minigames/Reef Games/Big Top/Splash Screen Big Top",
+  "symbol": "bg_minigames_reef_games_big",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Minigames/Reef Games/Big Top/Splash Screen Big Top.png",
+  "tileColors": "01!0012+012+0011+014+0010+014+0010+014+0010+014+0010+014+0010+014+0010+012+00!01!0010+01!002+01!0010+013+0011+014+0010+01!00!012+0010+014+0010+014+0010+014+0010+012a+",
+  "autoColor": false
+}

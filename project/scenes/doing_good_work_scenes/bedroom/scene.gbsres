@@ -1,0 +1,202 @@
+{
+  "_resourceType": "scene",
+  "id": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+  "_index": 1,
+  "name": "Doing Good Work Scenes/Bedroom",
+  "backgroundId": "7bd578a4-bf4c-4282-bda8-51e48b99c038",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc",
+    "0c4340e8-6b71-4658-a5d4-28b778b218a2",
+    "ca0a0ca3-6095-4d9f-b027-4eb2f89524fc",
+    "809d00b2-d415-4f42-99a5-9a19cd46dec5",
+    "acf027ef-bb04-4ee0-88b0-86a55ccd377a",
+    "2ba4128f-41e2-4491-b18f-d77615c3116c",
+    "117b820f-687e-4482-8f63-afe75223f3ed",
+    "d9895f57-d8f3-4d0e-baf8-03376b2e0a5c"
+  ],
+  "spritePaletteIds": [
+    "2ba4128f-41e2-4491-b18f-d77615c3116c",
+    "84f17bf8-2b58-4fd4-948c-de95b68f1ae4",
+    "4ee07b15-f7f4-401a-90ea-0aeb17abdd43",
+    "809d00b2-d415-4f42-99a5-9a19cd46dec5"
+  ],
+  "collisions": "0f17+002+0f8+006+0f4+002+0f8+006+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f5+00f+0f5+00f+0f5+00f+0f5+00f+0f2+0012+0f2+0010+022+0f2+0012+0f2+0012+0f2+0010+0fc+002+0f9+008+0f!002+0f!008+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_3",
+  "x": 136,
+  "y": 216,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "args": {
+        "actorId": "$self$",
+        "speed": 1,
+        "__collapse": true
+      },
+      "id": "c9fe8928-8a52-4fbc-b551-7e49fbf2e233"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "55"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__disableElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_PALETTE_SET_BACKGROUND",
+            "args": {
+              "palette0": "c894d023-743e-40da-aab1-7738c0084580",
+              "palette1": "9e7eb45a-213c-4229-a6a1-7812b263b0f9",
+              "palette2": "0aa705a2-41c6-4be4-a7db-943c722d34e8",
+              "palette3": "5fc49a89-4fe1-4095-8312-e94470573b55",
+              "palette4": "c2d5b5e5-10b4-49f4-9e39-dad3c8536014",
+              "palette5": "5f9e6e0f-2554-453d-ab1d-3fc2456e94e2",
+              "palette6": "528492de-2823-4047-a43a-692f3957ced3",
+              "palette7": "258cd5ad-4ec0-44af-8854-af644cc0f357",
+              "__collapse": true
+            },
+            "id": "631582cc-dd2e-436d-9881-f40cac2ec558"
+          },
+          {
+            "command": "EVENT_PALETTE_SET_UI",
+            "args": {
+              "palette": "c894d023-743e-40da-aab1-7738c0084580",
+              "__collapse": true
+            },
+            "id": "5e57de2d-2dee-4d74-9dba-cf043bd216ea"
+          },
+          {
+            "command": "EVENT_MUSIC_PLAY",
+            "args": {
+              "musicId": "9b9b85ba-1173-4e7e-b777-83664d528fe4",
+              "__collapse": false
+            },
+            "id": "7d14811a-cdd2-442d-87fb-227c415b7fc7"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_PALETTE_SET_UI",
+            "args": {
+              "palette": "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc"
+            },
+            "id": "5fd7cbb8-1ba4-497d-ae08-25ce63d3ad5d"
+          },
+          {
+            "command": "EVENT_MUSIC_PLAY",
+            "args": {
+              "musicId": "b9e0fd82-2558-4d18-8151-6c08b4b65c64",
+              "__collapse": true
+            },
+            "id": "a38d8fc0-c408-48bf-aefc-63d34f07331e"
+          }
+        ]
+      },
+      "id": "3d461f4f-5aea-4760-9239-cd33b51c6aaa"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "513f8052-e517-448d-9de4-84ff9b1bd882",
+        "__collapse": true
+      },
+      "id": "1b5baaf8-4d38-45b0-8ec7-0ec72f72eba1"
+    },
+    {
+      "id": "4a6a2855-32b2-44f6-b95c-b51e5c411f3a",
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "All Fish Owned Debug",
+        "__collapse": true,
+        "__comment": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "1",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "ea00977e-9d19-4f92-b230-3108809b6456"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "3",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "f9732218-a606-4207-b6a5-e142a89a9c51"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "5",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "7a5ecfe2-efd4-49a2-81ff-ef2d189edddd"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "4",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "11545461-84fc-4ce1-8ede-91442f57b48e"
+          }
+        ]
+      }
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "0",
+        "value": {
+          "type": "number",
+          "value": 200
+        },
+        "__collapse": true,
+        "__label": "Infinite Money Debug",
+        "__comment": true
+      },
+      "id": "d4e19b3c-7039-4596-9eb6-c250e099479a"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "cad67a05-0ef7-45f0-909f-dc7b0c6d076b",
+  "autoFadeEventCollapse": true
+}

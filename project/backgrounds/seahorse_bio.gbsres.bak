@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "a20dcff5-1bda-4921-9e03-ea6e8f752bbf",
+  "name": "Seahorse Bio",
+  "symbol": "bg_seahorse_bio",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Seahorse Bio.png",
+  "tileColors": ""
+}

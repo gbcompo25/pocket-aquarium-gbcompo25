@@ -1,0 +1,364 @@
+{
+  "_resourceType": "scene",
+  "id": "96447418-2d31-46c2-85ce-9d4a4a87428a",
+  "_index": 16,
+  "name": "Reef Tank/Minigames/Angelfish Vengeance/V3/Room 2",
+  "backgroundId": "524200e4-b3ea-43b7-b421-81b5268fec68",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+    "84f17bf8-2b58-4fd4-948c-de95b68f1ae4",
+    "3742b938-cb5a-4278-9f43-67af3ffb1f2f"
+  ],
+  "spritePaletteIds": [
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "19fd40d0-a7f4-475d-92b9-b5e309cee87d",
+    "e7a3e064-665c-429f-b970-c2b08ec25a7e",
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "5252982c-aec2-472a-860c-9d352d41c58b"
+  ],
+  "collisions": "0f1c+004+0f9+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f29+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_23",
+  "x": 2064,
+  "y": 1368,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "39",
+        "value": {
+          "type": "number",
+          "value": 4
+        },
+        "__collapse": true
+      },
+      "id": "780a0e0b-8674-4e67-829e-a553d3369e50"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+        "__collapse": true
+      },
+      "id": "67ccc908-cc6f-4a80-b6c4-534e6dfbdb3a"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "824724ef-eb89-45f4-bec4-36e4003431f9",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": false
+            },
+            "id": "e77d70a5-61b7-451a-9b39-d3c88fd4f8c5"
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "3dec13e5-db51-430b-92f6-9a8ce2aa485a",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "actor",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "$self$",
+              "initialOffset": 0,
+              "speed": 4,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "1",
+              "collisionMask": [
+                "1"
+              ],
+              "__collapse": true
+            },
+            "id": "e9922629-df75-41b0-9e3a-28ac78ecff51"
+          }
+        ]
+      },
+      "id": "553c23ea-a033-47f7-a210-e74b1dca7a32"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "!F:33f23dc1-66ca-48bd-a70c-57e83e64701d!There's too\nmany of them!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": false
+      },
+      "id": "908d55a2-3edb-4a18-b518-b1bc1b94d5be"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 4
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": true
+      },
+      "id": "99b903ee-29ad-4a7d-b02a-747f9a6b3527"
+    },
+    {
+      "command": "EVENT_ACTOR_ACTIVATE",
+      "args": {
+        "actorId": "298fba74-9c10-4214-940e-6d038d73e9b0",
+        "__collapse": true
+      },
+      "id": "9dde357e-7194-4d55-923f-77548e987295"
+    },
+    {
+      "command": "EVENT_ACTOR_ACTIVATE",
+      "args": {
+        "actorId": "ffb25693-ea0d-45ef-991f-8a81c110e8c8",
+        "__collapse": true
+      },
+      "id": "9c37985f-ea5b-4aff-9a54-71861ea4edb4"
+    },
+    {
+      "command": "EVENT_ACTOR_ACTIVATE",
+      "args": {
+        "actorId": "82b352f8-4768-4c57-9e05-440d0822b465",
+        "__collapse": true
+      },
+      "id": "58a3e5d7-ea21-45c2-9dae-17e5fb43c62c"
+    },
+    {
+      "command": "EVENT_ACTOR_ACTIVATE",
+      "args": {
+        "actorId": "54c83ce0-7cb4-4b57-a651-379846276927",
+        "__collapse": true
+      },
+      "id": "17df1bf5-f72b-4a44-a51f-f5cb661639ac"
+    }
+  ],
+  "playerHit1Script": [
+    {
+      "id": "374ff752-ac21-4a12-bd36-be0ad280b442",
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "Weak Hit",
+        "__collapse": false,
+        "__comment": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "18a0699f-7ad5-47e4-834b-a70fe6f90e94"
+          },
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "flicker",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 0.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "1bde5ae2-19eb-43d6-91c2-0c8dd7a0b416"
+          },
+          {
+            "command": "EVENT_DEC_VALUE",
+            "args": {
+              "variable": "40",
+              "__collapse": true
+            },
+            "id": "8c467d19-6d55-412d-b6d6-a9664f25dd0b"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "40"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false,
+              "__disableElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "bd949987-db7c-45c7-8ec3-d5dbc3f2ff04"
+                  },
+                  "id": "2a36ff6f-aa1c-407d-8adc-682fa7e52348"
+                }
+              ],
+              "false": []
+            },
+            "id": "0f88dd15-10ec-4604-8e64-f27ad6441f5e"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "45d119e7-4611-46cc-8e77-020a05a5167c"
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit2Script": [
+    {
+      "id": "492dd776-320c-415e-a331-c3899e2fbef6",
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "Strong Hit",
+        "__collapse": false,
+        "__comment": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "83de4ebb-4c94-4639-b514-388a5d8ac8c3"
+          },
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "flicker",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 0.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "a519c30d-5814-4356-9c1c-e3e4bf3897f0"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "40",
+              "operation": "sub",
+              "other": "val",
+              "vectorY": "L0",
+              "value": 2,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": true,
+              "__collapse": true
+            },
+            "id": "4eb8bb0f-0f15-4d06-948e-3021639e9666"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "40"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false,
+              "__disableElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "bd949987-db7c-45c7-8ec3-d5dbc3f2ff04"
+                  },
+                  "id": "0ff12363-1469-4fed-80fd-a74d482c9b21"
+                }
+              ],
+              "false": []
+            },
+            "id": "8c7709f1-69bb-4b9a-8b9b-5410f753919e"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "54ffd126-6ee5-4f91-8978-5a1ae9541c03"
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "8a8d7131-5400-4b47-b554-257e7653b32e"
+}

@@ -1,0 +1,179 @@
+{
+  "_resourceType": "scene",
+  "id": "ae434f7e-2126-4620-b1db-ae3ffcd2a4c5",
+  "_index": 14,
+  "type": "PLATFORM",
+  "name": "Reef Tank/Minigames/PricklyPufferfishAscent/Game Level",
+  "symbol": "scene_18",
+  "labelColor": "blue",
+  "x": 2840,
+  "y": 1368,
+  "width": 20,
+  "height": 125,
+  "backgroundId": "84dedbde-f570-4059-b15d-071b1774f7b4",
+  "tilesetId": "",
+  "paletteIds": [
+    "6e33d6b7-e330-4849-aa03-e95513c73e64",
+    "ae9f81ac-f6c8-42ad-a720-3a6af4714570",
+    "aa1db341-0707-45c1-8e6f-05082102f5ec",
+    "6a3ec15f-8200-4083-ab2b-0532c957eb87",
+    "8a9cca00-cae0-4e35-a5d4-1321d5ebff56",
+    "6635a8fd-9e61-4e40-98e8-35dd552a96a2",
+    "56783e1e-d74c-4226-a2e9-9d66dd64165b"
+  ],
+  "spritePaletteIds": [
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba",
+    "8abc5a63-e06b-43a4-9438-79ae8bde3e7f",
+    "198a2dd7-8e51-4600-a9b4-91c292fb02e0",
+    "56783e1e-d74c-4226-a2e9-9d66dd64165b",
+    "",
+    "a795915a-3bce-41b8-a492-4294e10909e0"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "eed1b0a5-d4d3-4091-8d5b-955a7d91e56a",
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "args": {
+        "actorId": "$self$",
+        "speed": 0.5,
+        "__collapse": true
+      },
+      "id": "9eaef458-ecab-414b-b16f-a543c9ea8bd5"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "511",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "0124f84c-a3d4-4719-9029-bbdcfad9c549"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "82"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Our pufferfish has\nreceived a quest!",
+                "He must partake\nin a coming of age\nritual his kind",
+                "have been enacting\nfor millennia.",
+                "The great sky\npilgrimage is used\nto see if a young",
+                "pufferfish is \nworthy of their \nspikes.",
+                "We have to help\nhim in his quest!",
+                "Don't let him pop\nanything (or get\npopped!) on the\nway up!",
+                "Use the D-Pad to \nmove and the \nA-Button to jump!"
+              ],
+              "__section": "layout",
+              "avatarId": "",
+              "minHeight": 1,
+              "maxHeight": 9,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 6,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "298baac2-4f65-4e7f-8fef-afde45ff441f"
+          }
+        ],
+        "false": []
+      },
+      "id": "1e95a1fe-2513-4889-afb9-b4dd57844feb"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "e85a0034-51f5-4983-bd7c-3e6bdaa9d5d3",
+              "priority": "medium",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": false
+            },
+            "id": "c83b41af-e601-464c-8ed6-e89b09ce27c2"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Puffed Up",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "6d23c780-d1ed-45f7-9bfb-36758190c03c"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.4,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "b12a2afb-1137-4410-b584-1e8b74caa387"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "ca16663f-29fe-4a07-a8da-1787d201a595"
+          }
+        ]
+      },
+      "id": "a3d24217-2989-44b3-b07a-5a0771f0ee4f"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "002dd+017+00d+04!007e+01a+0013+08!0043+013+0011+04!0047+018+00c+04!006+08!003f+015+0013+08!005f+012+005+014+005+014+00!08!005+04!002+08!005+04!002+08!0050+01f+0013+08!007a+013+0011+04!0042+016+00e+04!004+08!008e+018+00c+04!0043+015+0013+08!0064+016+00e+04!004+08!008d+018+00c+04!005a+014+0010+04!002+08!0071+0f3c+",
+  "autoFadeEventCollapse": true
+}

@@ -1,0 +1,150 @@
+{
+  "_resourceType": "script",
+  "id": "178bb946-bd97-4430-a6eb-5bc1c2280c18",
+  "name": "Minigames/Clownfish Big Top/Correct Button",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_10",
+  "script": [
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "38fcc935-7b03-4c0c-a1d4-6a6b6551f6f9",
+        "priority": "high",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0,
+        "__collapse": true
+      },
+      "id": "de704e2e-0bf3-437d-b1e2-545c5958e1d5"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "76",
+        "value": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "53a6b39d-49f5-4775-a2e4-936e4ceb02bb"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "19",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "f4818f19-3d81-4c0d-8656-6c235b08370d"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "20",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "95cb73b8-e496-4677-9487-ce8f42e30893"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "21",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "65fd83e7-6305-4d2d-bcb0-f8cec692ded8"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "22",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "806576b4-ceb9-4048-9fad-878ddf3f1f14"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "23",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "f0b7dc0e-442e-4f7a-be18-ba6657781d58"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "24",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "ab1eccf1-1359-4065-a536-ecd690bf3af4"
+    },
+    {
+      "command": "EVENT_TIMER_DISABLE",
+      "args": {
+        "timer": 1,
+        "__collapse": true
+      },
+      "id": "5fa7dc7c-6ea8-4bb0-8213-b8479da8929d"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "17",
+        "operation": "add",
+        "other": "val",
+        "vectorY": "0",
+        "value": 1,
+        "minValue": "0",
+        "maxValue": "32767",
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "b6333ce5-9a4d-4503-b020-07def973d9fe"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "16",
+        "value": {
+          "type": "number",
+          "value": 10
+        },
+        "__collapse": true
+      },
+      "id": "32a705a9-304d-4051-be2c-5dfce54bef8e"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "2ee5871e-8553-41ce-8f73-d7ca4ac71b0d",
+        "$variable[V0]$": {
+          "type": "variable",
+          "value": "18"
+        },
+        "__collapse": true
+      },
+      "id": "c59eacdc-9628-4949-be0d-065273ba6b14"
+    }
+  ]
+}

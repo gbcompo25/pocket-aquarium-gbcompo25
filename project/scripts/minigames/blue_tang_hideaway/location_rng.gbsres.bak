@@ -1,0 +1,271 @@
+{
+  "_resourceType": "script",
+  "id": "28b8f1ab-d5f4-4713-8a59-16502e3defb4",
+  "name": "Minigames/Blue Tang Hideaway/Location RNG",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_2",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "17"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__label": "Round 1",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "18",
+              "operation": "set",
+              "other": "rnd",
+              "vectorY": "V0",
+              "value": "0",
+              "minValue": 1,
+              "maxValue": 3,
+              "clamp": false,
+              "__collapse": true
+            },
+            "id": "fbebe149-ff49-466d-a04a-a52b66a740f9"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "95b0b789-e9f0-45c4-aa90-0f8b8f1ca7df",
+              "__collapse": true
+            },
+            "id": "7732d718-455d-4cf3-94d1-b0ce817edde9"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Hiding spot: $18$"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false,
+              "__comment": true
+            },
+            "id": "ecc0ac74-d397-4d21-bec3-8f3a5229700d"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "17"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false,
+              "__label": "Round 2",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_FADE_OUT",
+                  "args": {
+                    "speed": "2",
+                    "__collapse": true
+                  },
+                  "id": "1a249377-e14a-41e6-a784-5cc3a1ecb652"
+                },
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "18",
+                    "operation": "set",
+                    "other": "rnd",
+                    "vectorY": "V0",
+                    "value": "0",
+                    "minValue": 1,
+                    "maxValue": 6,
+                    "clamp": false,
+                    "__collapse": true
+                  },
+                  "id": "67a56820-e5ca-425c-baf2-0728d0801142"
+                },
+                {
+                  "command": "EVENT_FADE_IN",
+                  "args": {
+                    "speed": "2",
+                    "__collapse": true
+                  },
+                  "id": "7d864b95-0701-480a-ac9f-9e29c9c28281"
+                },
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "95b0b789-e9f0-45c4-aa90-0f8b8f1ca7df",
+                    "__collapse": true
+                  },
+                  "id": "3a68c526-8104-4d4c-bacd-ef291802ae85"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Hiding spot: $18$"
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": true,
+                    "__comment": true
+                  },
+                  "id": "aa730115-4ef1-4693-a550-77cc2d8db2dc"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "17"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__label": "Round 3",
+                    "__collapse": false,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_FADE_OUT",
+                        "args": {
+                          "speed": "2",
+                          "__collapse": true
+                        },
+                        "id": "fcbdda59-3ba7-4cca-ae46-7eb632b02b0a"
+                      },
+                      {
+                        "command": "EVENT_VARIABLE_MATH",
+                        "args": {
+                          "vectorX": "18",
+                          "operation": "set",
+                          "other": "rnd",
+                          "vectorY": "V0",
+                          "value": "0",
+                          "minValue": 1,
+                          "maxValue": 9,
+                          "clamp": false,
+                          "__collapse": true
+                        },
+                        "id": "b4d6a3ae-4eea-4cdc-a173-fa72b2386a28"
+                      },
+                      {
+                        "command": "EVENT_FADE_IN",
+                        "args": {
+                          "speed": "2",
+                          "__collapse": true
+                        },
+                        "id": "8355f111-603d-4616-acf4-4d5dd57c0d0c"
+                      },
+                      {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "95b0b789-e9f0-45c4-aa90-0f8b8f1ca7df",
+                          "__collapse": true
+                        },
+                        "id": "f5338344-4120-4857-a8dd-701fb572bfd2"
+                      },
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Hiding spot: $18$"
+                          ],
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30,
+                          "__collapse": true,
+                          "__comment": true
+                        },
+                        "id": "4766a01e-8695-4e77-af50-044fd788f62d"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "4215f855-0393-4649-b92d-2dfbc47d01d1"
+                }
+              ]
+            },
+            "id": "f928cbdf-14a9-4e1e-ae2c-6a4deb9f1bb9"
+          }
+        ]
+      },
+      "id": "2d30e6c2-b078-4bda-bc42-4adf6eca7bc1"
+    }
+  ]
+}

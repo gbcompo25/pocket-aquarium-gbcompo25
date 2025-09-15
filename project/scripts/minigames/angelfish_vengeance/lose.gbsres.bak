@@ -1,0 +1,29 @@
+{
+  "_resourceType": "script",
+  "id": "bd949987-db7c-45c7-8ec3-d5dbc3f2ff04",
+  "name": "Minigames/Angelfish Vengeance/Lose",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_20",
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "c5baa757-09a5-43d5-9659-cf1f41d54ece",
+        "x": {
+          "type": "number",
+          "value": 2
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "46ae9cec-8c4f-4216-a518-21f897b84359"
+    }
+  ]
+}

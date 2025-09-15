@@ -1,0 +1,45 @@
+{
+  "_resourceType": "actor",
+  "id": "53fc86a3-bdf1-4b6a-b078-c6481342f0ad",
+  "name": "Fish Info Button",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "cf869ab6-c056-465f-bbbc-3b16f931f001",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_34",
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "948b8b73-a68a-4a34-aa7d-2e702010cfe9",
+        "x": {
+          "type": "number",
+          "value": 1
+        },
+        "y": {
+          "type": "number",
+          "value": 1
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "f959e9d7-459c-4aa8-9548-fe1ccb4bcae4"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 2,
+  "y": 2,
+  "_index": 5
+}

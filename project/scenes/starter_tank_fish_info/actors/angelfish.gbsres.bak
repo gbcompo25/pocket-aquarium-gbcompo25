@@ -1,0 +1,86 @@
+{
+  "_resourceType": "actor",
+  "id": "6587d271-8393-4d96-b40d-d16ddae2f5ae",
+  "name": "Angelfish",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "82836585-b37a-4398-8f1b-cd5e05d65947",
+  "prefabId": "",
+  "direction": "right",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_1",
+  "script": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "cc26d6c3-f596-4be9-8561-5dbf53429d68",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 8,
+        "y": 8,
+        "directionType": "direction",
+        "otherActorId": "$self$",
+        "direction": "left",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 0,
+        "animSpeed": 15,
+        "lifeTime": 0.85,
+        "loopAnim": true,
+        "destroyOnHit": false,
+        "collisionGroup": "3",
+        "collisionMask": [],
+        "__label": "Bubbles on Click"
+      },
+      "id": "18d13b8f-97f2-423b-a8a2-bc287ca41fe1"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "3"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "9133badb-be7b-4739-bc43-6ccdd54db77c"
+          }
+        ],
+        "false": []
+      },
+      "id": "a160defa-9749-464c-9b35-320ff30a0c09"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 2,
+  "y": 10,
+  "_index": 5
+}

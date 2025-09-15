@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "cb85c459-8ba7-43cf-b30b-9acd4e1014d0",
+  "name": "Clownfish Bio Detail",
+  "symbol": "bg_clownfish_bio_detail",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Clownfish Bio Detail.png",
+  "tileColors": "",
+  "autoColor": false
+}

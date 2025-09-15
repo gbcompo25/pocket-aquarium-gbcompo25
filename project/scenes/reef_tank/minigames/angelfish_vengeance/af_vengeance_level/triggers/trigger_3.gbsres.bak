@@ -1,0 +1,134 @@
+{
+  "_resourceType": "trigger",
+  "id": "8e413c81-6647-4b14-9887-5a92256d70ed",
+  "name": "",
+  "prefabId": "",
+  "x": 13,
+  "y": 33,
+  "symbol": "trigger_5",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 3,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "17"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "f57223e1-f256-4555-bfa8-a98512e184b2",
+              "__collapse": true
+            },
+            "id": "30bf55f5-e4d9-4107-9cd0-36ff10bd9337"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 26
+              },
+              "y": {
+                "type": "number",
+                "value": 34
+              },
+              "moveType": "horizontal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "18320b7a-7cfe-456b-b4da-0155f33446af"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "There are too many\nof them!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "7c553889-2050-40e7-97ce-c2cdee62762e"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "91f5b04c-4c89-4dd7-8757-0104a17a4680",
+              "__collapse": true
+            },
+            "id": "34f15fde-9bd1-413c-8e77-c78b2184599c"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "fa19c3ce-3243-4647-a24c-514938ba7471",
+              "__collapse": true
+            },
+            "id": "05943b9a-2a9d-4c0a-b9b4-805119c6833c"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Kill them all!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "a5e4fd39-fee3-4b83-99e3-b425444a29c1"
+          }
+        ],
+        "false": []
+      },
+      "id": "6b3f9c89-e78e-4d9a-9fda-01edfffa4fd3"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 2
+}

@@ -1,0 +1,234 @@
+{
+  "_resourceType": "script",
+  "id": "05e6e870-081c-4e6c-855c-6e805af55c57",
+  "name": "Minigames/Prickly Pufferfish Ascent/Main Menu",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_30",
+  "script": [
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "67",
+        "items": 3,
+        "option1": "Play",
+        "option2": "Tutorial",
+        "option3": "Back",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "cancelOnLastOption": true,
+        "__collapse": true
+      },
+      "id": "f0ae7a69-9675-4b1a-8f2b-3900ed11db7f"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "67"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "acd60527-6b2f-4105-a9f5-ea5454f35138",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "6c3d2727-b3d8-46d1-9fc8-2c57a1074411"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "8f957113-de9c-4614-b75d-434fdcb0a34a"
+          }
+        ],
+        "false": []
+      },
+      "id": "99660356-8b5b-431e-a44e-e3641b55ea20"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "67"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "07dd8e28-d546-4511-b6a1-8defae87bda0",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "dfc4e2a3-7b73-404e-8c61-6fc93192bc67"
+          },
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "50",
+              "__collapse": true
+            },
+            "id": "7a643303-a260-43a9-b478-3761079efa8e"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "56",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "44f30a97-70e9-4622-a6d5-b4d263752db4"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "ae434f7e-2126-4620-b1db-ae3ffcd2a4c5",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 121
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "61783c0c-a140-4a5d-9677-244d8bb797a4"
+          }
+        ],
+        "false": []
+      },
+      "id": "bd87caf9-1df3-43c7-abe9-c56f1491c87d"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "67"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "07dd8e28-d546-4511-b6a1-8defae87bda0",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "085fc5a2-9186-4b68-b846-155e6a141f8a"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "82",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "f5154108-ef9e-4c4f-82f5-9194ac591cfd"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "ae434f7e-2126-4620-b1db-ae3ffcd2a4c5",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 121
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "39c3eed2-de2d-4a77-bd1a-1f62d4e3deb4"
+          }
+        ],
+        "false": []
+      },
+      "id": "f7374f5e-37c2-4b59-b822-6615a7f658ee"
+    }
+  ]
+}

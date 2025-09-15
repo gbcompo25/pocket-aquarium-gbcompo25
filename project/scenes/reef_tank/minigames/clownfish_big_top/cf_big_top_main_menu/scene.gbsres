@@ -1,0 +1,71 @@
+{
+  "_resourceType": "scene",
+  "id": "cbc6669b-7e74-485b-aa4b-df068d60a1d4",
+  "_index": 6,
+  "name": "Reef Tank/Minigames/Clownfish Big Top/CF Big Top Main Menu",
+  "backgroundId": "f9797237-d2bf-454d-bdd2-d7dfa0cc10a6",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "6525d4d8-0b22-416e-9816-8f0b642895ed",
+    "3f136ec2-06db-4d16-9419-688c5ff709c1"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_11",
+  "x": 72,
+  "y": 1384,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "82",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "ef7995ea-8732-49fc-baff-07997caa1d32"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "d50278ab-c2aa-412c-9966-78c7dd034b35",
+        "__collapse": true
+      },
+      "id": "3f7011dc-9f60-4599-baa4-78cf28fe301e"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "226350fe-eba3-44f7-9a15-aad6200a65ce"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c2aa6d0d-0ed2-4901-8712-79b2fba07853",
+        "__collapse": true
+      },
+      "id": "8fc1511c-8036-49c0-8fc8-e1b68cb22a54"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "b196c519-b035-433a-bb60-873205192365"
+      },
+      "id": "9f36fe5b-eec7-4126-b35c-5934cba258cf"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "autoFadeEventCollapse": true
+}

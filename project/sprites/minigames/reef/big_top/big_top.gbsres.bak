@@ -1,0 +1,101 @@
+{
+  "_resourceType": "sprite",
+  "id": "7e5e9737-ed69-42bf-bb18-c89716c5ad22",
+  "name": "Minigames/Reef/Big Top/Big Top",
+  "symbol": "sprite_minigames_reef_big_t",
+  "numFrames": 10,
+  "filename": "Minigames/Reef/Big Top/Big Top.png",
+  "checksum": "1199f21db9d63a4e73a80d07af161c7765b20bf9",
+  "width": 160,
+  "height": 144,
+  "states": [
+    {
+      "id": "d13edec5-2b7f-44ba-8216-aa92049ba93f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f7f86432-3236-4d17-91e8-cd64d7a5e51b",
+          "frames": [
+            {
+              "id": "a087fa32-fda7-4db1-b552-35de0d593927",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c3ae2c38-7f2d-44a7-b060-3a0bf79023e8",
+          "frames": [
+            {
+              "id": "c0ba5d86-c2ce-434c-a91a-c26efd2ecef3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0f25c8e-6b8b-42af-be03-98ad93f1eb7d",
+          "frames": [
+            {
+              "id": "080a1011-32ed-420f-94a0-160929aab035",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "98c05724-758f-4e41-b7b5-4c3d2558a074",
+          "frames": [
+            {
+              "id": "2ffee779-f4fc-407c-923a-c5d0c481e4c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "785584ac-d33c-4eef-b5f5-83a7618f691d",
+          "frames": [
+            {
+              "id": "672f9013-1b5f-4880-8a49-4304a0f131ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8cd37f8c-fbaf-45b6-93ed-1897d6ce0dc4",
+          "frames": [
+            {
+              "id": "7dafd031-d5a7-49fa-b59e-f370839a3fc3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d5c04df-51bc-42c4-9abb-7a5555f487db",
+          "frames": [
+            {
+              "id": "07d7a1f8-0111-4578-99ad-38dd14084ed7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e778111e-fec4-4799-83e9-28af044afa29",
+          "frames": [
+            {
+              "id": "2670d756-6504-41fa-8525-cc15c8d70bad",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

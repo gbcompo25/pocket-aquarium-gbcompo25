@@ -1,0 +1,64 @@
+{
+  "_resourceType": "actor",
+  "id": "b22c2132-4f7f-4e7a-bf82-cf249400fd4b",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "3b2b91cc-ed4f-4f0f-a8a2-ebf79d263808",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 0.1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_46",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 2
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": false
+      },
+      "id": "552b4607-bd11-49b0-977b-39dfd96f531e"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": -2
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": false
+      },
+      "id": "cf987171-9b3d-4dc4-b2fd-094e6e6cc523"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 8,
+  "y": 16,
+  "_index": 0
+}

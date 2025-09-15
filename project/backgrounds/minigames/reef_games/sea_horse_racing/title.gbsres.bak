@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "6bb6fe95-74da-468f-b78d-0f964176b9bf",
+  "name": "Minigames/Reef Games/Sea Horse Racing/Title",
+  "symbol": "bg_minigames_reef_games_sea_2",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Minigames/Reef Games/Sea Horse Racing/Title.png",
+  "tileColors": "",
+  "autoColor": false
+}

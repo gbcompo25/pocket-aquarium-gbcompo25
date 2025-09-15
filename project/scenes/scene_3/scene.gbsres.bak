@@ -1,0 +1,25 @@
+{
+  "_resourceType": "scene",
+  "id": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+  "_index": 2,
+  "name": "Scene 3",
+  "backgroundId": "7bd578a4-bf4c-4282-bda8-51e48b99c038",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    ""
+  ],
+  "spritePaletteIds": [],
+  "collisions": "0f56+002+0f!003+0f2+003+0f9+00b+0f6+00e+0f6+00e+0f8+00c+0f9+00b+0f8+00c+0f6+00e+0f6+00c+0f8+00c+0f8+00c+0f41+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_3",
+  "x": 136,
+  "y": 240,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "cad67a05-0ef7-45f0-909f-dc7b0c6d076b"
+}

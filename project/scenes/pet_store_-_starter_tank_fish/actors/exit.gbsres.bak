@@ -1,0 +1,45 @@
+{
+  "_resourceType": "actor",
+  "id": "01ac36ae-06fa-42fa-8ee3-7a1b39aedbf7",
+  "name": "Exit",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8d413374-021a-4599-a55d-b0246a010a09",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_19",
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+        "x": {
+          "type": "number",
+          "value": 10
+        },
+        "y": {
+          "type": "number",
+          "value": 6
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "fe7eff7f-99aa-495d-b908-5cf5e7457d08"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 16,
+  "y": 2,
+  "_index": 1
+}

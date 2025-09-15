@@ -1,0 +1,296 @@
+{
+  "_resourceType": "scene",
+  "id": "648dc2e0-97d6-4218-a40b-85c327d2094e",
+  "_index": 5,
+  "type": "POINTNCLICK",
+  "name": "Reef Tank/Fish Details/Clownfish Details",
+  "symbol": "scene_7",
+  "x": 136,
+  "y": 640,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "b0a5ba3f-1e1e-4b3e-8d17-44bd8ac73500",
+  "tilesetId": "",
+  "paletteIds": [
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    null,
+    null,
+    null,
+    null,
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "spritePaletteIds": [
+    "",
+    "7f3f2cb7-9a8e-4abb-bc5d-c215482755bb",
+    "36b5a23d-9f30-4eab-8a24-5824e4852f8c",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "a59baab0-016a-4ff3-8233-d717c62eefaa"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "18",
+        "operation": "set",
+        "other": "rnd",
+        "vectorY": "V0",
+        "value": "0",
+        "minValue": 1,
+        "maxValue": 3,
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "1ec8bc4f-cf15-421a-8661-bb765e76843f"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "18"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "This clownfish is \nimmortal.",
+              "x": 0,
+              "y": 15,
+              "location": "background",
+              "__collapse": false
+            },
+            "id": "4a1d66a7-dde3-446e-8bd8-4a9c3cdcd7ea"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "Clownfish are not \nactually clowns, but\nare instead fish.",
+                    "x": 0,
+                    "y": 15,
+                    "location": "background",
+                    "__collapse": false
+                  },
+                  "id": "770c1b1b-dbbe-47a1-abbb-dfea717eb3e5"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "18"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT_DRAW",
+                        "args": {
+                          "text": "Clownfish normally \nrest in anemones and\nare diurnal.",
+                          "x": 0,
+                          "y": 15,
+                          "location": "background",
+                          "__collapse": false
+                        },
+                        "id": "5a0cf33a-86a0-4dc2-b91c-f76245fb5c5e"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "",
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "bd9dcf7f-e34a-4523-b5a8-755acb1c0009"
+                      }
+                    ]
+                  },
+                  "id": "06094264-c896-449f-a3c7-ecdf5f0056f6"
+                }
+              ]
+            },
+            "id": "0f8d2dea-94cc-4f2e-9b33-b2519a65df38"
+          }
+        ]
+      },
+      "id": "4a9c840c-7bc7-4176-b7cd-3c2c30dc7178"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MUTE_CHANNEL",
+            "args": {
+              "channels": [
+                0,
+                1,
+                3,
+                2
+              ],
+              "__collapse": true
+            },
+            "id": "c829b1c1-31f6-46dd-b3ff-3a65b39c08ea"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "abd0474d-93c6-4b00-a37b-615d1b10ad3a"
+          }
+        ]
+      },
+      "id": "f0e7d7ef-8e43-451b-85b7-436ddb455b4b"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Click",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "026b1590-8e8d-4ded-b83f-16d3da952327"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.8,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "36f36073-adeb-4d4b-9566-73bd5e74b177"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "2be138c7-a8a8-4025-80ea-44333fa37fc7"
+          }
+        ]
+      },
+      "id": "8fbf808b-d628-4b9d-b73c-5880f570da66"
+    },
+    {
+      "command": "EVENT_MUTE_CHANNEL",
+      "args": {
+        "channels": [
+          2,
+          0
+        ],
+        "__collapse": true
+      },
+      "id": "87e62ac7-dc51-4294-ab10-4f6f48a7c25b"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "",
+  "labelColor": "blue",
+  "autoFadeEventCollapse": true
+}

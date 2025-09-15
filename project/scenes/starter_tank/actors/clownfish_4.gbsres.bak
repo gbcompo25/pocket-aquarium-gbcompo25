@@ -1,0 +1,45 @@
+{
+  "_resourceType": "actor",
+  "id": "9caa4b7c-5aa1-4ee1-bf92-0621dae5133a",
+  "name": "Clownfish",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d484dc95-2036-4e2a-89d8-9523b3d6d543",
+  "prefabId": "",
+  "direction": "left",
+  "moveSpeed": 0.25,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_2",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 10
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "moveType": "horizontal",
+        "useCollisions": true
+      },
+      "id": "94265603-2659-4228-8121-4f0f84edf608"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 14,
+  "y": 13,
+  "_index": 3
+}

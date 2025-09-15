@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "4b286533-05e2-4aa2-a68d-b823837b6626",
+  "name": "Creative Name Studios",
+  "symbol": "bg_creative_name_studios",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Creative Name Studios.png",
+  "tileColors": "00168+"
+}

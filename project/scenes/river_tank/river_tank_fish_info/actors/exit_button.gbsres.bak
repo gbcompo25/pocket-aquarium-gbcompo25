@@ -1,0 +1,45 @@
+{
+  "_resourceType": "actor",
+  "id": "518c38be-0aea-4641-a7ff-335caa7e4a87",
+  "name": "Exit Button",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8d413374-021a-4599-a55d-b0246a010a09",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_45",
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "27a5296f-186d-4bb2-9127-f48053571924",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 8
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "1ce0584c-6d06-4a12-b69f-6bdaa5a11a67"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 1,
+  "y": 1,
+  "_index": 6
+}

@@ -1,0 +1,121 @@
+{
+  "_resourceType": "trigger",
+  "id": "0381fb7e-f01c-4278-a1ef-43ad7702a595",
+  "name": "PS1",
+  "prefabId": "",
+  "x": 8,
+  "y": 8,
+  "symbol": "trigger_3",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Bubble",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "4fa87a5f-0bdc-4955-a69f-33b45c09b6d0"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "b825bdba-2021-4e8b-a352-00885a6f4e4f"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "739c1919-a74a-434d-a002-37cec8fffd1d",
+              "spriteStateId": "PS1 - On",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "5e4b0b20-5c9d-4652-8026-076440557e39"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Oh! I forgot, I'm\nin the middle of\nan intense fight!",
+                "*Really cool song\nplays*",
+                "Man I wish I was\nable to hear it\nover Bedroom.uge.",
+                "Who installed this\nsong in my house\nanyways?"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 8,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 6,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "1167bc0e-9e3c-44a1-89e1-a353528ab4f4"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Bubble",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "c2ff1999-ad28-441e-9f83-064cb61c1808"
+          }
+        ]
+      },
+      "id": "646d0527-d67c-4536-a638-f12e60216483"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "0db278e9-3668-4124-a823-727ecfd00d02"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "",
+        "loopAnim": true,
+        "__collapse": false
+      },
+      "id": "ee0b83b5-41be-4054-9ca6-285fe1fb5c90"
+    }
+  ],
+  "_index": 2
+}

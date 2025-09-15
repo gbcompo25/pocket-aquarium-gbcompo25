@@ -1,0 +1,69 @@
+{
+  "_resourceType": "actor",
+  "id": "bda6c05b-09b2-4fa8-8e82-c7aaa7fd6492",
+  "name": "Lvl 1 - Spot 1",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "15010f57-bb9d-40cb-bc09-9223f95a8b30",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_60",
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "27",
+        "value": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "6e08c54e-74f9-4b98-b371-3a4a0078075d"
+    },
+    {
+      "command": "EVENT_ACTOR_GET_POSITION",
+      "args": {
+        "actorId": "$self$",
+        "vectorX": "77",
+        "vectorY": "78",
+        "__collapse": false,
+        "__comment": false
+      },
+      "id": "dee90c9f-20a6-4554-8921-7b931e7b896b"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "b58f652d-ce34-4b19-b05c-f0d59b17763c",
+        "$variable[V0]$": {
+          "type": "variable",
+          "value": "77"
+        },
+        "$variable[V1]$": {
+          "type": "variable",
+          "value": "78"
+        },
+        "$actor[0]$": "3ef0f3f9-317e-47ea-8436-13a6faa8cc7f",
+        "__comment": false,
+        "__collapse": false
+      },
+      "id": "33efb246-c0f9-43f7-9fff-ea9e6071ed16"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 6,
+  "y": 11,
+  "_index": 0
+}

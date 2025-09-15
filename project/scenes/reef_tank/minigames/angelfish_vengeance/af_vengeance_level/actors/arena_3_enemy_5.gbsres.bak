@@ -1,0 +1,159 @@
+{
+  "_resourceType": "actor",
+  "id": "606469f3-008a-4025-a270-f0285b6aaad9",
+  "name": "Arena 3 Enemy 5",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "87b6b048-f9a9-4116-af06-3bb2769a239d",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_77",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "2ecd06ba-7d7d-4dd3-8d01-9fa4144dee5d",
+      "children": {}
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "projectile",
+        "spriteSheetId": "719f1af8-ec31-4404-b3ea-8084df2c4246",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 3,
+        "y": -1,
+        "directionType": "target",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 0,
+        "angleVariable": "0",
+        "targetActorId": "player",
+        "initialOffset": 0,
+        "speed": 2,
+        "animSpeed": 15,
+        "lifeTime": 2,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "3",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "fcf9ef0d-9bf4-4e80-8581-46aaec07d4e6",
+      "children": {}
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.7,
+        "frames": 30,
+        "__collapse": false
+      },
+      "id": "ef20cfc6-814e-4b8d-a441-d8e463cec97a",
+      "children": {}
+    }
+  ],
+  "hit1Script": [
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "L1",
+        "__collapse": true
+      },
+      "id": "5fe97475-1fc1-4415-895f-d57fd9f3a2f7",
+      "children": {}
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "gte",
+          "valueA": {
+            "type": "variable",
+            "value": "L1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "39",
+              "__collapse": true
+            },
+            "id": "1defc571-1ad3-4e71-a161-afdb10710bed"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L1",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "473a0f09-c8c1-4f3d-ae70-dae9368ab9fb"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "9ef04c39-e5d4-4af3-b654-86771de919c9",
+              "__collapse": true
+            },
+            "id": "6fc2d3a2-733c-48f0-9f1d-31a42f35be87"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "d4c9e33c-c853-4911-881e-7b5d4743b4c7",
+            "children": {}
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "9df5f63f-ea47-447e-9b14-cb2dbafb697d",
+              "__collapse": true
+            },
+            "id": "05e1c4f1-5bc4-41e6-b8df-2d81baf52bc6",
+            "children": {}
+          }
+        ]
+      },
+      "id": "d5665865-e734-4017-a543-5b794c9d3ef8"
+    }
+  ],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 26,
+  "y": 29,
+  "_index": 12
+}

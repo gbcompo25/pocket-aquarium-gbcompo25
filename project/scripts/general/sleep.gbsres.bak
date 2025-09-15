@@ -1,0 +1,666 @@
+{
+  "_resourceType": "script",
+  "id": "6bc415cf-412f-4a2a-be60-b744f69f0a8e",
+  "name": "General/Sleep",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_21",
+  "script": [
+    {
+      "command": "EVENT_FADE_OUT",
+      "args": {
+        "speed": "2",
+        "__collapse": true
+      },
+      "id": "5aadae4e-a1a0-4cb3-a44d-6f40fee4e50c"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_BACKGROUND",
+      "args": {
+        "palette0": "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc",
+        "palette1": "0c4340e8-6b71-4658-a5d4-28b778b218a2",
+        "palette2": "ca0a0ca3-6095-4d9f-b027-4eb2f89524fc",
+        "palette3": "809d00b2-d415-4f42-99a5-9a19cd46dec5",
+        "palette4": "acf027ef-bb04-4ee0-88b0-86a55ccd377a",
+        "palette5": "2ba4128f-41e2-4491-b18f-d77615c3116c",
+        "palette6": "117b820f-687e-4482-8f63-afe75223f3ed",
+        "palette7": "d9895f57-d8f3-4d0e-baf8-03376b2e0a5c",
+        "__collapse": false
+      },
+      "id": "dc5daef6-f2d4-4e88-b82b-52181bd739db"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "13"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "63",
+              "__collapse": true
+            },
+            "id": "5bd02729-0931-4d0c-bd38-a9eea22457e6"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "51",
+              "operation": "sub",
+              "other": "val",
+              "vectorY": "V0",
+              "value": 2,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": true,
+              "__collapse": true
+            },
+            "id": "d57851a0-1ef3-42c2-870f-a05840ebc2a0"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "1"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "52",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 2,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": true
+                  },
+                  "id": "39428a1b-1728-48e2-8b02-c8d8a5320f01"
+                }
+              ],
+              "false": []
+            },
+            "id": "26178d18-8aa9-4c68-8ad4-b672fdead8ed"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "3"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "53",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 2,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": true
+                  },
+                  "id": "d7c936a7-c327-47ea-a152-8b878d5b317e"
+                }
+              ],
+              "false": []
+            },
+            "id": "c4d5abd5-79c8-4b60-a2a8-66b98ad77b4c"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "4"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "54",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 2,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": true
+                  },
+                  "id": "dd0ff8da-0e01-41f6-bfa9-f58c73108705"
+                }
+              ],
+              "false": []
+            },
+            "id": "9d5d510d-12af-415c-828c-6df08c760bb4"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "5"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "50",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 2,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": true
+                  },
+                  "id": "a14b2386-bb0c-45ed-8940-33772d49be3b"
+                }
+              ],
+              "false": []
+            },
+            "id": "4918e81c-cb36-46c0-bd5f-5a7861a3c272"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "55",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "878e061d-6701-4701-a3ff-c88ce97aa300"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "58b53bbb-d374-4787-91de-5e4dbd555e8c"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "11",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "40fe9b56-54e2-4733-a99a-df6bc2712f53"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "12",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "65f9a884-096a-47b6-be29-991279cedd99"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "14",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "2fb68f10-4f1a-4bb1-92c5-0d639ead1967"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "15",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "f9b0a9f9-12d9-4c3f-a0ee-b457e553a84e"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "56",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "95302a96-25a3-48bc-8244-fe2064149562"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "c29191c1-b364-4907-9552-4cb1a81dd7cf"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "513f8052-e517-448d-9de4-84ff9b1bd882",
+              "__collapse": true
+            },
+            "id": "0ecd6c06-f802-4306-a82b-f2699733732e"
+          },
+          {
+            "command": "EVENT_MUSIC_PLAY",
+            "args": {
+              "musicId": "55fc335f-ef7a-47ff-91c1-496d008e030f",
+              "__collapse": true
+            },
+            "id": "25cf8b21-34e8-4d5e-ada2-602646b72a0c"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": "2",
+              "__collapse": true
+            },
+            "id": "5d962163-513d-4096-b12b-25958e77421b"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "63",
+              "__collapse": true
+            },
+            "id": "2ea7f135-0db8-4a7c-9d7d-c65a07175b66"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "51",
+              "operation": "sub",
+              "other": "val",
+              "vectorY": "V0",
+              "value": 3,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": true,
+              "__collapse": true
+            },
+            "id": "774241ac-1644-49ad-90c1-3730391bab81"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "1"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "52",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 3,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": false
+                  },
+                  "id": "eb8c43b2-8ebb-4234-baa6-63444a10bd3d"
+                }
+              ],
+              "false": []
+            },
+            "id": "df38885d-cc64-40a7-bddc-71f75136cdf5"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "3"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "53",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 3,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": false
+                  },
+                  "id": "e4aec805-35c2-477f-9278-2ab356ae4501"
+                }
+              ],
+              "false": []
+            },
+            "id": "b3a561e1-e374-48c6-83be-9562ff94b139"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "4"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "54",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 3,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": false
+                  },
+                  "id": "10c11621-c750-490a-82df-bd53b4d42134"
+                }
+              ],
+              "false": []
+            },
+            "id": "29879c7d-d30d-4e84-b9d2-e3de1d3b5f91"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "5"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": false,
+              "__label": "Pufferfish Unfed"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_VARIABLE_MATH",
+                  "args": {
+                    "vectorX": "50",
+                    "operation": "sub",
+                    "other": "val",
+                    "vectorY": "V0",
+                    "value": 3,
+                    "minValue": "0",
+                    "maxValue": "32767",
+                    "clamp": true,
+                    "__collapse": true
+                  },
+                  "id": "74ae0dad-eac8-40de-865f-274bdfbc1608"
+                }
+              ],
+              "false": []
+            },
+            "id": "efe9fb2e-e089-4f0f-8426-8a951e10c9db"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "55",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "e5dee6c3-db15-4ea5-ba09-b14dd8b288c4"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "6c13d1b5-ebda-4e49-a56c-ac2f06e3fc29"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "11",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "1cfc9859-bc6c-46f4-89fd-a0ced6b1f312"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "12",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "80183313-8645-40da-91f5-310a3d2f9646"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "14",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "41b88c00-de4d-4cac-9992-22bec414e1c7"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "15",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "cea3f985-f9cf-4243-8194-3d3f88bd71e1"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "56",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "458d8750-c607-4599-b02e-61210dc804da"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "cf9e7ee4-950f-4341-bc62-f425953600ff"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "513f8052-e517-448d-9de4-84ff9b1bd882",
+              "__collapse": true
+            },
+            "id": "2508b712-b566-48c5-988a-300dd0b323a8"
+          },
+          {
+            "command": "EVENT_MUSIC_PLAY",
+            "args": {
+              "musicId": "55fc335f-ef7a-47ff-91c1-496d008e030f",
+              "__collapse": true
+            },
+            "id": "bcf3ef6c-4420-4dc3-a7db-fdad3aaae55c"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": "2",
+              "__collapse": true
+            },
+            "id": "f33d6385-adb0-4209-801d-675581ce0026"
+          }
+        ]
+      },
+      "id": "c8e7e47c-30f3-4d0d-8967-b7e38c48b6e8"
+    }
+  ]
+}

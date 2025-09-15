@@ -1,0 +1,105 @@
+{
+  "_resourceType": "script",
+  "id": "01f3f7cf-0c9a-4ddd-8fcc-4e903cde5ceb",
+  "name": "General/Feed Reef Tank Poop",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_6",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "511"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__label": "Random Odds",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "18",
+              "operation": "set",
+              "other": "rnd",
+              "vectorY": "V0",
+              "value": "0",
+              "minValue": 1,
+              "maxValue": 5,
+              "clamp": false,
+              "__collapse": false
+            },
+            "id": "50760ca9-3308-454b-81e1-d20d67cb4515"
+          }
+        ],
+        "false": []
+      },
+      "id": "79e888c1-1283-4af4-928c-ded5878a87b9"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "18"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 5
+          }
+        },
+        "__collapseElse": true,
+        "__label": "If Dirty",
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_PALETTE_SET_BACKGROUND",
+            "args": {
+              "palette0": "9e4f829e-d0c9-4381-ae3c-af0520453018",
+              "palette1": "a58e1ba8-ce43-45f6-bf3c-f72642477252",
+              "palette2": "898763fe-7559-4d91-bdf2-ab6104dce7a6",
+              "palette3": "cee83f66-505d-4dcf-b29c-f5abf35143f7",
+              "palette4": "9573bb6a-b157-4b31-ac2e-bd9718da59fb",
+              "palette5": "ca1da8a3-7e51-4089-8eab-5c2e6d565f8b",
+              "palette6": "keep",
+              "palette7": "keep",
+              "__collapse": false
+            },
+            "id": "a91e8ebc-48ff-46d8-9aae-91ecdcf5b29b"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "510",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "d6a3bc62-60b2-4af2-ad87-201f996a6db2"
+          }
+        ],
+        "false": []
+      },
+      "id": "40defc61-84c7-43f7-afe6-f657afed7106"
+    }
+  ]
+}

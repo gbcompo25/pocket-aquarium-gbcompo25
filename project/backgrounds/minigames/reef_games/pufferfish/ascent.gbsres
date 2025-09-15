@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "f25bc03d-9ca6-4c2a-8bce-3f9856ea4e2d",
+  "name": "Minigames/Reef Games/Pufferfish/Ascent",
+  "symbol": "bg_minigames_reef_games_puf_1",
+  "width": 20,
+  "height": 125,
+  "imageWidth": 160,
+  "imageHeight": 1000,
+  "filename": "Minigames/Reef Games/Pufferfish/Ascent.png",
+  "tileColors": "",
+  "autoColor": false
+}

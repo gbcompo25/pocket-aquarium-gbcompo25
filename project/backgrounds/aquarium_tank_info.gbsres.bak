@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "3d7d979b-9df2-4406-9c64-7c0f5eaf432f",
+  "name": "Aquarium Tank Info",
+  "symbol": "bg_aquarium_tank_info",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Aquarium Tank Info.png",
+  "tileColors": "",
+  "autoColor": false
+}

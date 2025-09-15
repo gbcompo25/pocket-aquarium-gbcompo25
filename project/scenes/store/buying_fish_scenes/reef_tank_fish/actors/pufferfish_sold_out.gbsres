@@ -1,0 +1,67 @@
+{
+  "_resourceType": "actor",
+  "id": "1d922f54-f36f-4dd6-a69f-0469220136e2",
+  "name": "Pufferfish Sold Out",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "3698f120-7b52-43a5-95c7-9840359a9cb4",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_14",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "5"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "6cbe86aa-467f-4b8e-ae6f-76898499909e"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "4827b495-00a2-4906-86b0-56afa372603b"
+          }
+        ]
+      },
+      "id": "48c48dde-af45-4511-abee-661d6bbbee73"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 16,
+  "y": 14,
+  "_index": 8
+}

@@ -1,0 +1,128 @@
+{
+  "_resourceType": "sprite",
+  "id": "76b395f9-45c6-4cd0-bb33-82c0da7af512",
+  "name": "Minigames/Reef/Pufferfish/Bloon",
+  "symbol": "sprite_minigames_reef_puffe",
+  "numFrames": 2,
+  "filename": "Minigames/Reef/Pufferfish/Bloon.png",
+  "checksum": "e59eb56a7236b147dbbff05856328b20ea4c0ebb",
+  "width": 32,
+  "height": 16,
+  "states": [
+    {
+      "id": "1f96f6a2-09a2-437c-b6bf-ccb593af9d27",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "0b4e6485-0fe1-4855-a7b4-09c824dc575a",
+          "frames": [
+            {
+              "id": "b6c3b5bd-4a4c-49c9-9937-ed7b52d67880",
+              "tiles": [
+                {
+                  "id": "8d7967cc-7c9a-4437-8fc6-fcd2df72a408",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "cea8d373-5f60-49b0-b8bd-2fd8ae6122b5",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f19ab0e7-51bd-4f82-baca-972c473cb0e5",
+          "frames": [
+            {
+              "id": "2a788bbb-377d-4cfe-b732-52e904ce5670",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "650b19cc-823c-4bee-a172-6aebe152115f",
+          "frames": [
+            {
+              "id": "c37d0595-227b-42b8-86cb-69131a781b7a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6b67d6eb-a4d6-4278-9563-008d5ad0ee0b",
+          "frames": [
+            {
+              "id": "a37c9c53-2c66-4513-84f4-65fd5805a08c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dadb5103-edc7-4477-bcca-5d2ee2a21cf9",
+          "frames": [
+            {
+              "id": "31310ad5-dd01-4e7f-8586-6933a22e0d12",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d069347b-3634-42e8-a17a-976d4afb982f",
+          "frames": [
+            {
+              "id": "32d8b747-affc-45a3-a15d-a3dd0dbcc17f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7a9b8c14-d493-47ec-a32c-ddf6f8b5a5ad",
+          "frames": [
+            {
+              "id": "dfe07f0f-1c55-4f28-96d4-038950b458c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "45616ff6-7dc5-4ac4-9853-fd75aa6ca46c",
+          "frames": [
+            {
+              "id": "f3e09ab5-9361-4d6b-bb14-ce1de4b47239",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 2,
+  "boundsY": 5,
+  "boundsWidth": 13,
+  "boundsHeight": 11,
+  "animSpeed": 15
+}

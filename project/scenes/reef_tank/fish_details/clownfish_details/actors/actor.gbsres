@@ -1,0 +1,203 @@
+{
+  "_resourceType": "actor",
+  "id": "87a3837d-fb56-4887-95b2-7c8c41df3203",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "47b06c00-fbc5-4d51-89a4-81260470d30f",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_21",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "51"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 5
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Happiness - 5",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "c4d244bc-e7b5-4db6-a9ce-3b6559fd3d6a"
+          }
+        ],
+        "false": []
+      },
+      "id": "0aed9594-cbfe-4f09-b676-6424e5712eb5"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "51"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 4
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Happiness - 4",
+              "loopAnim": true,
+              "__collapse": false
+            },
+            "id": "2e0989d5-49b2-4e30-a15b-e9484fbc6ec1"
+          }
+        ],
+        "false": []
+      },
+      "id": "4ca2fbe7-b759-4d62-9702-ca17d9e4e373"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "51"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Happiness - 3",
+              "loopAnim": true,
+              "__collapse": false
+            },
+            "id": "910bdcf7-3f14-49ba-83bb-3647675fcd46"
+          }
+        ],
+        "false": []
+      },
+      "id": "b8212512-e3be-4d29-b0a8-dcf9587ca9d5"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "51"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Happiness - 2",
+              "loopAnim": true,
+              "__collapse": false
+            },
+            "id": "5614c52f-b17d-4788-a6b8-a55fe54c816a"
+          }
+        ],
+        "false": []
+      },
+      "id": "55ba209e-429d-491a-ae67-4b8b968c3f0f"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "51"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Happiness - 1",
+              "loopAnim": true,
+              "__collapse": false
+            },
+            "id": "eb10bde2-c0ea-4404-8e50-25ba9821af57"
+          }
+        ],
+        "false": []
+      },
+      "id": "20aad606-208b-454a-b834-504f901aa37e"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 15,
+  "y": 7,
+  "_index": 1
+}

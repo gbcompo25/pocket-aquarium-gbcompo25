@@ -1,0 +1,43 @@
+{
+  "_resourceType": "actor",
+  "id": "f38256f1-4aac-4eae-82d8-872e258e159c",
+  "name": "B-Button",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "57320d13-34da-4d27-ba9d-afae5d21adda",
+  "prefabId": "",
+  "direction": "up",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_53",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": false
+      },
+      "id": "ecc0d409-daf8-4ba7-b49d-fe8a1bf09082"
+    },
+    {
+      "command": "EVENT_ACTOR_START_UPDATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "40bd1558-5aca-4f15-a859-f06e1d7d13a2"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 9,
+  "y": 3,
+  "_index": 16
+}

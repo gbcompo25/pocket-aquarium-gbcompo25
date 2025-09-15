@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "0ceb7bf1-fba0-4f16-81de-61a44485d660",
+  "name": "Minigames/Reef Games/Angelfish Vengeance/Title",
+  "symbol": "sprite_minigames_reef_angel_1",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Minigames/Reef Games/Angelfish Vengeance/Title.png",
+  "tileColors": "0040+01b+00a+01a+00a+01a+00a+01a+00a+01a+00a+019+00b+02!018+00b+019+00b+019+00b+02!019+00a+01a+00a+019+0042+",
+  "autoColor": false
+}

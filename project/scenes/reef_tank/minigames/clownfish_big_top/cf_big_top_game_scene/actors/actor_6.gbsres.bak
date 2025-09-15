@@ -1,0 +1,80 @@
+{
+  "_resourceType": "actor",
+  "id": "e3189ed5-fba1-4b4b-a570-d73667ab6164",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "719f1af8-ec31-4404-b3ea-8084df2c4246",
+  "prefabId": "",
+  "direction": "up",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_52",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "a3184366-ebe6-4e9a-b1e9-05dd6bb5d08d"
+    },
+    {
+      "command": "EVENT_ACTOR_START_UPDATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "9ddcc997-6079-4a5c-9389-6d8ee2d5b41b"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "23"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SHOW",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "6fc2231a-a6d7-4d35-8264-5082ad3974fb"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_HIDE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "8abf20f5-0af7-4819-ac69-22c50d03cfe5"
+          }
+        ]
+      },
+      "id": "4d05f49c-cac7-4e2d-92a6-7eb4333e9508"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 12,
+  "y": 5,
+  "_index": 5
+}

@@ -1,0 +1,108 @@
+{
+  "_resourceType": "trigger",
+  "id": "f5d3f2ff-4fd0-4af4-adc4-7e0f27d6f6f6",
+  "name": "Arcade Machine trigger",
+  "prefabId": "",
+  "x": 16,
+  "y": 3,
+  "symbol": "trigger_5",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 3,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Bubble",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "4d2575b1-60bd-422c-854c-751ddc2f7604"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "90dc60d0-5ab7-4d43-ade6-308d211b6238"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "I wish I could get\nthis old thing out\nof demo mode..."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "c9511f64-8bc1-4c51-bb68-7adc143c4ca0"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Bubble",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "fbfa5952-103e-4c14-8cb1-ea1611d7c65a"
+          }
+        ]
+      },
+      "id": "b7a5c22f-f4a9-4d19-a875-6aa12826b95b"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "9c828a4d-cbe6-4d48-8d8d-5759f5cb50ad"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "",
+        "loopAnim": true,
+        "__collapse": false
+      },
+      "id": "baccad45-3e91-4d5a-b45f-49084fa1dfbd"
+    }
+  ],
+  "_index": 4
+}

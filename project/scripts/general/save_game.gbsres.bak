@@ -1,0 +1,125 @@
+{
+  "_resourceType": "script",
+  "id": "513f8052-e517-448d-9de4-84ff9b1bd882",
+  "name": "General/Save Game",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_34",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "75"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SAVE_DATA",
+            "args": {
+              "saveSlot": 0,
+              "__scriptTabs": "save",
+              "__collapse": true
+            },
+            "children": {
+              "true": [],
+              "load": []
+            },
+            "id": "37e7178e-0f90-405f-b692-a0554fbde679"
+          }
+        ],
+        "false": []
+      },
+      "id": "fde12eb3-7421-4e62-9a57-3676e488a89a"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "75"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SAVE_DATA",
+            "args": {
+              "saveSlot": 1,
+              "__scriptTabs": "save",
+              "__collapse": true
+            },
+            "children": {
+              "true": [],
+              "load": []
+            },
+            "id": "9b82e5de-3818-4a5b-b01a-ccf2ddf07428"
+          }
+        ],
+        "false": []
+      },
+      "id": "8a309972-08bd-46bd-9bfa-89286a27af1a"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "75"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SAVE_DATA",
+            "args": {
+              "saveSlot": 2,
+              "__scriptTabs": "save",
+              "__collapse": true
+            },
+            "children": {
+              "true": [],
+              "load": []
+            },
+            "id": "b665b386-becd-45af-93ff-9b2f4437fd11"
+          }
+        ],
+        "false": []
+      },
+      "id": "f75c91f5-b598-49f4-b415-1373567db44d"
+    }
+  ]
+}

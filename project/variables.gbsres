@@ -1,0 +1,560 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "Money",
+      "symbol": "var_money"
+    },
+    {
+      "id": "1",
+      "name": "Reef Fish - Blue Tang Owned",
+      "symbol": "var_reef_fish_blue_tang_own"
+    },
+    {
+      "id": "2",
+      "name": "Starter Tank Yes or N",
+      "symbol": "var_starter_tank_yes_or_n"
+    },
+    {
+      "id": "3",
+      "name": "Reef Fish - Angelfish Owned",
+      "symbol": "var_reef_fish_angelfish_own"
+    },
+    {
+      "id": "4",
+      "name": "Reef Fish - Seahorse Owned",
+      "symbol": "var_reef_fish_seahorse_owne"
+    },
+    {
+      "id": "5",
+      "name": "Reef Fish - Pufferfish Owned",
+      "symbol": "var_reef_fish_pufferfish_ow"
+    },
+    {
+      "id": "6",
+      "name": "Purchase",
+      "symbol": "var_purchase_0"
+    },
+    {
+      "id": "7",
+      "name": "Food Selection",
+      "symbol": "var_food_selection"
+    },
+    {
+      "id": "8",
+      "name": "Raffle Tickets",
+      "symbol": "var_raffle_tickets"
+    },
+    {
+      "id": "9",
+      "name": "Food Basic",
+      "symbol": "var_food_basic"
+    },
+    {
+      "id": "10",
+      "name": "Food Fancy",
+      "symbol": "var_food_fancy"
+    },
+    {
+      "id": "11",
+      "name": "Clownfish Big Top - Played?",
+      "symbol": "var_clownfish_big_top_playe"
+    },
+    {
+      "id": "12",
+      "name": "Seahorse Racing - Played?",
+      "symbol": "var_seahorse_racing_played_"
+    },
+    {
+      "id": "13",
+      "name": "Reef Fish - Fed",
+      "symbol": "var_reef_fish_fed"
+    },
+    {
+      "id": "14",
+      "name": "AF Vengeance - Played?",
+      "symbol": "var_af_vengeance_played_"
+    },
+    {
+      "id": "15",
+      "name": "Blue Tang Hideaway - Played?",
+      "symbol": "var_blue_tang_hideaway_play"
+    },
+    {
+      "id": "16",
+      "name": "Clownfish Big Top - Countdown timer",
+      "symbol": "var_clownfish_big_top_count"
+    },
+    {
+      "id": "17",
+      "name": "Score",
+      "symbol": "var_score"
+    },
+    {
+      "id": "18",
+      "name": "RNG",
+      "symbol": "var_rng"
+    },
+    {
+      "id": "19",
+      "name": "Clownfish Big Top - Up",
+      "symbol": "var_clownfish_big_top_up_0"
+    },
+    {
+      "id": "20",
+      "name": "Clownfish Big Top - Down",
+      "symbol": "var_clownfish_big_top_down"
+    },
+    {
+      "id": "21",
+      "name": "Clownfish Big Top - Left",
+      "symbol": "var_clownfish_big_top_left"
+    },
+    {
+      "id": "22",
+      "name": "Clownfish Big Top - Right",
+      "symbol": "var_clownfish_big_top_right"
+    },
+    {
+      "id": "23",
+      "name": "Clownfish Big Top - A",
+      "symbol": "var_clownfish_big_top_a"
+    },
+    {
+      "id": "24",
+      "name": "Clownfish Big Top - B",
+      "symbol": "var_clownfish_big_top_b"
+    },
+    {
+      "id": "25",
+      "name": "Blue Tang Hideaway - Strikes",
+      "symbol": "var_blue_tang_hideaway_stri"
+    },
+    {
+      "id": "26",
+      "name": "Minigame Prize Amount",
+      "symbol": "var_minigame_prize_amount"
+    },
+    {
+      "id": "27",
+      "name": "Blue Tang Hideaway - Guess",
+      "symbol": "var_blue_tang_hideaway_gues"
+    },
+    {
+      "id": "28",
+      "name": "Blue Tang Hideaway - Correct?",
+      "symbol": "var_blue_tang_hideaway_corr"
+    },
+    {
+      "id": "29",
+      "name": "Seahorse Racing - Stamina",
+      "symbol": "var_seahorse_racing_stamina"
+    },
+    {
+      "id": "30",
+      "name": "Seahorse Racing - Boost Timer",
+      "symbol": "var_seahorse_racing_boost_t"
+    },
+    {
+      "id": "31",
+      "name": "Seahorse Racing - Racer 1 Boost",
+      "symbol": "var_seahorse_racing_racer_1"
+    },
+    {
+      "id": "32",
+      "name": "Seahorse Racing - Racer 2 Boost",
+      "symbol": "var_seahorse_racing_racer_0"
+    },
+    {
+      "id": "33",
+      "name": "Seahorse Racing - Racer 3 Boost",
+      "symbol": "var_seahorse_racing_racer_2"
+    },
+    {
+      "id": "34",
+      "name": "Seahorse Racing - Player Position",
+      "symbol": "var_seahorse_racing_player_"
+    },
+    {
+      "id": "35",
+      "name": "Seahorse Racing - Race Start",
+      "symbol": "var_seahorse_racing_race_st"
+    },
+    {
+      "id": "36",
+      "name": "Seahorse Racing - Passed 3",
+      "symbol": "var_seahorse_racing_passed_"
+    },
+    {
+      "id": "37",
+      "name": "Seahorse Racing - Passed 2",
+      "symbol": "var_seahorse_racing_passed__0"
+    },
+    {
+      "id": "38",
+      "name": "Seahorse Racing - Passed 1",
+      "symbol": "var_seahorse_racing_passed__1"
+    },
+    {
+      "id": "39",
+      "name": "AF Vengeance - Arena Kills",
+      "symbol": "var_af_vengeance_arena_kill"
+    },
+    {
+      "id": "40",
+      "name": "AF Vengeance - Player Health",
+      "symbol": "var_af_vengeance_player_hea"
+    },
+    {
+      "id": "41",
+      "name": "AF Vengeance - Clam 1",
+      "symbol": "var_af_vengeance_clam_1"
+    },
+    {
+      "id": "42",
+      "name": "Seahorse Racing - Player X",
+      "symbol": "var_seahorse_racing_player__0"
+    },
+    {
+      "id": "43",
+      "name": "AF Vengeance - Main Menu",
+      "symbol": "var_af_vengeance_main_menu"
+    },
+    {
+      "id": "44",
+      "name": "Seahorse Racing - Racer 3 Position",
+      "symbol": "var_seahorse_racing_racer_4"
+    },
+    {
+      "id": "45",
+      "name": "Seahorse Racing - Racer 2 Position",
+      "symbol": "var_seahorse_racing_racer_5"
+    },
+    {
+      "id": "46",
+      "name": "Seahorse Racing - Racer 1 Position",
+      "symbol": "var_seahorse_racing_racer_3"
+    },
+    {
+      "id": "47",
+      "name": "Bedroom - Games Owned",
+      "symbol": "var_bedroom_games_owned"
+    },
+    {
+      "id": "48",
+      "name": "Bedroom - Ready for Bed?",
+      "symbol": "var_bedroom_ready_for_bed_"
+    },
+    {
+      "id": "49",
+      "name": "AF Vengeance - Clam 2",
+      "symbol": "var_af_vengeance_clam_2"
+    },
+    {
+      "id": "50",
+      "name": "Reef Fish - Pufferfish Happiness",
+      "symbol": "var_reef_fish_pufferfish_ha"
+    },
+    {
+      "id": "51",
+      "name": "Reef Fish - Clownfish Happiness",
+      "symbol": "var_reef_fish_clownfish_hap"
+    },
+    {
+      "id": "52",
+      "name": "Reef Fish - Blue Tang Happiness",
+      "symbol": "var_reef_fish_blue_tang_hap"
+    },
+    {
+      "id": "53",
+      "name": "Reef Fish - Angelfish Happiness",
+      "symbol": "var_reef_fish_angelfish_hap"
+    },
+    {
+      "id": "54",
+      "name": "Reef Fish - Seahorse Happiness",
+      "symbol": "var_reef_fish_seahorse_happ"
+    },
+    {
+      "id": "55",
+      "name": "Bedroom - Is Night?",
+      "symbol": "var_bedroom_is_night_"
+    },
+    {
+      "id": "56",
+      "name": "Prickly Pufferfish Ascent - Played?",
+      "symbol": "var_prickly_pufferfish_asce"
+    },
+    {
+      "id": "57",
+      "name": "Bedroom - Go to the store?",
+      "symbol": "var_bedroom_go_to_the_store"
+    },
+    {
+      "id": "58",
+      "name": "Store - Main Menu",
+      "symbol": "var_store_main_menu"
+    },
+    {
+      "id": "59",
+      "name": "Store - Food Menu",
+      "symbol": "var_store_food_menu"
+    },
+    {
+      "id": "60",
+      "name": "Store - Fish Menu",
+      "symbol": "var_store_fish_menu"
+    },
+    {
+      "id": "61",
+      "name": "Store - 5 or 10",
+      "symbol": "var_store_5_or_10"
+    },
+    {
+      "id": "62",
+      "name": "Store - In Tank View?",
+      "symbol": "var_store_in_tank_view_"
+    },
+    {
+      "id": "63",
+      "name": "Info - Total Days",
+      "symbol": "var_info_total_days"
+    },
+    {
+      "id": "64",
+      "name": "Clownfish Big Top - Main Menu",
+      "symbol": "var_clownfish_big_top_main_"
+    },
+    {
+      "id": "65",
+      "name": "Blue Tang Hideaway - Main Menu",
+      "symbol": "var_blue_tang_hideaway_main"
+    },
+    {
+      "id": "66",
+      "name": "Seahorse Racing - Main Menu",
+      "symbol": "var_seahorse_racing_main_me"
+    },
+    {
+      "id": "67",
+      "name": "Prickly Pufferfish Ascent - Main Menu",
+      "symbol": "var_prickly_pufferfish_asce_0"
+    },
+    {
+      "id": "68",
+      "name": "Save 1 - Saved?",
+      "symbol": "var_save_1_saved_"
+    },
+    {
+      "id": "69",
+      "name": "Save 2 - Saved?",
+      "symbol": "var_save_2_saved_"
+    },
+    {
+      "id": "70",
+      "name": "Save 3 - Saved?",
+      "symbol": "var_save_3_saved_"
+    },
+    {
+      "id": "71",
+      "name": "Save 1 - Days",
+      "symbol": "var_save_1_days"
+    },
+    {
+      "id": "72",
+      "name": "Save 2 - Days",
+      "symbol": "var_save_2_days"
+    },
+    {
+      "id": "73",
+      "name": "Save 3 - Days",
+      "symbol": "var_save_3_days"
+    },
+    {
+      "id": "74",
+      "name": "Title Screen - Main Menu",
+      "symbol": "var_title_screen_main_menu"
+    },
+    {
+      "id": "75",
+      "name": "General - Active Save Slot",
+      "symbol": "var_general_active_save_slo"
+    },
+    {
+      "id": "76",
+      "name": "Clownfish Big Top - Hide Actor",
+      "symbol": "var_clownfish_big_top_hide_"
+    },
+    {
+      "id": "77",
+      "name": "Blue Tang Hideaway - Item X",
+      "symbol": "var_blue_tang_hideaway_item"
+    },
+    {
+      "id": "78",
+      "name": "Blue Tang Hideaway - Item Y",
+      "symbol": "var_blue_tang_hideaway_item_0"
+    },
+    {
+      "id": "79",
+      "name": "Blue Tang Hideaway - Random Clue",
+      "symbol": "var_blue_tang_hideaway_rand"
+    },
+    {
+      "id": "80",
+      "name": "Night Fish Owned?",
+      "symbol": "var_night_fish_owned_"
+    },
+    {
+      "id": "81",
+      "name": "Start New Game",
+      "symbol": "var_start_new_game"
+    },
+    {
+      "id": "82",
+      "name": "Practice Time",
+      "symbol": "var_practice_time"
+    },
+    {
+      "id": "83",
+      "name": "Endless Mode!!!",
+      "symbol": "var_endless_mode_"
+    },
+    {
+      "id": "84",
+      "name": "Endless Mode Score",
+      "symbol": "var_endless_mode_score"
+    },
+    {
+      "id": "85",
+      "name": "Seahorse Racing - EM High Score",
+      "symbol": "var_seahorse_racing_em_high"
+    },
+    {
+      "id": "86",
+      "name": "RNG - last",
+      "symbol": "var_rng_last"
+    },
+    {
+      "id": "510",
+      "name": "Is shit tank",
+      "symbol": "var_is_shit_tank"
+    },
+    {
+      "id": "511",
+      "name": "Pufferfish GET PUFFED",
+      "symbol": "var_pufferfish_get_puffed_0"
+    },
+    {
+      "id": "1bc57f81-612a-4af3-aa9d-5254dce31a6a__L0",
+      "name": "Menu Choice",
+      "symbol": "var_menu_choice"
+    },
+    {
+      "id": "09d5f1b0-3dcb-4201-9cee-f9a9df566c83__L0",
+      "name": "Local 0",
+      "symbol": "var_local_0"
+    },
+    {
+      "id": "f88737f8-0a6b-4a40-b09b-c4577e2afabb__L0",
+      "name": "Local 0",
+      "symbol": "var_local_1"
+    },
+    {
+      "id": "3a2545f0-ef32-464b-a0d4-ee5633b5c849__L0",
+      "name": "Local 0",
+      "symbol": "var_local_2"
+    },
+    {
+      "id": "ad840976-8172-41ce-9224-d8cfd29a172b__L0",
+      "name": "Local 0",
+      "symbol": "var_local_3"
+    },
+    {
+      "id": "61cd187e-4786-458a-a735-2da7f95a64ca__L0",
+      "name": "Local 0",
+      "symbol": "var_local_4"
+    },
+    {
+      "id": "f9378a1e-2a93-49a7-a71b-df94eff19edc__L0",
+      "name": "Local 0",
+      "symbol": "var_local_6"
+    },
+    {
+      "id": "90a58b59-992e-47ca-9a91-595c5d785ed6__L0",
+      "name": "stamina",
+      "symbol": "var_stamina"
+    },
+    {
+      "id": "86e80665-15e2-4e4d-9564-7c500d3501a6__L0",
+      "name": "Local 0",
+      "symbol": "var_local_5"
+    },
+    {
+      "id": "dff6314a-1f7b-40f3-b4b5-b88d5bdae611__L0",
+      "name": "Local 0",
+      "symbol": "var_local_7"
+    },
+    {
+      "id": "57bf70a2-6d54-44e6-9921-a9fc78d2f588__L0",
+      "name": "Local 0",
+      "symbol": "var_local_8"
+    },
+    {
+      "id": "5cae7429-a8fb-4d55-a329-9a8b7f307cdc__L0",
+      "name": "Local 0",
+      "symbol": "var_local_9"
+    },
+    {
+      "id": "a1169654-6c92-4a8a-9ac6-136a211b4329__L1",
+      "name": "Local 1",
+      "symbol": "var_local_10"
+    },
+    {
+      "id": "a1169654-6c92-4a8a-9ac6-136a211b4329__L4",
+      "name": "player X",
+      "symbol": "var_player_x"
+    },
+    {
+      "id": "a1169654-6c92-4a8a-9ac6-136a211b4329__L5",
+      "name": "player y",
+      "symbol": "var_player_y"
+    },
+    {
+      "id": "c0cf23e6-328f-44ed-8045-b1edd8942a18__L0",
+      "name": "Local 0",
+      "symbol": "var_local_11"
+    },
+    {
+      "id": "a39d6216-105f-495b-8fc5-6f0ad8145507__L0",
+      "name": "Local 0",
+      "symbol": "var_local_12"
+    },
+    {
+      "id": "4a1e1abc-cabb-4272-9c2e-9ffb49678edd__L2",
+      "name": "Local 2",
+      "symbol": "var_local_13"
+    },
+    {
+      "id": "3ab5bef0-89b4-477d-a29e-417d53f23bf0__L2",
+      "name": "Local 2",
+      "symbol": "var_local_14"
+    },
+    {
+      "id": "28e747c6-e1a5-45b3-a542-556511ec15eb__L2",
+      "name": "Local 2",
+      "symbol": "var_local_15"
+    },
+    {
+      "id": "46f5aa6c-5d27-4912-beb3-9e3099d64703__L0",
+      "name": "Local 0",
+      "symbol": "var_local_16"
+    },
+    {
+      "id": "1d922f54-f36f-4dd6-a69f-0469220136e2__L0",
+      "name": "Local 0",
+      "symbol": "var_local_17"
+    }
+  ]
+}

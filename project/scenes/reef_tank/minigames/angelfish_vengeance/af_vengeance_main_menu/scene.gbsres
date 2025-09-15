@@ -1,0 +1,73 @@
+{
+  "_resourceType": "scene",
+  "id": "1a37e171-61ed-4f5e-b21f-c2398a736208",
+  "_index": 13,
+  "name": "Reef Tank/Minigames/Angelfish Vengeance/AF Vengeance Main Menu",
+  "backgroundId": "0ceb7bf1-fba0-4f16-81de-61a44485d660",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+    "84f17bf8-2b58-4fd4-948c-de95b68f1ae4",
+    "9029e963-8f78-4cd5-af34-fe09f0a5ff7a"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_8",
+  "x": 1704,
+  "y": 1368,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "82",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "57f42b70-9033-40d2-b96c-743cc180338e"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "c4ea5193-82ab-4ffa-a8ec-45f11fa3f81a"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+        "__collapse": true
+      },
+      "id": "0608625f-ba51-478a-a8dd-b9852c3d806a"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "32526434-e058-40bd-9a73-705fcb0240c1",
+        "__collapse": true
+      },
+      "id": "a42c5544-0ac3-4e9f-beff-414c34054473"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "4b21b054-6b27-4104-b5e5-4f4eafc52774",
+        "__collapse": true
+      },
+      "id": "3efb3b51-8244-45e5-bde1-92d803545e46"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6"
+}

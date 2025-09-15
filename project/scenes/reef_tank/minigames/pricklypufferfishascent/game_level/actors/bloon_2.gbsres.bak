@@ -1,0 +1,71 @@
+{
+  "_resourceType": "actor",
+  "id": "ab6b643c-2138-4bad-81c8-68f867e0c379",
+  "name": "Bloon 2",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "76b395f9-45c6-4cd0-bb33-82c0da7af512",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1.1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_20",
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "b5c97da2-dc78-464d-b65b-43ee0712f986"
+      },
+      "id": "736891c0-3c70-4e8b-bdb2-1a9c8a1ca98c"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 12
+        },
+        "y": {
+          "type": "number",
+          "value": 73
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": true
+      },
+      "id": "205db5c7-74c2-4556-a3bd-917928ab20dc"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 12
+        },
+        "y": {
+          "type": "number",
+          "value": 89
+        },
+        "moveType": "horizontal",
+        "useCollisions": false
+      },
+      "id": "5919aae0-2e2c-432d-8252-c217fde2d63a"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 12,
+  "y": 89,
+  "_index": 8
+}

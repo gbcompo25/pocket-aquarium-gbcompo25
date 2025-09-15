@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "f62154f6-3add-4ea3-8526-b189fee333c8",
+  "name": "Bedroom w HUD",
+  "symbol": "bg_bedroom_w_hud",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Bedroom w HUD.png",
+  "tileColors": "00168+",
+  "autoColor": false
+}

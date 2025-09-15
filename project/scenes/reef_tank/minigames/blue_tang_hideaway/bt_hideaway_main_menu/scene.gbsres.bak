@@ -1,0 +1,56 @@
+{
+  "_resourceType": "scene",
+  "id": "02611df2-18be-4c3a-997f-5d4b2cde773c",
+  "_index": 9,
+  "name": "Reef Tank/Minigames/Blue Tang Hideaway/BT Hideaway Main Menu",
+  "backgroundId": "28513fd6-6ab5-43e2-b96e-5882e4a3c876",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "383f6bcf-10a5-42ce-9534-75d9c0c299dc",
+    "f64fb0c9-d009-407b-a990-e9c483b7e50c",
+    "d53cdeb3-aadc-4a55-bf05-08c34baecaa1",
+    "a3c72d10-61c8-4d09-bc4e-2bb69453bd66",
+    "0bb1d538-e912-4386-802e-efd3327f21e9",
+    "4b5c5de9-2b84-4d96-b6ad-a53ae8a7fcc1",
+    "3845e2d5-ba1f-49f6-8fe2-07b19e684ddd",
+    "d12f1faf-eb7c-477a-906a-19f19a26dbeb"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_14",
+  "x": 280,
+  "y": 1384,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "c308a9d9-5397-4fa4-9d9a-1468f18c9020",
+        "__collapse": true
+      },
+      "id": "2fb2eac8-16ab-443f-8444-86aab959a320"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "1d1c52c8-2297-46ce-8013-d9955ee96500"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "eb7f8001-658b-487f-bed6-3a9efa4b09ed"
+      },
+      "id": "9c55dc12-43ed-46f6-adb4-af6fde2eed4e"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "autoFadeEventCollapse": true
+}

@@ -1,0 +1,59 @@
+{
+  "_resourceType": "script",
+  "id": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+  "name": "Minigames/General Scripts/Gen Clean Up",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_8",
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "17",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "680e7ed3-9926-49c5-990b-b5d7f01b73c6"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "26",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "0d782ea5-943a-44c6-b9f2-8d8e5c0b8a03"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "86",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "074c5574-385c-44dc-9fcd-0118474cba7d"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "18",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "452a77b5-6b31-4dc8-b761-1c587090b068"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "_resourceType": "trigger",
+  "id": "802c1847-7995-4f13-907c-bc0bd5f279fe",
+  "name": "Player Finish",
+  "prefabId": "",
+  "x": 109,
+  "y": 6,
+  "symbol": "trigger_2",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_STOP_UPDATE",
+      "args": {
+        "actorId": "dff6314a-1f7b-40f3-b4b5-b88d5bdae611",
+        "__collapse": true
+      },
+      "id": "d8dcf0f7-317c-4ea2-b2c5-3245fa075335"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "578d311e-2319-4d7a-8044-1b047d919cdc",
+        "__collapse": true
+      },
+      "id": "8b54549b-bb23-4450-a21c-1a375343a00f"
+    },
+    {
+      "command": "EVENT_IF_ACTOR_AT_POSITION",
+      "args": {
+        "actorId": "b18944cd-08a6-4806-8bf2-9e4d42b32581",
+        "x": {
+          "type": "number",
+          "value": 108
+        },
+        "y": {
+          "type": "number",
+          "value": 9
+        },
+        "__collapseElse": false,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "38",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "400687f7-b514-4db3-95b0-15b34e998e16"
+          }
+        ],
+        "false": []
+      },
+      "id": "85c40ae6-0df3-47c7-9138-f003b336ac7a"
+    },
+    {
+      "command": "EVENT_IF_ACTOR_AT_POSITION",
+      "args": {
+        "actorId": "d9ef2475-3812-4924-afe4-fff50e2d71fc",
+        "x": {
+          "type": "number",
+          "value": 108
+        },
+        "y": {
+          "type": "number",
+          "value": 12
+        },
+        "__collapseElse": false,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "37",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "17c14da2-ec12-4a91-baea-bfb59d4065b8"
+          }
+        ],
+        "false": []
+      },
+      "id": "199c014a-4dd5-449b-8107-a3120ba0f6b7"
+    },
+    {
+      "command": "EVENT_IF_ACTOR_AT_POSITION",
+      "args": {
+        "actorId": "d9ef2475-3812-4924-afe4-fff50e2d71fc",
+        "x": {
+          "type": "number",
+          "value": 108
+        },
+        "y": {
+          "type": "number",
+          "value": 15
+        },
+        "__collapseElse": false,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "36",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "382408da-232c-4226-bdd0-aaeeef1e8d35"
+          }
+        ],
+        "false": []
+      },
+      "id": "df8972c0-b6ee-446c-955b-99cffa60b0ff"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "34",
+        "value": {
+          "type": "add",
+          "valueA": {
+            "type": "number",
+            "value": 4
+          },
+          "valueB": {
+            "type": "add",
+            "valueA": {
+              "type": "variable",
+              "value": "38"
+            },
+            "valueB": {
+              "type": "add",
+              "valueA": {
+                "type": "variable",
+                "value": "37"
+              },
+              "valueB": {
+                "type": "variable",
+                "value": "36"
+              }
+            }
+          }
+        },
+        "__collapse": true
+      },
+      "id": "7565e9b7-a860-467b-a471-b0574c854942"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "34"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 4
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "SH Racing - 4",
+              "loopAnim": true
+            },
+            "id": "9c590086-d943-41db-8422-e99e12045441"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "34"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "SH Racing - 3",
+                    "loopAnim": true
+                  },
+                  "id": "4a7b10cf-5637-43d6-9f77-e5d57471c810"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "34"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "SH Racing - 2",
+                          "loopAnim": true
+                        },
+                        "id": "c649d15b-c0bd-4375-b23b-91168b97ad4a"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "SH Racing - 1",
+                          "loopAnim": true
+                        },
+                        "id": "703a49b1-c47b-4804-be32-e406f03e9c22"
+                      }
+                    ]
+                  },
+                  "id": "4e9905c5-0d2e-449a-add1-d7f224a7b486"
+                }
+              ]
+            },
+            "id": "5f69b0ee-2005-4f39-8c0b-90cf7c5ed362"
+          }
+        ]
+      },
+      "id": "a9839f1c-119d-4a01-9dd6-a5ee4d78e625"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "17",
+        "value": {
+          "type": "sub",
+          "valueA": {
+            "type": "number",
+            "value": 6
+          },
+          "valueB": {
+            "type": "variable",
+            "value": "34"
+          }
+        },
+        "__collapse": true
+      },
+      "id": "ea71ad5c-9961-4182-807a-c8c0f79c904a"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "34"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 4
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Too bad! Try again\nnext time!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 5,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "1bf75e73-38e3-48f5-9bf9-5d601932bca8"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "34"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Third place isn't \nbad! \n\nYou'll get 'em \nnext time!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 6,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": false
+                  },
+                  "id": "d64c736d-8cab-4e5e-b39e-84b3ccd7682f"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "34"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Second place is \nthe first loser! \n\nYou'll get 'em \nnext time!"
+                          ],
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 6,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30,
+                          "__collapse": false
+                        },
+                        "id": "19ddff99-699e-482a-bf2a-d87c56e893e2"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "First place?!\n\nDo a victory lap!"
+                          ],
+                          "__section": "layout",
+                          "avatarId": "",
+                          "minHeight": 5,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30,
+                          "__collapse": false
+                        },
+                        "id": "3a3e5035-1e58-4013-873f-eabd8e79a2b6"
+                      }
+                    ]
+                  },
+                  "id": "5aa095cf-7ba5-47a1-9c97-7e75fcd57b6f"
+                }
+              ]
+            },
+            "id": "4fd424b2-d669-4501-9861-29029bda10b8"
+          }
+        ]
+      },
+      "id": "5eb41ba8-9996-4e9d-902a-67bc4a9b15a4"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "17c2d14c-8789-4bc1-90cf-5a0671066e12",
+        "__collapse": true
+      },
+      "id": "69a7e646-2ec6-4c9b-94e8-c24166936080"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 0
+}

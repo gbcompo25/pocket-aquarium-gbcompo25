@@ -1,0 +1,128 @@
+{
+  "_resourceType": "sprite",
+  "id": "88311b3c-e213-4698-a0fa-af00f1dc55f3",
+  "name": "Buttons/Interaction Clean",
+  "symbol": "sprite_interaction_clean",
+  "numFrames": 1,
+  "filename": "Buttons/Interaction Clean.png",
+  "checksum": "67c4edc7d13e5ae695cf45612060336778eaa7f5",
+  "width": 16,
+  "height": 16,
+  "states": [
+    {
+      "id": "ae2e0eba-77a8-4bac-9200-1a74567c2f50",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "0659caee-c917-441b-8062-145f6c4dfec2",
+          "frames": [
+            {
+              "id": "e4dcd005-f47e-4bf1-825b-b1db22a7dbd2",
+              "tiles": [
+                {
+                  "id": "f5a1b266-2384-4374-b272-a189a5428a73",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "bbe2f89c-aeec-4831-b17c-b09509afc3fd",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f442c6ba-2ca9-42ea-b743-5aa55b8dcfbb",
+          "frames": [
+            {
+              "id": "8d145257-0f10-4447-a1a5-2efe5a9a6ad1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "24c5c014-aed2-47fa-804e-2c228b6735d1",
+          "frames": [
+            {
+              "id": "21696880-aa6b-4f1c-9376-8cefac819531",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22de8e24-ef0f-430d-8ca4-aea61288f834",
+          "frames": [
+            {
+              "id": "0ca720c3-d916-4dd4-8b72-e13f965189d8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d15d2b40-fa5d-4d49-a1ed-b7f05b1a6bb0",
+          "frames": [
+            {
+              "id": "272eccb6-d54e-40c8-a494-dd2c170e52b9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6006012e-3d46-4909-82ca-430ae79dd103",
+          "frames": [
+            {
+              "id": "d56a78db-6e96-4aa1-8c83-d70b75f104aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a6400b30-a5b1-4b73-b3d1-f66387103796",
+          "frames": [
+            {
+              "id": "4d26e9b2-e672-4033-87d9-8fef5fb04c2f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5743c5fe-b87e-40ab-8933-0c0bcd0b086b",
+          "frames": [
+            {
+              "id": "fcf7ec09-2830-4f19-b914-334d19ee9bd3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

@@ -1,0 +1,483 @@
+{
+  "_resourceType": "actor",
+  "id": "97ef2d50-2062-452f-a79c-9e4a86d1d2d8",
+  "name": "Devilfish",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "b365fea9-9f6b-40c9-b425-f5753fc8c82b",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 0.5,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_89",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "053e9569-34be-4ded-8d66-70558e63231b"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true,
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 89
+              },
+              "y": {
+                "type": "number",
+                "value": 20
+              },
+              "moveType": "vertical",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "8b342c03-4c6d-445e-a5f8-07a2a6c48a2a"
+          },
+          {
+            "command": "EVENT_ACTOR_HIDE",
+            "args": {
+              "actorId": "7eab8a40-f40f-4ab5-a9d3-d6736532729d",
+              "__collapse": true
+            },
+            "id": "13d46691-0fb6-4ebd-ab30-30c57efa2d4b"
+          },
+          {
+            "command": "PT_EVENT_ACTOR_PIN_TO_SCREEN",
+            "args": {
+              "__collapse": true
+            },
+            "id": "270006bd-2e30-4424-9ceb-dad984287e07"
+          },
+          {
+            "command": "PT_EVENT_ACTOR_PIN_TO_SCREEN",
+            "args": {
+              "actorId": "4ef4154a-df32-4304-82c3-0327960e21ac",
+              "__collapse": true
+            },
+            "id": "8ba7011d-856d-47d0-a91a-70dea72ed4a1"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "You'll never stop\nme, old friend!",
+                "I will have my\nprize!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "992828a6-b158-45ec-966b-5a3c1fe72cbc"
+          },
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 80
+              },
+              "y": {
+                "type": "number",
+                "value": 104
+              },
+              "speed": 0.25,
+              "__collapse": true
+            },
+            "id": "2843f8e5-28ed-4695-a5f7-07542288c6ae"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L0",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "5e3ffc23-c501-495a-b6a7-e5a133e6826d"
+          }
+        ],
+        "false": []
+      },
+      "id": "3a0e3a98-2961-4c95-a949-bb4c799cf1eb"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "lte",
+          "valueA": {
+            "type": "variable",
+            "value": "L1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 5
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false,
+        "__comment": false,
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 1,
+              "frames": 30,
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "208b4361-0ff9-4e89-9f23-6cd6c017273a"
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "c38064f8-1103-488a-996f-6dfeb2b406e5",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "target",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "player",
+              "initialOffset": 0,
+              "speed": 3,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "2",
+              "collisionMask": [
+                "player"
+              ],
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "9372d136-f877-4a4c-ae22-05e2c1221820"
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "c38064f8-1103-488a-996f-6dfeb2b406e5",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "target",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "player",
+              "initialOffset": 0,
+              "speed": 3,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "2",
+              "collisionMask": [
+                "player"
+              ],
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "edc053ee-9a5c-45cd-8f12-04d823ffe35a"
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "c38064f8-1103-488a-996f-6dfeb2b406e5",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "target",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "player",
+              "initialOffset": 0,
+              "speed": 3,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "2",
+              "collisionMask": [
+                "player"
+              ],
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "e742b0ff-5dc8-4aae-b8c1-a5778dc1a951"
+          }
+        ],
+        "false": []
+      },
+      "id": "a7d43c87-ec1d-42f9-8456-7f812683d9e8"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "lt",
+          "valueA": {
+            "type": "variable",
+            "value": "L1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 5
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false,
+        "__comment": false,
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 1,
+              "frames": 30,
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "942fcc57-f3d5-4ca1-a6b4-aa6021cb249d"
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "c38064f8-1103-488a-996f-6dfeb2b406e5",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "target",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "player",
+              "initialOffset": 0,
+              "speed": 3,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "2",
+              "collisionMask": [
+                "player"
+              ],
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "86948144-a699-4ba2-84b0-dc60c4eb93fc"
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "c38064f8-1103-488a-996f-6dfeb2b406e5",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "target",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "player",
+              "initialOffset": 0,
+              "speed": 3,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "2",
+              "collisionMask": [
+                "player"
+              ],
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "6e060261-4da8-4309-ba7b-ac8db83e7f07"
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "c38064f8-1103-488a-996f-6dfeb2b406e5",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "target",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "player",
+              "initialOffset": 0,
+              "speed": 3,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "2",
+              "collisionMask": [
+                "player"
+              ],
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "9451a3e0-5c85-4c40-9713-2f326bed6571"
+          }
+        ],
+        "false": []
+      },
+      "id": "0dee0c78-12af-4dbc-91b7-13d815b3cca4"
+    }
+  ],
+  "hit1Script": [
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "L1",
+        "__collapse": true
+      },
+      "id": "8bc431d6-7ff1-4802-a24c-62daf8f105ed",
+      "children": {}
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "gte",
+          "valueA": {
+            "type": "variable",
+            "value": "L1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 15
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "39",
+              "__collapse": true
+            },
+            "id": "4d1838bb-a08b-4a85-a029-040da3f269f5"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L1",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "de2ace1a-b12c-49da-8bf8-7b005238bbc6"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": false
+            },
+            "id": "73dbbd5d-b0cc-4e85-8866-dc65d93dcebc",
+            "children": {}
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "9df5f63f-ea47-447e-9b14-cb2dbafb697d",
+              "__collapse": true
+            },
+            "id": "c3686939-966e-4cad-88b8-b6e6b4593c6e",
+            "children": {}
+          }
+        ]
+      },
+      "id": "b210236c-2f8f-4231-ba03-bf35ab71c413"
+    }
+  ],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 89,
+  "y": 27,
+  "_index": 19
+}

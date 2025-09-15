@@ -1,0 +1,154 @@
+{
+  "_resourceType": "sprite",
+  "id": "74755d7e-459a-415a-a782-ca612b811bd7",
+  "name": "Minigames/Reef/Pufferfish/Floating Platform",
+  "symbol": "sprite_minigames_reef_puffe_1",
+  "numFrames": 2,
+  "filename": "Minigames/Reef/Pufferfish/Floating Platform.png",
+  "checksum": "94e5d75ea9ad327757040a3dc26dead9ee9d5856",
+  "width": 32,
+  "height": 16,
+  "states": [
+    {
+      "id": "ba5fe860-f801-4415-b658-bd353064a897",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "49fad341-5050-4842-90d5-087458ee62df",
+          "frames": [
+            {
+              "id": "2e3fa929-8e9d-4432-8a9d-0a74b2d169a2",
+              "tiles": [
+                {
+                  "id": "f44fe5b3-adbe-46df-8d97-155837e4fe45",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                },
+                {
+                  "id": "21c98cd6-d0d7-4059-945c-90e9c3e31888",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                },
+                {
+                  "id": "775e73de-1448-4df8-b8b7-ccc8f97e94cd",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                },
+                {
+                  "id": "88151260-6a79-4a0b-9fa8-100bea192ee0",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "df25c736-5621-4a2d-98de-5be0b160842b",
+          "frames": [
+            {
+              "id": "a17fe82a-46ca-449d-b53e-632b42f25530",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9a7e8ba7-8b6e-4293-80fa-e66e25284408",
+          "frames": [
+            {
+              "id": "09b2b712-2209-4e55-b909-2f801d589366",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "54c62749-d30b-4c83-b811-eb1256eadf11",
+          "frames": [
+            {
+              "id": "16c77830-3f86-49cc-935e-89a43e805bb9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f2b17920-0a84-4184-bd92-c3ca83c57c34",
+          "frames": [
+            {
+              "id": "ac4c38de-b692-457d-98e6-592fafe4acc4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "674fa68a-5072-45a3-94f1-ada5aaaa72aa",
+          "frames": [
+            {
+              "id": "42fb68cc-6639-49f9-b807-809aa0efc562",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce3d144e-e8d6-4e72-b1c8-0180867d4e34",
+          "frames": [
+            {
+              "id": "89f41104-8547-4845-a05e-3e1aa3c8dba1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c2764479-f45c-40ce-af5c-86a98142fb7f",
+          "frames": [
+            {
+              "id": "1ac13417-625c-4d98-b710-515b78173617",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 32,
+  "canvasHeight": 16,
+  "boundsX": -8,
+  "boundsY": 11,
+  "boundsWidth": 33,
+  "boundsHeight": 5,
+  "animSpeed": 15
+}

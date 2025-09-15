@@ -1,0 +1,41 @@
+{
+  "_resourceType": "actor",
+  "id": "ebe621a7-1b23-4590-ae42-f1629513af22",
+  "name": "Doorway 1",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+  "prefabId": "35224c9e-b0de-4696-bea0-0acbaf38471c",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {
+    "cbc21055-2dc9-4039-9911-7e7641731d62": {
+      "id": "cbc21055-2dc9-4039-9911-7e7641731d62",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 43
+        },
+        "y": {
+          "type": "number",
+          "value": 63
+        }
+      }
+    }
+  },
+  "symbol": "actor_97",
+  "script": [],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 50,
+  "y": 36,
+  "_index": 10
+}

@@ -1,0 +1,53 @@
+{
+  "_resourceType": "trigger",
+  "id": "09d5f1b0-3dcb-4201-9cee-f9a9df566c83",
+  "name": "",
+  "prefabId": "",
+  "x": 4,
+  "y": 13,
+  "symbol": "trigger_1",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "0",
+        "operation": "add",
+        "other": "val",
+        "vectorY": "L0",
+        "value": 5,
+        "minValue": "0",
+        "maxValue": "32767",
+        "clamp": false
+      },
+      "id": "54259700-f7b6-4542-b4bf-286326ca95f7"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "$00$",
+        "x": 3,
+        "y": 16,
+        "location": "background"
+      },
+      "id": "bfce8f32-5aa7-452f-bab9-3c074e39cf5a"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "crash",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.25,
+        "wait": false,
+        "effect": 0
+      },
+      "id": "34aef3e7-8d2b-4082-8088-20efe6e3ed9c"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 1
+}

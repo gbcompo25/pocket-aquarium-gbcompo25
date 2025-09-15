@@ -1,0 +1,68 @@
+{
+  "_resourceType": "scene",
+  "id": "d6234c42-72e7-4a37-ad5a-75511b8f1689",
+  "_index": 1,
+  "type": "POINTNCLICK",
+  "name": "Starter Tank Fish Info",
+  "symbol": "scene_2",
+  "x": 312,
+  "y": 416,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "3d7d979b-9df2-4406-9c64-7c0f5eaf432f",
+  "tilesetId": "",
+  "paletteIds": [
+    "68a07b32-b957-4c3b-9749-31ce95368ef2",
+    "default-ui"
+  ],
+  "spritePaletteIds": [
+    "68a07b32-b957-4c3b-9749-31ce95368ef2",
+    "",
+    "",
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "4a2c125c-ee76-4dab-baf6-be714f6e34c5",
+    "",
+    "50e505e0-ada3-4a68-b30c-7b928190e67c"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              }
+            },
+            "id": "f265722b-6283-41a4-86d9-57312ee46742"
+          }
+        ]
+      },
+      "id": "c8080667-95ea-49eb-99a9-fa816f018980"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "",
+  "autoFadeEventCollapse": true
+}

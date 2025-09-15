@@ -1,0 +1,128 @@
+{
+  "_resourceType": "sprite",
+  "id": "7e273536-6fe2-442c-8b1c-351707b6ae2f",
+  "name": "Minigames/Reef/Blue Tang/Starfish",
+  "symbol": "sprite_minigames_reef_blue__7",
+  "numFrames": 1,
+  "filename": "Minigames/Reef/Blue Tang/Starfish.png",
+  "checksum": "9ba22c7854b0337aa57ec5c4cf90c09de6bf4095",
+  "width": 16,
+  "height": 16,
+  "states": [
+    {
+      "id": "8b8c2fbb-06e4-4723-b3e7-ee0aff78893a",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "33a08028-8ee3-4814-b29f-4e1399cdbdb3",
+          "frames": [
+            {
+              "id": "5ecba7ec-9b16-491c-99db-817614c5b21f",
+              "tiles": [
+                {
+                  "id": "75d90f86-d16f-43d7-a1d2-035975a349a2",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "884c0542-b68e-4a76-8857-b7772571c323",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "07c7ce57-ec06-44ce-bc59-cc38951f1623",
+          "frames": [
+            {
+              "id": "0830402c-ad95-44e6-9ee9-f3471acd2c70",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d0ba3fc4-1441-4f9c-a859-afe3b702554e",
+          "frames": [
+            {
+              "id": "8da46cfe-ca9e-4219-b7b2-f9ef3592bdc7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d9d70b92-5cf6-499f-b809-f83066f0ec48",
+          "frames": [
+            {
+              "id": "3db4cf31-9ed6-4af3-ba84-9b3c419115da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0cc21c3-27b9-49c3-a224-a162bdcbeff4",
+          "frames": [
+            {
+              "id": "f64ae391-ccd4-4526-8c53-c61b26588b09",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "95306fef-fe1a-40e0-9769-d738cdf4f80d",
+          "frames": [
+            {
+              "id": "5e17d2e7-4ccb-4e08-8171-020a54e6a9cc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c359d3c-5272-485e-a228-c151be47ce04",
+          "frames": [
+            {
+              "id": "f55410e8-fc5b-41a9-a045-245ebc26823d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f517ef05-4ee0-4920-aff3-c55a7196b733",
+          "frames": [
+            {
+              "id": "2953f331-0e94-476c-b620-28dc54687ae9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

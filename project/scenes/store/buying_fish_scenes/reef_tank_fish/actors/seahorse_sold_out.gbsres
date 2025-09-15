@@ -1,0 +1,67 @@
+{
+  "_resourceType": "actor",
+  "id": "61cd187e-4786-458a-a735-2da7f95a64ca",
+  "name": "Seahorse Sold Out",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "3698f120-7b52-43a5-95c7-9840359a9cb4",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_41",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "4"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "4ca6e6a9-0efb-46f1-892c-3f3c84cd87d0"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "20419a26-aade-4969-bc6f-719567b148bb"
+          }
+        ]
+      },
+      "id": "1c036bc0-80fb-43f1-b96a-fbb57cd128bd"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 7,
+  "y": 10,
+  "_index": 7
+}

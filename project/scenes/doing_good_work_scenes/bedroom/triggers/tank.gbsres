@@ -1,0 +1,90 @@
+{
+  "_resourceType": "trigger",
+  "id": "d68b2e1c-572e-48e4-9f2f-7edeff57d3fb",
+  "name": "Tank",
+  "prefabId": "",
+  "x": 8,
+  "y": 3,
+  "symbol": "trigger_1",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Bubble",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "fd9374ce-f912-4bad-ad27-3cfeea4d52f0"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "83cd4753-cd45-48a0-9558-2428b3f7aecc"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 11
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "7cec1a86-a923-4e2b-b19c-c309c186e135"
+          }
+        ]
+      },
+      "id": "0b77a496-805c-4814-8190-fea1f7b5ee65"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "0d5a0172-6c15-4521-8413-32068666a981"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "464e1c14-8963-4690-a9e8-74478c898bb8"
+    }
+  ],
+  "_index": 1
+}

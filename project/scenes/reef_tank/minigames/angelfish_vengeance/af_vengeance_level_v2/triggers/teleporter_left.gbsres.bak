@@ -1,0 +1,85 @@
+{
+  "_resourceType": "trigger",
+  "id": "04cbda96-b2eb-4b50-a719-9d1dfa631576",
+  "name": "Teleporter Left",
+  "prefabId": "",
+  "x": 21,
+  "y": 77,
+  "symbol": "trigger_17",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "41",
+        "flag": 6,
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "flicker",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 1,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "2057e45b-3b97-46c4-836b-12c999d5110c"
+          },
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "splitOut",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 0.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "a8c40ce9-715e-43d1-984c-2cc9042f35c3"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 112
+              },
+              "y": {
+                "type": "number",
+                "value": 77
+              },
+              "__collapse": true
+            },
+            "id": "14af4ec4-73de-4cb9-9a9c-57ef9912be57"
+          },
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "splitIn",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 0.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "b695870a-f3ee-4038-92f9-6240b8871c44"
+          }
+        ]
+      },
+      "id": "c86e8554-8ae8-45d0-974a-5742688ca6ef"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 14
+}

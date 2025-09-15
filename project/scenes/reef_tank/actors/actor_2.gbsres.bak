@@ -1,0 +1,59 @@
+{
+  "_resourceType": "actor",
+  "id": "928ef8b5-cc3f-4c33-8c24-4e8dc6a6614a",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "709f53ed-077d-4263-8f08-1837f6317f10",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_1",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Welcome to your\nfish tank!",
+          "Your fish have two\nneeds: hunger and\nhappiness.",
+          "Their happiness\ndrops each day,\nbut fear not!",
+          "It increases when \nyou feed them or \nplay with them.",
+          "To feed the fish,\nuse the \"Food\"\nbutton to the left\nof this button.",
+          "You can play with\nyour fish or view\ntheir health by\nclicking on them.",
+          "To keep your fish\nhealthy, make sure\nto feed and play\nwith them daily!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 6,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "3dbed397-cdb4-443c-a40a-b539551139d5"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 3,
+  "y": 2,
+  "_index": 6
+}

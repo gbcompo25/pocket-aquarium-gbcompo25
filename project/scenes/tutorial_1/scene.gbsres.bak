@@ -1,0 +1,103 @@
+{
+  "_resourceType": "scene",
+  "id": "188a4ad5-eadd-4d7b-aeed-8789237d3f81",
+  "_index": 25,
+  "name": "Tutorial 1",
+  "backgroundId": "2880a728-4ffa-4055-b19f-0bbb9e4754af",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "f64fb0c9-d009-407b-a990-e9c483b7e50c",
+    "d53cdeb3-aadc-4a55-bf05-08c34baecaa1",
+    "a3c72d10-61c8-4d09-bc4e-2bb69453bd66",
+    "383f6bcf-10a5-42ce-9534-75d9c0c299dc",
+    "0bb1d538-e912-4386-802e-efd3327f21e9",
+    "4b5c5de9-2b84-4d96-b6ad-a53ae8a7fcc1",
+    "1fc11907-b15f-4935-ad2b-b302c11ca557"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_16",
+  "x": 352,
+  "y": 48,
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "3c9a6622-528f-4062-ae72-ee7b9c545a54"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "f59f8f19-c08d-47f5-89ba-f835abfa600c"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "9b9b85ba-1173-4e7e-b777-83664d528fe4",
+        "__collapse": true
+      },
+      "id": "fa66c36c-0fda-4757-8317-55f146d4e960"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Welcome to Pocket\nAquarium!",
+          "In Pocket Aquarium\nyou'll have up to\nfive fish to take",
+          "care of and play\nwith. Let's take\na look!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": false
+      },
+      "id": "75f2e05f-811c-4017-b82b-37be3c580ce1"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "a5da10a7-f81a-4301-88c8-79bb6cbf4aae",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "884133f5-5346-43ce-ada0-f89148a09bcc"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+  "autoFadeEventCollapse": true
+}

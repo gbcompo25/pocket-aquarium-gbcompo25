@@ -1,0 +1,235 @@
+{
+  "_resourceType": "sprite",
+  "id": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "name": "Reef Tank/Click",
+  "symbol": "sprite_click",
+  "numFrames": 4,
+  "filename": "Reef Tank/Click.png",
+  "checksum": "51fbd2f4f2bb6e7fca72fa695085607f4212e43e",
+  "width": 64,
+  "height": 16,
+  "states": [
+    {
+      "id": "fdc7f9cd-9819-4e08-b17e-3312af269a08",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "bd4a2d1b-b68b-4ffc-8265-d681949281a8",
+          "frames": [
+            {
+              "id": "58da38ce-20ff-498d-9a5f-8f44c79a85cf",
+              "tiles": [
+                {
+                  "id": "376d597c-f662-40d3-9138-b35691a3d243",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 7,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "3ba69603-93bc-4505-83ff-b6c36c7ad4b3",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 7,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8cf1a561-829a-4fad-b5db-82ebce8e3049",
+          "frames": [
+            {
+              "id": "3c13b75e-9047-4800-884b-f1336e9cdc59",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2934644c-bf2b-4d1b-8ea1-b207281940bf",
+          "frames": [
+            {
+              "id": "52c6ed84-1b20-4d4f-acc4-d3daf888d31b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0d479b19-5b91-40e8-af54-e51fab5be7b0",
+          "frames": [
+            {
+              "id": "6fc0e4b1-0dd7-4509-b78d-b6c986965ad6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3048a3bb-8085-4878-9578-11736454619b",
+          "frames": [
+            {
+              "id": "418dcf36-4c4e-4d53-8797-8f7aa554ab56",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "138c777b-e66c-4a8d-a2b8-c0a15047d640",
+          "frames": [
+            {
+              "id": "afcc7e13-2951-4b0a-93cf-bd0f02afd1ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "238becbe-e94f-475c-9158-6374d67e6e6d",
+          "frames": [
+            {
+              "id": "7c211497-5f64-457b-8076-8a47b548261e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b0937bb3-a2c1-4886-ba17-6c2e0a5f5f68",
+          "frames": [
+            {
+              "id": "b7a2580d-5f0f-4fe1-a644-1de0b206242e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "617277a9-fb8c-46c0-ae30-4055429fab2d",
+      "name": "Click",
+      "animations": [
+        {
+          "id": "e272f9a7-f934-472f-a0b3-5270c7389547",
+          "frames": [
+            {
+              "id": "89d4eb64-3626-4bd3-adec-e20d471feb4c",
+              "tiles": [
+                {
+                  "id": "b483975b-c86e-40f1-91e6-b7e4594dfa3d",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 7,
+                  "priority": false
+                },
+                {
+                  "id": "7334321e-ec13-48f6-9cb9-3c1eb5fcbab9",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 7,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c9ed7f75-d39c-4b66-81c1-843c5917203f",
+          "frames": [
+            {
+              "id": "c2d28628-cdea-489e-a3e7-f11ac17b9c63",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "04b2ffb7-8522-4a3c-9f6f-846b9375dba2",
+          "frames": [
+            {
+              "id": "86d2b8f1-3f59-4308-abf4-aff3b30dd33b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b06f2083-ab9c-4069-b807-d30ee04178e5",
+          "frames": [
+            {
+              "id": "9484e82b-d98f-456e-9619-9fbc8420569a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "747b05f1-cf48-47b7-a485-cd63f62d2e39",
+          "frames": [
+            {
+              "id": "466fc132-b2b0-4368-a054-ae42e39fb6c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb550184-45e5-4649-83cc-1016cd87fd00",
+          "frames": [
+            {
+              "id": "290e123f-20d1-4eae-a890-d527397e0456",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aead92fd-0026-456b-a69b-242762012e8d",
+          "frames": [
+            {
+              "id": "bd173457-b633-4c7f-9786-1f83d0ae9250",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "58eb537c-67ec-4539-b8b1-4836ff0cdd1e",
+          "frames": [
+            {
+              "id": "67e5e634-357f-4fe5-9c08-c80d63b1f38d",
+              "tiles": []
+            }
+          ]
+        }
+      ],
+      "animationType": "fixed",
+      "flipLeft": true
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 3,
+  "boundsY": 11,
+  "boundsWidth": 7,
+  "boundsHeight": 8,
+  "animSpeed": 15
+}

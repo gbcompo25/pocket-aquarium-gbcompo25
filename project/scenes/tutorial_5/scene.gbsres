@@ -1,0 +1,154 @@
+{
+  "_resourceType": "scene",
+  "id": "8deddc42-946e-4536-8aa1-c5b95f141af4",
+  "_index": 29,
+  "name": "Tutorial 5",
+  "backgroundId": "7bd578a4-bf4c-4282-bda8-51e48b99c038",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc",
+    "0c4340e8-6b71-4658-a5d4-28b778b218a2",
+    "ca0a0ca3-6095-4d9f-b027-4eb2f89524fc",
+    "809d00b2-d415-4f42-99a5-9a19cd46dec5",
+    "acf027ef-bb04-4ee0-88b0-86a55ccd377a",
+    "2ba4128f-41e2-4491-b18f-d77615c3116c",
+    "117b820f-687e-4482-8f63-afe75223f3ed",
+    "d9895f57-d8f3-4d0e-baf8-03376b2e0a5c"
+  ],
+  "spritePaletteIds": [
+    "2ba4128f-41e2-4491-b18f-d77615c3116c"
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_30",
+  "x": 1056,
+  "y": 48,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "ff4d95f6-4084-4a38-b2df-f7326da1893a"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc",
+        "__collapse": true
+      },
+      "id": "b526ab69-aa26-4821-b08c-dca1c56f0b2d"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Your fish only \nneed to be played\nwith once a day. ",
+          "When you're done \ntaking care of\nyour fish. you can",
+          "end the day by\nsleeping in your\nbed.",
+          "That's all you\nneed to know!",
+          "Have fun getting\nto know each fish\nand how they like\nto play!"
+        ],
+        "__section": "layout",
+        "avatarId": "",
+        "minHeight": 3,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": false
+      },
+      "id": "34a43fa4-0951-4f9d-86df-de99f4199967"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "81"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "81",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "5281d11a-265f-47c5-985e-3fa350f666f3"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+              "x": {
+                "type": "number",
+                "value": 15
+              },
+              "y": {
+                "type": "number",
+                "value": 14
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": false
+            },
+            "id": "e104787a-c682-46e0-b62a-42b8ecf9d8ae"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "1bc57f81-612a-4af3-aa9d-5254dce31a6a",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "7da648d1-25ad-4dc0-afc0-b7d83b06c848"
+          }
+        ]
+      },
+      "id": "10e74779-dc2a-49e2-91ed-b4f532f3ef1a"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "autoFadeEventCollapse": true
+}

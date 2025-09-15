@@ -1,0 +1,89 @@
+{
+  "_resourceType": "script",
+  "id": "c59ae790-47a0-4516-9434-a30cab7eb2fa",
+  "name": "Minigames/Clownfish Big Top/CF Clean Up",
+  "description": "ONLY CLEAN UP VALUES SPECIFIC TO THIS GAME HERE",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_1",
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "76",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "c4968e25-5606-44f5-90c3-b8eada4b9b4b"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "19",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "e45cdb04-fdbd-492e-bbe4-02694f5e71c1"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "20",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "60e0b24a-4869-4916-b636-5514526a2d6d"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "21",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "b8d4b778-ff45-4e3d-a1d8-a810dd36bd99"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "22",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "e84b0590-d758-4255-bda4-525dde581556"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "23",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "237d4522-3678-458a-9202-1fbb51d54fc1"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "24",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "488afc8e-bf69-4a37-939d-0729a036a16d"
+    }
+  ]
+}

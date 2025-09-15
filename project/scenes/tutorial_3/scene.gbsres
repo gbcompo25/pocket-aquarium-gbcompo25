@@ -1,0 +1,280 @@
+{
+  "_resourceType": "scene",
+  "id": "ce027a66-cab6-43fc-8f40-c8f644e920f8",
+  "_index": 27,
+  "type": "TOPDOWN",
+  "name": "Tutorial 3",
+  "symbol": "scene_28",
+  "x": 704,
+  "y": 48,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "db2421da-ebe4-452a-84b4-6b05ca4fc7de",
+  "tilesetId": "",
+  "paletteIds": [
+    "f64fb0c9-d009-407b-a990-e9c483b7e50c",
+    "d53cdeb3-aadc-4a55-bf05-08c34baecaa1",
+    "a3c72d10-61c8-4d09-bc4e-2bb69453bd66",
+    "383f6bcf-10a5-42ce-9534-75d9c0c299dc",
+    "0bb1d538-e912-4386-802e-efd3327f21e9",
+    "4b5c5de9-2b84-4d96-b6ad-a53ae8a7fcc1"
+  ],
+  "spritePaletteIds": [
+    "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc",
+    "",
+    "",
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "",
+    "",
+    "",
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "autoFadeSpeed": 1,
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "97f9c713-4bb1-4c79-9212-a3b85e2e1b69"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "5cb5ce90-345c-4136-95c1-998f0ba6d630"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "This is your tank.\nHere, you can\nsee all of your",
+          "fish and care for\ntheir basic needs.\nFish need to be",
+          "fed and played\nwith daily to stay\nhappy and healthy."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "5827a1da-099a-427c-b416-b420decfb83d"
+    },
+    {
+      "command": "EVENT_ACTOR_ACTIVATE",
+      "args": {
+        "actorId": "083a4453-b686-441d-b82f-6363a61aeef5",
+        "__collapse": true
+      },
+      "id": "a58528e6-8b55-48a7-85b4-b64c3704d511"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "This box will feed\nyour fish if you\nhave food. To get",
+          "you started, we've\ngiven you 5 days\nworth of food.",
+          "When you run out,\nyou can buy more\nat the pet shop!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "6373c43a-1174-4e78-8c6f-32dca31e3e87"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_BACKGROUND",
+      "args": {
+        "palette0": "9e4f829e-d0c9-4381-ae3c-af0520453018",
+        "palette1": "a58e1ba8-ce43-45f6-bf3c-f72642477252",
+        "palette2": "898763fe-7559-4d91-bdf2-ab6104dce7a6",
+        "palette3": "cee83f66-505d-4dcf-b29c-f5abf35143f7",
+        "palette4": "9573bb6a-b157-4b31-ac2e-bd9718da59fb",
+        "palette5": "ca1da8a3-7e51-4089-8eab-5c2e6d565f8b",
+        "palette6": "keep",
+        "palette7": "keep",
+        "__collapse": true
+      },
+      "id": "dda3a685-9c9e-44a1-ae80-748d6b73ab85"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Occasionally, the\ntank will need to\nbe cleaned. ",
+          "A dirty tank can\naffect your fish's\nhappiness."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "54bf601e-545f-44f4-89da-64e264d5b90b"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "083a4453-b686-441d-b82f-6363a61aeef5",
+        "x": {
+          "type": "number",
+          "value": 3
+        },
+        "y": {
+          "type": "number",
+          "value": 4
+        },
+        "__collapse": true
+      },
+      "id": "8aaee758-a4f1-459c-b1e9-a8162b63f6a8"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "When this happens,\nclean the tank \nwith this button."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "35c44582-4459-45b6-a925-151497dbeac9"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_BACKGROUND",
+      "args": {
+        "palette0": "restore",
+        "palette1": "restore",
+        "palette2": "restore",
+        "palette3": "restore",
+        "palette4": "restore",
+        "palette5": "restore",
+        "palette6": "keep",
+        "palette7": "keep",
+        "__collapse": true
+      },
+      "id": "20cb8053-99b3-4feb-9993-3e222af8639e"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "083a4453-b686-441d-b82f-6363a61aeef5",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 11
+        },
+        "__collapse": true
+      },
+      "id": "8a4fa249-2edb-4dd8-8ec4-10c653d30cdd"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Now let's take a\nlook at our fish.\nClick on one!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "77da00fc-cb1c-4caa-a0f5-af6ffa5d3f3c"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "2a125d84-d443-46f1-ae47-661ad16b60f2",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "b215cb38-4386-4987-8655-5857f7450261"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+"
+}

@@ -1,0 +1,385 @@
+{
+  "_resourceType": "trigger",
+  "id": "f0ef4ff4-e88a-4fbb-ad3b-7daff2236c66",
+  "name": "Room 1 Lower Trigger",
+  "prefabId": "",
+  "x": 42,
+  "y": 60,
+  "symbol": "trigger_7",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 5,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "41"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "28e44ff3-040f-4694-8c2b-a8fc1b3e7c3a",
+              "spriteStateId": "AF Vengeance - Door Open",
+              "loopAnim": false,
+              "__collapse": true
+            },
+            "id": "a67e1a4c-45db-4379-9e0e-f2228247c7a7"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.1,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "2e798640-641f-4328-96c3-12032476a1bd"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 43
+              },
+              "y": {
+                "type": "number",
+                "value": 57
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "ed38d266-8ee8-473d-95d6-9dd93a04c354"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "28e44ff3-040f-4694-8c2b-a8fc1b3e7c3a",
+              "spriteStateId": "AF Vengeance - Door Close",
+              "loopAnim": false,
+              "__collapse": true
+            },
+            "id": "8713145f-f2b1-48b5-be39-d6ccf6b0ce14"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.1,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "0814fa8d-d922-44be-9588-365a7956cabc"
+          },
+          {
+            "command": "EVENT_FADE_OUT",
+            "args": {
+              "speed": 1,
+              "__collapse": true
+            },
+            "id": "ceea2d02-d64c-4980-800f-61343de3cb9d"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "4638a33d-2b29-46e7-af64-d9b311367f5b",
+              "x": {
+                "type": "number",
+                "value": 32
+              },
+              "y": {
+                "type": "number",
+                "value": 41
+              },
+              "__collapse": true
+            },
+            "id": "60f703e8-aa35-46d2-ad1d-6c64d19a0367"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "f1edd714-aec6-46d1-9924-68605e46ac62",
+              "x": {
+                "type": "number",
+                "value": 50
+              },
+              "y": {
+                "type": "number",
+                "value": 46
+              },
+              "__collapse": true
+            },
+            "id": "5e7f11a5-e90f-4f5d-870f-04245667917c"
+          },
+          {
+            "id": "f14c1c4d-16b8-4174-bfe7-b1acd2738cc4",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Scientist Room Check",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "45",
+                    "value": {
+                      "type": "number",
+                      "value": 40
+                    },
+                    "__collapse": true
+                  },
+                  "id": "ad167eba-5f1e-47e4-8caa-5ad1dde752b0"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "46",
+                    "value": {
+                      "type": "number",
+                      "value": 48
+                    },
+                    "__collapse": true
+                  },
+                  "id": "da00a7c0-dc11-4190-899d-fe9ebd7a1171"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "47",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "6b213b3d-7f9b-4bd2-ab7e-43005ece2a74"
+                },
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "23c67b61-1361-4b8c-9396-b2e105437b52",
+                    "$actor[0]$": "96ecd4e6-6616-4354-bcd4-b67845ec6244",
+                    "__collapse": true
+                  },
+                  "id": "bd317707-5ccc-45df-b4f2-a22f0d88ee0f"
+                }
+              ]
+            }
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "33e68986-ad11-4800-b37b-bf951dcc68f7"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "39",
+              "value": {
+                "type": "number",
+                "value": 2
+              },
+              "__collapse": true
+            },
+            "id": "25d17d8f-b962-4562-8251-65edf14ae282"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "4638a33d-2b29-46e7-af64-d9b311367f5b",
+              "__collapse": true
+            },
+            "id": "a09e6c8c-a585-4d21-856a-46e818f00807"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "f1edd714-aec6-46d1-9924-68605e46ac62",
+              "__collapse": true
+            },
+            "id": "36ef5d07-d45c-4be3-9093-efd89c5057b7"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": 1,
+              "__collapse": true
+            },
+            "id": "32e0dced-c712-4206-b3a6-81a3d7e1c49d"
+          }
+        ]
+      },
+      "id": "e7effa64-106c-488e-a7ef-d72b0ad6173d"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "17"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "663f1b08-5127-4fd5-af2d-51c6fd25396f",
+              "x": {
+                "type": "number",
+                "value": 35
+              },
+              "y": {
+                "type": "number",
+                "value": 58
+              },
+              "__collapse": true
+            },
+            "id": "2c5f3c6f-b9ac-446c-99c0-79ad6aef872c"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "354da7f5-c16f-4d43-a99c-696eadb51a68",
+              "x": {
+                "type": "number",
+                "value": 28
+              },
+              "y": {
+                "type": "number",
+                "value": 52
+              },
+              "__collapse": true
+            },
+            "id": "411414a0-1cda-41b4-b59f-f2f4dfe5a081"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L2",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "b50da1cc-d9d4-4310-a9a1-61d38df46fa3"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L3",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "2c45a726-858a-4f66-8b76-255b23e63777"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "4638a33d-2b29-46e7-af64-d9b311367f5b",
+              "x": {
+                "type": "number",
+                "value": 32
+              },
+              "y": {
+                "type": "number",
+                "value": 41
+              },
+              "__collapse": true
+            },
+            "id": "f9c1df18-7770-442b-8ee6-d052166d74ca"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "f1edd714-aec6-46d1-9924-68605e46ac62",
+              "x": {
+                "type": "number",
+                "value": 50
+              },
+              "y": {
+                "type": "number",
+                "value": 46
+              },
+              "__collapse": true
+            },
+            "id": "5ff9a4d1-f49b-4e33-9ca4-7675473451b6"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "4638a33d-2b29-46e7-af64-d9b311367f5b",
+              "__collapse": true
+            },
+            "id": "212cca32-b1b1-4988-a7cd-628f5ccfaf6a"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "f1edd714-aec6-46d1-9924-68605e46ac62",
+              "__collapse": true
+            },
+            "id": "f7549c33-4919-4bea-b541-69752c96beb7"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "354da7f5-c16f-4d43-a99c-696eadb51a68",
+              "__collapse": true
+            },
+            "id": "de15054c-0e6c-403a-b33d-69cd770ff524"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "663f1b08-5127-4fd5-af2d-51c6fd25396f",
+              "__collapse": true
+            },
+            "id": "b73998b2-da26-4c48-8eff-6716586d25b7"
+          }
+        ],
+        "false": []
+      },
+      "id": "e126e262-367d-4a6e-b8b9-223db371eaf3"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 0
+}

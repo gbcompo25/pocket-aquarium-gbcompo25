@@ -1,0 +1,296 @@
+{
+  "_resourceType": "scene",
+  "id": "f29322ee-e5bb-4e4e-8761-d8e4077754cd",
+  "_index": 8,
+  "type": "POINTNCLICK",
+  "name": "Reef Tank/Fish Details/Blue Tang Details",
+  "symbol": "scene_13",
+  "labelColor": "blue",
+  "x": 312,
+  "y": 640,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "44288d1d-61f2-4306-82cb-d2f58d7c808d",
+  "tilesetId": "",
+  "paletteIds": [
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "",
+    "",
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "",
+    "",
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "spritePaletteIds": [
+    "",
+    "7f3f2cb7-9a8e-4abb-bc5d-c215482755bb",
+    "36b5a23d-9f30-4eab-8a24-5824e4852f8c",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6"
+  ],
+  "autoFadeSpeed": 1,
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "34b3416e-4e15-4214-844f-94b318c176e9"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "18",
+        "operation": "set",
+        "other": "rnd",
+        "vectorY": "V0",
+        "value": "0",
+        "minValue": 1,
+        "maxValue": 3,
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "aa5087c1-08d7-4714-af08-306482e50bb0"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "18"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "This Blue Tang has a\ngreat memory.",
+              "x": 0,
+              "y": 15,
+              "location": "background",
+              "__collapse": false
+            },
+            "id": "356ead21-b9c1-419b-8aed-eccdc428a8d0"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "Blue Tangs can alter\ntheir blue hue.",
+                    "x": 0,
+                    "y": 15,
+                    "location": "background",
+                    "__collapse": false
+                  },
+                  "id": "4145b119-e4cc-4d9e-9b24-3263d3b3353b"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "18"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT_DRAW",
+                        "args": {
+                          "text": "Blue Tangs are \npoisonous if eaten.",
+                          "x": 0,
+                          "y": 15,
+                          "location": "background",
+                          "__collapse": false
+                        },
+                        "id": "8fed4991-14de-477b-b698-1c1cb1e011a8"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "",
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "03f49914-98f2-4a24-8b23-63dfe5896ae6"
+                      }
+                    ]
+                  },
+                  "id": "fde82cb6-0b20-423b-b876-a28b50ba605d"
+                }
+              ]
+            },
+            "id": "0fc9482f-a2cf-4e2d-a1bd-83e9eed25825"
+          }
+        ]
+      },
+      "id": "db51f8c0-7aab-4ad0-9ca8-270868f61eaf"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MUTE_CHANNEL",
+            "args": {
+              "channels": [
+                0,
+                1,
+                3,
+                2
+              ],
+              "__collapse": true
+            },
+            "id": "0bf53dce-de97-4809-945b-8d5b40ffff9b"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "aa07c246-c98e-49a8-ba62-14ce82bf7ba5"
+          }
+        ]
+      },
+      "id": "5a7b2856-edd4-4cff-9b68-97139c9524a3"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Click",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "0fa8d073-0811-4ffb-b99f-6dfc4c942c2b"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.8,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "f337ae7f-2e2e-44a6-b69b-b0f77ba8cbb3"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "68a29120-602a-4669-813b-b744f6a3f1c4"
+          }
+        ]
+      },
+      "id": "9a189ddc-c021-4a37-bb19-78c61becd47f"
+    },
+    {
+      "command": "EVENT_MUTE_CHANNEL",
+      "args": {
+        "channels": [
+          2,
+          0
+        ],
+        "__collapse": true
+      },
+      "id": "1f857d20-fe68-4cee-8bce-21afcfcae811"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "948b8b73-a68a-4a34-aa7d-2e702010cfe9",
+  "_index": 9,
+  "name": "River Tank/River Tank Fish Info",
+  "backgroundId": "3d7d979b-9df2-4406-9c64-7c0f5eaf432f",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_9",
+  "x": 472,
+  "y": 960,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "red"
+}

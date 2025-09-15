@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "e5a0fd6c-92f7-4492-b9f3-9b040eb754b8",
+  "name": "Minigames/Reef Games/Big Top/Big Top",
+  "symbol": "bg_minigames_reef_games_big",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Minigames/Reef Games/Big Top/Big Top.png",
+  "tileColors": "02a+01!0213+01!0213+01!0212+013+00!0210+00!01!0212+00!01!02f+004+01!003+02a+006+01!005+027+007+01!006+026+007+01!006+026+007+01!006+028+005+01!004+02b+004+01!003+02d+003+01!002+027+0150+",
+  "autoColor": false
+}

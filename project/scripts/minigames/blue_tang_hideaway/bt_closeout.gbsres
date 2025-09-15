@@ -1,0 +1,45 @@
+{
+  "_resourceType": "script",
+  "id": "ae69c7f5-edf9-4857-a53e-023566a7a343",
+  "name": "Minigames/Blue Tang Hideaway/BT Closeout",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_3",
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "bb64713f-4336-4ad0-8c42-bcfdce0b3620",
+        "__collapse": true
+      },
+      "id": "dec7e53f-c021-46e1-bf30-9bb1fe8ad0c4"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "32b8612a-ab59-4a0b-ac73-142942c279b0",
+        "__collapse": true
+      },
+      "id": "1493cf43-d0dc-4c3a-894b-0b7c494f24a0"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+        "x": {
+          "type": "number",
+          "value": 8
+        },
+        "y": {
+          "type": "number",
+          "value": 8
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "613d4923-f5ea-45b2-af99-955f8b862524"
+    }
+  ]
+}

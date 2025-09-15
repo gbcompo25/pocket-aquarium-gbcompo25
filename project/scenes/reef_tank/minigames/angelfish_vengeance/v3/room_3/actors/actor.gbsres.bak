@@ -1,0 +1,830 @@
+{
+  "_resourceType": "actor",
+  "id": "1640a6dd-bafa-4b0b-8474-8329cedd7d23",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "90cd063a-ba88-482f-a9ad-a6fc8a90388f",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_39",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "lte",
+          "valueA": {
+            "type": "variable",
+            "value": "40"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": false
+            },
+            "id": "26c905fc-5af1-46f7-9b5f-a376e8c38da0"
+          }
+        ],
+        "false": []
+      },
+      "id": "698f323c-c341-46bd-9877-b8053572dab1"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "gt",
+          "valueA": {
+            "type": "variable",
+            "value": "40"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 10
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "40"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 20
+                }
+              },
+              "__collapseElse": false,
+              "__disableElse": false,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "Hp 20",
+                    "loopAnim": true,
+                    "__collapse": false
+                  },
+                  "id": "811cb585-dbe4-4ba9-902a-f8adcdd6f700"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "40"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 19
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": false,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Hp 19",
+                          "loopAnim": true,
+                          "__collapse": false
+                        },
+                        "id": "c39391c0-45c9-4555-a3ec-5c2a80ab1bd2"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "40"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 18
+                            }
+                          },
+                          "__collapseElse": true,
+                          "__disableElse": false,
+                          "__collapse": true
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_ACTOR_SET_STATE",
+                              "args": {
+                                "actorId": "$self$",
+                                "spriteStateId": "Hp 19",
+                                "loopAnim": true,
+                                "__collapse": false
+                              },
+                              "id": "263cc156-f873-4315-ac28-c04b95c16411"
+                            }
+                          ],
+                          "false": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "40"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 17
+                                  }
+                                },
+                                "__collapseElse": true,
+                                "__disableElse": false,
+                                "__collapse": true
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_ACTOR_SET_STATE",
+                                    "args": {
+                                      "actorId": "$self$",
+                                      "spriteStateId": "Hp 17",
+                                      "loopAnim": true,
+                                      "__collapse": false
+                                    },
+                                    "id": "01da190e-04b2-4b93-ae9a-0d9670e3a52b"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "40"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 16
+                                        }
+                                      },
+                                      "__collapseElse": true,
+                                      "__disableElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_ACTOR_SET_STATE",
+                                          "args": {
+                                            "actorId": "$self$",
+                                            "spriteStateId": "Hp 16",
+                                            "loopAnim": true,
+                                            "__collapse": false
+                                          },
+                                          "id": "e5152a95-d443-44bc-8210-0dd7b367abf8"
+                                        }
+                                      ],
+                                      "false": []
+                                    },
+                                    "id": "f043fc92-4e03-4ca7-9594-439e2f19313a"
+                                  },
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "40"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 15
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__disableElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_ACTOR_SET_STATE",
+                                          "args": {
+                                            "actorId": "$self$",
+                                            "spriteStateId": "Hp 15",
+                                            "loopAnim": true,
+                                            "__collapse": false
+                                          },
+                                          "id": "9bba18ba-d919-49c2-9b54-ba7d98aff62a"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "40"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 14
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__disableElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_ACTOR_SET_STATE",
+                                                "args": {
+                                                  "actorId": "$self$",
+                                                  "spriteStateId": "Hp 14",
+                                                  "loopAnim": true,
+                                                  "__collapse": false
+                                                },
+                                                "id": "de946cd3-a28c-48ad-8b23-a31197215fdc"
+                                              }
+                                            ],
+                                            "false": [
+                                              {
+                                                "command": "EVENT_IF",
+                                                "args": {
+                                                  "condition": {
+                                                    "type": "eq",
+                                                    "valueA": {
+                                                      "type": "variable",
+                                                      "value": "40"
+                                                    },
+                                                    "valueB": {
+                                                      "type": "number",
+                                                      "value": 13
+                                                    }
+                                                  },
+                                                  "__collapseElse": false,
+                                                  "__disableElse": false,
+                                                  "__collapse": false
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "command": "EVENT_ACTOR_SET_STATE",
+                                                      "args": {
+                                                        "actorId": "$self$",
+                                                        "spriteStateId": "Hp 13",
+                                                        "loopAnim": true,
+                                                        "__collapse": false
+                                                      },
+                                                      "id": "4740f48b-ae69-4c46-be37-2aa7ba3973b4"
+                                                    }
+                                                  ],
+                                                  "false": [
+                                                    {
+                                                      "command": "EVENT_IF",
+                                                      "args": {
+                                                        "condition": {
+                                                          "type": "eq",
+                                                          "valueA": {
+                                                            "type": "variable",
+                                                            "value": "40"
+                                                          },
+                                                          "valueB": {
+                                                            "type": "number",
+                                                            "value": 12
+                                                          }
+                                                        },
+                                                        "__collapseElse": false,
+                                                        "__disableElse": false,
+                                                        "__collapse": false
+                                                      },
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_SET_STATE",
+                                                            "args": {
+                                                              "actorId": "$self$",
+                                                              "spriteStateId": "Hp 12",
+                                                              "loopAnim": true,
+                                                              "__collapse": false
+                                                            },
+                                                            "id": "995235a0-024b-419f-b6dc-2b90b604869e"
+                                                          }
+                                                        ],
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_IF",
+                                                            "args": {
+                                                              "condition": {
+                                                                "type": "eq",
+                                                                "valueA": {
+                                                                  "type": "variable",
+                                                                  "value": "40"
+                                                                },
+                                                                "valueB": {
+                                                                  "type": "number",
+                                                                  "value": 11
+                                                                }
+                                                              },
+                                                              "__collapseElse": true,
+                                                              "__disableElse": true,
+                                                              "__collapse": true
+                                                            },
+                                                            "children": {
+                                                              "true": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_SET_STATE",
+                                                                  "args": {
+                                                                    "actorId": "$self$",
+                                                                    "spriteStateId": "Hp 11",
+                                                                    "loopAnim": true,
+                                                                    "__collapse": false
+                                                                  },
+                                                                  "id": "94040401-afdd-4cbd-89da-d19fd9651d2f"
+                                                                }
+                                                              ],
+                                                              "false": []
+                                                            },
+                                                            "id": "ac5e89e6-24c2-4b06-8fb0-ee626ae771c9"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "edb1d3d8-b40a-4cd2-b11c-0b7272191c1c"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "a2a058e7-1c73-4601-a525-5dbdc476d1b8"
+                                              }
+                                            ]
+                                          },
+                                          "id": "628697ed-2e28-4cf4-a8c7-e0b20ab0e29c"
+                                        }
+                                      ]
+                                    },
+                                    "id": "f89a29b3-d433-4519-8d27-8f775c662686"
+                                  }
+                                ]
+                              },
+                              "id": "dd89e9d1-83b6-452f-9a5b-90e4a16312ce"
+                            }
+                          ]
+                        },
+                        "id": "e17cf9df-1c6d-4262-85b2-b1694fd1bb0d"
+                      }
+                    ]
+                  },
+                  "id": "94aa6283-1069-45b2-9612-cffc25049f23"
+                }
+              ]
+            },
+            "id": "6d5a137f-a116-4e91-a647-9a9803164431"
+          }
+        ],
+        "false": []
+      },
+      "id": "43e14066-7dc8-41ba-ab57-a4cce76e912f"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "lte",
+          "valueA": {
+            "type": "variable",
+            "value": "40"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 10
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "40"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 10
+                }
+              },
+              "__collapseElse": false,
+              "__disableElse": false,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "Hp 10",
+                    "loopAnim": true,
+                    "__collapse": false
+                  },
+                  "id": "dfaf0bcd-b100-42ab-b11b-94a9d0818fd5"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "40"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 9
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": false,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Hp 9",
+                          "loopAnim": true,
+                          "__collapse": false
+                        },
+                        "id": "d400d8c9-fbef-4019-959d-ae9c0efdfe90"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "40"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 8
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": false,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_ACTOR_SET_STATE",
+                              "args": {
+                                "actorId": "$self$",
+                                "spriteStateId": "Hp 8",
+                                "loopAnim": true,
+                                "__collapse": false
+                              },
+                              "id": "c1310de8-59cd-428f-916d-767aa84afc0d"
+                            }
+                          ],
+                          "false": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "40"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 7
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__disableElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_ACTOR_SET_STATE",
+                                    "args": {
+                                      "actorId": "$self$",
+                                      "spriteStateId": "Hp 7",
+                                      "loopAnim": true,
+                                      "__collapse": false
+                                    },
+                                    "id": "e4101544-92cb-45f3-812b-86e7657d7c27"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "eq",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "40"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 6
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__disableElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_ACTOR_SET_STATE",
+                                          "args": {
+                                            "actorId": "$self$",
+                                            "spriteStateId": "Hp 6",
+                                            "loopAnim": true,
+                                            "__collapse": false
+                                          },
+                                          "id": "92ee6d26-6d0f-4916-914a-79e43a5288e7"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_IF",
+                                          "args": {
+                                            "condition": {
+                                              "type": "eq",
+                                              "valueA": {
+                                                "type": "variable",
+                                                "value": "40"
+                                              },
+                                              "valueB": {
+                                                "type": "number",
+                                                "value": 5
+                                              }
+                                            },
+                                            "__collapseElse": false,
+                                            "__disableElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_ACTOR_SET_STATE",
+                                                "args": {
+                                                  "actorId": "$self$",
+                                                  "spriteStateId": "Hp 5",
+                                                  "loopAnim": true,
+                                                  "__collapse": false
+                                                },
+                                                "id": "05427913-15b1-4093-92a8-b605c0e754cd"
+                                              }
+                                            ],
+                                            "false": [
+                                              {
+                                                "command": "EVENT_IF",
+                                                "args": {
+                                                  "condition": {
+                                                    "type": "eq",
+                                                    "valueA": {
+                                                      "type": "variable",
+                                                      "value": "40"
+                                                    },
+                                                    "valueB": {
+                                                      "type": "number",
+                                                      "value": 4
+                                                    }
+                                                  },
+                                                  "__collapseElse": false,
+                                                  "__disableElse": false,
+                                                  "__collapse": false
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "command": "EVENT_ACTOR_SET_STATE",
+                                                      "args": {
+                                                        "actorId": "$self$",
+                                                        "spriteStateId": "Hp 4",
+                                                        "loopAnim": true,
+                                                        "__collapse": false
+                                                      },
+                                                      "id": "8666f0aa-8972-4288-b2f8-8176d05dfba2"
+                                                    }
+                                                  ],
+                                                  "false": [
+                                                    {
+                                                      "command": "EVENT_IF",
+                                                      "args": {
+                                                        "condition": {
+                                                          "type": "eq",
+                                                          "valueA": {
+                                                            "type": "variable",
+                                                            "value": "40"
+                                                          },
+                                                          "valueB": {
+                                                            "type": "number",
+                                                            "value": 3
+                                                          }
+                                                        },
+                                                        "__collapseElse": false,
+                                                        "__disableElse": false,
+                                                        "__collapse": false
+                                                      },
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_SET_STATE",
+                                                            "args": {
+                                                              "actorId": "$self$",
+                                                              "spriteStateId": "Hp 3",
+                                                              "loopAnim": true,
+                                                              "__collapse": false
+                                                            },
+                                                            "id": "ee5b5de9-cc48-4fc6-94ee-22774bb04117"
+                                                          }
+                                                        ],
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_IF",
+                                                            "args": {
+                                                              "condition": {
+                                                                "type": "eq",
+                                                                "valueA": {
+                                                                  "type": "variable",
+                                                                  "value": "40"
+                                                                },
+                                                                "valueB": {
+                                                                  "type": "number",
+                                                                  "value": 2
+                                                                }
+                                                              },
+                                                              "__collapseElse": false,
+                                                              "__disableElse": false,
+                                                              "__collapse": false
+                                                            },
+                                                            "children": {
+                                                              "true": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_SET_STATE",
+                                                                  "args": {
+                                                                    "actorId": "$self$",
+                                                                    "spriteStateId": "Hp 2",
+                                                                    "loopAnim": true,
+                                                                    "__collapse": false
+                                                                  },
+                                                                  "id": "3245bed7-0e60-4af3-b9d1-5c2d38a4c4cb"
+                                                                }
+                                                              ],
+                                                              "false": [
+                                                                {
+                                                                  "command": "EVENT_IF",
+                                                                  "args": {
+                                                                    "condition": {
+                                                                      "type": "eq",
+                                                                      "valueA": {
+                                                                        "type": "variable",
+                                                                        "value": "40"
+                                                                      },
+                                                                      "valueB": {
+                                                                        "type": "number",
+                                                                        "value": 1
+                                                                      }
+                                                                    },
+                                                                    "__collapseElse": true,
+                                                                    "__disableElse": true,
+                                                                    "__collapse": false
+                                                                  },
+                                                                  "children": {
+                                                                    "true": [
+                                                                      {
+                                                                        "command": "EVENT_ACTOR_SET_STATE",
+                                                                        "args": {
+                                                                          "actorId": "$self$",
+                                                                          "spriteStateId": "Hp 1",
+                                                                          "loopAnim": true,
+                                                                          "__collapse": false
+                                                                        },
+                                                                        "id": "6965aa92-459f-48ab-89d1-fd8b17c94852"
+                                                                      }
+                                                                    ],
+                                                                    "false": []
+                                                                  },
+                                                                  "id": "cc2e00c4-98de-4e04-9113-41028cd433a4"
+                                                                }
+                                                              ]
+                                                            },
+                                                            "id": "584b866b-a715-47f2-b3b4-263c17cc2e8b"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "3f072c65-a5ae-4bf0-8942-2c40f8737238"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "b7e9fdff-bc73-469d-8ed1-c93bf840315f"
+                                              }
+                                            ]
+                                          },
+                                          "id": "e9293ad0-ad2a-4322-8834-e959c7e67971"
+                                        }
+                                      ]
+                                    },
+                                    "id": "40fa2f6e-c04e-4409-bbc1-4b5a16b01ef6"
+                                  }
+                                ]
+                              },
+                              "id": "a6f7f0d9-d900-4e89-a258-d52dd29d19e5"
+                            }
+                          ]
+                        },
+                        "id": "ff69688d-3fe8-44e3-9109-eabaf80d0881"
+                      }
+                    ]
+                  },
+                  "id": "327e264a-cc56-4c31-9148-99ac4b6dd64c"
+                }
+              ]
+            },
+            "id": "7034ee87-1d28-4699-935b-8ff20d6a0e2c"
+          }
+        ],
+        "false": []
+      },
+      "id": "f9dd5b88-42b1-44f6-8e4f-4ae3cefc80d8"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 1,
+  "y": 16,
+  "_index": 2
+}

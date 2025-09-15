@@ -1,0 +1,65 @@
+{
+  "_resourceType": "scene",
+  "id": "044d6b73-451f-45f7-a6b8-992868c701d8",
+  "_index": 21,
+  "name": "Reef Tank/Minigames/PricklyPufferfishAscent/Menu",
+  "backgroundId": "aad89955-c2d1-4041-a45c-95f73abec393",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "6e33d6b7-e330-4849-aa03-e95513c73e64",
+    "9b40efb4-cc9d-4e29-a7d8-31e124fdc9c6"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_9",
+  "x": 2632,
+  "y": 1368,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "82",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "d1c226ab-b775-4dbf-9c16-f9ee954e4c8e"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "10313ed4-d530-4806-ad6d-27f4937c1b3d",
+        "__collapse": false
+      },
+      "id": "73330abe-dbcb-4380-b20a-dbd0d21910d3"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "6289b64f-f56b-4175-8241-a78a3bf11830"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "05e6e870-081c-4e6c-855c-6e805af55c57",
+        "__collapse": true
+      },
+      "id": "a0663988-a668-4153-914d-33a9185db902"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+  "autoFadeEventCollapse": true
+}

@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "id": "268edccb-d12f-4f46-9840-ffee15aaf6bd",
+  "name": "A-Button",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "719f1af8-ec31-4404-b3ea-8084df2c4246",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_53",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "7c2e3cc4-3f65-4280-bfb3-cc8f95e9ccd2"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 9,
+  "y": 4,
+  "_index": 6
+}

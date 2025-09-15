@@ -1,0 +1,572 @@
+{
+  "_resourceType": "trigger",
+  "id": "85ebeaba-566a-4614-b63a-adc57634d506",
+  "name": "Sleepy Time",
+  "prefabId": "",
+  "x": 18,
+  "y": 13,
+  "symbol": "trigger_6",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_DIRECTION",
+      "args": {
+        "actorId": "$self$",
+        "direction": {
+          "type": "direction",
+          "value": "down"
+        },
+        "__collapse": true
+      },
+      "id": "2b4dafc7-6de8-49ca-bbfd-4478dc41ac8e"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "80"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "What do you want\nto do?"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "any",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "128e01e1-886b-4996-8c3a-debf268a86f6"
+          },
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "48",
+              "items": 3,
+              "option1": "Go To Sleep",
+              "option2": "Save Game",
+              "option3": "Cancel",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue",
+              "cancelOnLastOption": true,
+              "__collapse": true
+            },
+            "id": "b0607592-8f47-416f-b2bd-8f7690ffa4f4"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "48"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true,
+              "__disableElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": -3
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "moveType": "horizontal",
+                    "useCollisions": false,
+                    "__collapse": true
+                  },
+                  "id": "7f72bc95-f8ec-46f7-b347-de144e1ccd55"
+                }
+              ],
+              "false": []
+            },
+            "id": "9512e46a-839f-4201-9103-ee89e557968a"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "48"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true,
+              "__disableElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "6bc415cf-412f-4a2a-be60-b744f69f0a8e",
+                    "__collapse": true
+                  },
+                  "id": "16832b6b-f9ab-4424-846c-d24ec547972e"
+                }
+              ],
+              "false": []
+            },
+            "id": "8e2530b1-e36b-43be-9e08-a863078a1365"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "48"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true,
+              "__disableElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "513f8052-e517-448d-9de4-84ff9b1bd882"
+                  },
+                  "id": "1b693586-a9d1-4860-8540-c2023ab79a7e"
+                }
+              ],
+              "false": []
+            },
+            "id": "280cf868-23b1-4831-b5fa-096585b87577"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "55"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "What do you want\nto do?"
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "any",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": true
+                  },
+                  "id": "92b73534-5d93-48cc-909c-8f8a5732b412"
+                },
+                {
+                  "command": "EVENT_MENU",
+                  "args": {
+                    "variable": "48",
+                    "items": 3,
+                    "option1": "Go To Sleep",
+                    "option2": "Save Game",
+                    "option3": "Cancel",
+                    "option4": "",
+                    "option5": "",
+                    "option6": "",
+                    "option7": "",
+                    "option8": "",
+                    "cancelOnB": true,
+                    "layout": "dialogue",
+                    "cancelOnLastOption": true,
+                    "__collapse": true
+                  },
+                  "id": "bbf96541-ff84-45d4-bc27-df560756f0d5"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "48"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 0
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": true,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": -3
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "moveType": "horizontal",
+                          "useCollisions": false,
+                          "__collapse": true
+                        },
+                        "id": "feaefccb-d9d4-4065-86c0-a9a31468d5f7"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "7eb3df24-02f3-4ce3-a6a7-6e0e9519527d"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "48"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": true,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "6bc415cf-412f-4a2a-be60-b744f69f0a8e",
+                          "__collapse": true
+                        },
+                        "id": "17a3d9d4-c91f-4e55-81cf-e3ba7bd856d6"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "fb962f9d-9ee7-491f-b2c4-659880d40940"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "48"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": true,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "513f8052-e517-448d-9de4-84ff9b1bd882"
+                        },
+                        "id": "b168fcb3-52ee-4df9-b137-33cdf68c8e74"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "41450dd2-cb46-44f2-a96d-f4ff165e198b"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "What do you want\nto do?"
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": true
+                  },
+                  "id": "71d4d4e5-4b63-4932-a34f-9a40a8b32744"
+                },
+                {
+                  "command": "EVENT_MENU",
+                  "args": {
+                    "variable": "55",
+                    "items": 4,
+                    "option1": "Go To Bed",
+                    "option2": "Wait Until Night",
+                    "option3": "Save Game",
+                    "option4": "Cancel",
+                    "option5": "",
+                    "option6": "",
+                    "option7": "",
+                    "option8": "",
+                    "cancelOnB": true,
+                    "layout": "dialogue",
+                    "cancelOnLastOption": true,
+                    "__collapse": true
+                  },
+                  "id": "cbc32c90-3cfe-41ce-9a07-08c6858f3b94"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "55"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 0
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": true,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": -3
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "moveType": "horizontal",
+                          "useCollisions": false,
+                          "__collapse": true
+                        },
+                        "id": "d4af7ea3-3eca-48bd-8208-4eab27602165"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "ae79a673-c29b-43ce-8199-7f7840d213fd"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "55"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "6bc415cf-412f-4a2a-be60-b744f69f0a8e",
+                          "__collapse": true
+                        },
+                        "id": "551a47af-f826-466a-a236-5aa3a347bd9c"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "7a820d37-5125-41e4-b556-91a6ca49b364"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "55"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "44479206-91e8-4a13-a71c-0351d1e93027",
+                          "__collapse": false
+                        },
+                        "id": "547283e6-9b7a-4123-820e-e1beee380429"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "1bc43220-d3c9-48f5-bb7b-02ec384cb2b5"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "48"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": true,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "513f8052-e517-448d-9de4-84ff9b1bd882"
+                        },
+                        "id": "bcb38978-279d-4ada-8c73-6ecedae7307f"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "c303d43f-b251-48cc-97c5-0a44b5353bb2"
+                }
+              ]
+            },
+            "id": "6e65d830-09e8-4588-8761-f2e42aec36d8"
+          }
+        ]
+      },
+      "id": "68b971d2-8f54-4ebf-891d-601dd2490b30"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 5
+}

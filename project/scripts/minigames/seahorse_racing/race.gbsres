@@ -1,0 +1,174 @@
+{
+  "_resourceType": "script",
+  "id": "473cd84b-9f72-443d-a6a4-4e24ebecac0e",
+  "name": "Minigames/Seahorse Racing/Race",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_15",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "ON YOUR MARKS!"
+        ],
+        "__section": "behavior",
+        "avatarId": "",
+        "minHeight": 5,
+        "maxHeight": 7,
+        "textX": 3,
+        "textY": 2,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": 0,
+        "speedOut": 0,
+        "closeWhen": "text",
+        "closeButton": "a",
+        "closeDelayTime": 0.7,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "7b15f58e-5939-4eb5-ab37-d3c3de84b8fa"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 2,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "abcc1438-f292-4ee3-a0e0-822663a1420c"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "GET SET!"
+        ],
+        "__section": "layout",
+        "avatarId": "",
+        "minHeight": 5,
+        "maxHeight": 7,
+        "textX": 6,
+        "textY": 2,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": 0,
+        "speedOut": 0,
+        "closeWhen": "text",
+        "closeButton": "a",
+        "closeDelayTime": 0.7,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "253cb29f-2bd4-4c51-87df-ab04c0781d29"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "18",
+        "operation": "set",
+        "other": "rnd",
+        "vectorY": "V0",
+        "value": "0",
+        "minValue": 1,
+        "maxValue": 7,
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "a17fedee-6994-4298-af37-6f5bf3a957f5"
+    },
+    {
+      "command": "EVENT_LOOP_FOR",
+      "args": {
+        "variable": "17",
+        "from": {
+          "type": "number",
+          "value": 1
+        },
+        "comparison": "<=",
+        "to": {
+          "type": "variable",
+          "value": "18"
+        },
+        "operation": "+=",
+        "value": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 1,
+              "frames": 30,
+              "__collapse": false
+            },
+            "id": "704e6a39-e98c-46fe-afd6-ae40680c84d6"
+          }
+        ]
+      },
+      "id": "0c409116-0a37-416d-8ad5-ece2a2ddeb62"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+        "__collapse": true
+      },
+      "id": "e2fbe76b-c148-47ab-9429-42e0b1a26596"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "GO!"
+        ],
+        "__section": "layout",
+        "avatarId": "",
+        "minHeight": 5,
+        "maxHeight": 7,
+        "textX": 9,
+        "textY": 2,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": 0,
+        "speedOut": 0,
+        "closeWhen": "text",
+        "closeButton": "a",
+        "closeDelayTime": 0.7,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "21f50668-6334-4c36-9b05-0892e2bed893"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "43c47815-4645-4b08-a7a3-71edbd7a3db7"
+      },
+      "id": "a374cd67-b317-48f9-95cc-0448e8d01aa3"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "35",
+        "value": {
+          "type": "true"
+        },
+        "__collapse": true
+      },
+      "id": "420f976b-b421-438c-bc95-52d84e8db9a3"
+    }
+  ]
+}

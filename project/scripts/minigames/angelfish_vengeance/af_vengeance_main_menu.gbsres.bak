@@ -1,0 +1,222 @@
+{
+  "_resourceType": "script",
+  "id": "4b21b054-6b27-4104-b5e5-4f4eafc52774",
+  "name": "Minigames/Angelfish Vengeance/AF Vengeance Main Menu",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_13",
+  "script": [
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "43",
+        "items": 3,
+        "option1": "!F:33f23dc1-66ca-48bd-a70c-57e83e64701d!Play",
+        "option2": "!F:33f23dc1-66ca-48bd-a70c-57e83e64701d!Tutorial",
+        "option3": "!F:33f23dc1-66ca-48bd-a70c-57e83e64701d!Exit",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "__collapse": true,
+        "cancelOnLastOption": true
+      },
+      "id": "99e2e95d-9c38-48a9-912e-dae5424ea412"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "43"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "acd60527-6b2f-4105-a9f5-ea5454f35138",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "63efe544-206c-4dca-9714-a619f8156da7"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "0b2bf7b7-9065-4e67-886d-e13ad2c69bf6"
+          }
+        ],
+        "false": []
+      },
+      "id": "b757d640-3f8d-48bc-928f-c24e56802244"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "43"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "07dd8e28-d546-4511-b6a1-8defae87bda0",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "7fba0b54-5512-4d24-967d-57d31c77d73e"
+          },
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "53",
+              "__collapse": true
+            },
+            "id": "132aa14a-1f12-46e7-b9e3-6c3d623dc740"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "14",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "befc37d7-7c64-41d8-9953-f419ce378865"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "38783309-6589-442d-9cb9-746da1f99d58",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": false
+            },
+            "id": "82a86873-12ef-4c8f-aeae-1d5519b44912"
+          }
+        ],
+        "false": []
+      },
+      "id": "b453d550-2c7a-4a0b-9640-82089764a661"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "43"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "07dd8e28-d546-4511-b6a1-8defae87bda0",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "50b0586c-47d4-4dac-ac3f-0531a803de2a"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "38783309-6589-442d-9cb9-746da1f99d58",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "ebc84b10-7408-4f36-aa25-14efcabe974d"
+          }
+        ],
+        "false": []
+      },
+      "id": "999a4a67-2fe7-455e-994c-673dc85ab124"
+    }
+  ]
+}

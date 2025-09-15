@@ -1,0 +1,221 @@
+{
+  "_resourceType": "script",
+  "id": "eb7f8001-658b-487f-bed6-3a9efa4b09ed",
+  "name": "Minigames/Blue Tang Hideaway/BT Main Menu",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_28",
+  "script": [
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "65",
+        "items": 3,
+        "option1": "Play",
+        "option2": "Tutorial",
+        "option3": "Back",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "cancelOnLastOption": true,
+        "__collapse": true
+      },
+      "id": "dd3e3737-61a3-4ab5-a091-02e7012689cb"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "65"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "acd60527-6b2f-4105-a9f5-ea5454f35138",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": false
+            },
+            "id": "0042fa11-4744-4a69-bde5-e1c295912c8b"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "54ada4cc-a4d7-4e53-8b6e-f70997838085"
+          }
+        ],
+        "false": []
+      },
+      "id": "62a0379c-4d9b-4a89-b710-e66f589c717f"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "65"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "07dd8e28-d546-4511-b6a1-8defae87bda0",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "972ec633-0229-4d44-bdce-9e67335916fe"
+          },
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "52",
+              "__collapse": true
+            },
+            "id": "748402fb-cb2f-4611-902c-07a0469d446d"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "15",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "7ebf9fcf-ec9b-4576-a119-6894c6910d76"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "7f29def1-86b8-443b-9e79-309c6b8c0062",
+              "x": {
+                "type": "number",
+                "value": 13
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": false
+            },
+            "id": "c7013ed5-6696-4191-910d-6e6ebb31b325"
+          }
+        ],
+        "false": []
+      },
+      "id": "7728ab61-3eca-4f9f-8cab-502b345ddee4"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "65"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "07dd8e28-d546-4511-b6a1-8defae87bda0",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "05d683ff-5184-4ba0-9ed1-9ca9e6c65e8f"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "7f29def1-86b8-443b-9e79-309c6b8c0062",
+              "x": {
+                "type": "number",
+                "value": 13
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "6687cdc2-ee96-4fe6-ab18-98c477fad7e1"
+          }
+        ],
+        "false": []
+      },
+      "id": "985950be-b0f6-431f-98e1-7043d779682c"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "_resourceType": "actor",
+  "id": "3a9e6f02-3aa1-40a4-a78c-cb1a1bb5f8f4",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "e83550fd-3ccd-4408-b3b2-20d573bdd8e2",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_7",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "13"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "7",
+              "items": 2,
+              "option1": "Basic Food ($09$)",
+              "option2": "Fancy Food ($10$)",
+              "option3": "",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue",
+              "__collapse": true,
+              "__label": "Basic or Fancy?"
+            },
+            "id": "f97985bc-56a7-4cba-a381-09a70059ce09"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "f7a79509-8bab-4183-ae8f-b2f7fa050a02",
+              "$actor[0]$": "50ba056e-c527-4b3b-b42c-d83ab6b0de0f",
+              "$actor[1]$": "65f7b20a-3196-48e7-9f57-f4a958fbb1b5",
+              "$actor[2]$": "970c0226-d9ea-421d-9760-4ac5176dbf86",
+              "$actor[3]$": "56079463-15b2-48df-974b-64f91c8a4bbc",
+              "$actor[4]$": "1bf8712f-7272-4f2c-9f81-452689f7e47f",
+              "__collapse": true
+            },
+            "id": "d96c2668-04b6-4c62-b136-1c871827d0d3"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "The Reef fish have\nalready been fed."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "2f713b31-d3ec-42e6-99cb-93355b9f6341"
+          }
+        ]
+      },
+      "id": "af3f23d7-5bd6-4b56-be77-99b54c55ad17"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 1,
+  "y": 2,
+  "_index": 2
+}

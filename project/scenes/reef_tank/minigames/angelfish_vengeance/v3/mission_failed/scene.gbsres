@@ -1,0 +1,94 @@
+{
+  "_resourceType": "scene",
+  "id": "c5baa757-09a5-43d5-9659-cf1f41d54ece",
+  "_index": 20,
+  "name": "Reef Tank/Minigames/Angelfish Vengeance/V3/Mission Failed",
+  "backgroundId": "901987f3-bc6c-4581-a06f-3fc48364fa30",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "5545a2f6-dc27-41c0-ba9b-7c38be517197",
+    "84f17bf8-2b58-4fd4-948c-de95b68f1ae4",
+    "9029e963-8f78-4cd5-af34-fe09f0a5ff7a",
+    "6aebf790-8a73-4782-9b4b-8971a8cca789"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_4",
+  "x": 2064,
+  "y": 1568,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "b631b7dc-a938-4f1b-be71-9ea34d00e982"
+      },
+      "id": "21d93355-b706-4211-b14b-a0fada4e2d18"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a",
+          "start",
+          "select",
+          "right",
+          "down",
+          "up",
+          "left"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "!F:33f23dc1-66ca-48bd-a70c-57e83e64701d!You died with \nhonor, old friend."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "2a94d734-e5bd-4378-8fa6-31f25bffe290"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "6bae828e-40ae-46dd-a090-d77a411edaf9",
+              "__collapse": false
+            },
+            "id": "bf70f34f-617d-4497-81b9-e6e3a6f4339a"
+          }
+        ]
+      },
+      "id": "c303d79b-18c6-468b-848b-f60fc7d714d3"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6"
+}

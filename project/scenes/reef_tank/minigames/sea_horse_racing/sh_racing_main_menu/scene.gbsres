@@ -1,0 +1,75 @@
+{
+  "_resourceType": "scene",
+  "id": "b7bc8441-cfa6-4167-8cfe-f8eef35a5320",
+  "_index": 11,
+  "name": "Reef Tank/Minigames/Sea Horse Racing/SH Racing Main Menu",
+  "backgroundId": "70480679-d382-4e68-b8ad-99207257d688",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "SHMUP",
+  "paletteIds": [
+    "37954ba4-8ebe-47b2-8b92-b50445a411e7",
+    "c3720c2c-3eb9-41ac-885d-e83f97c24207",
+    "1918c5e4-d2f1-4b20-a714-09a80bbc52d1",
+    "1fc11907-b15f-4935-ad2b-b302c11ca557"
+  ],
+  "spritePaletteIds": [
+    "4ee07b15-f7f4-401a-90ea-0aeb17abdd43"
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_17",
+  "x": 672,
+  "y": 1384,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "82",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "719204ec-293b-4bb0-9978-764e9647c4ba"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "ce8b0acf-ed83-4c32-ad8c-3759cddc710d"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c3720c2c-3eb9-41ac-885d-e83f97c24207"
+      },
+      "id": "3e6bc804-d744-4983-9f1c-d9c8f732fff8"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "578d311e-2319-4d7a-8044-1b047d919cdc",
+        "__collapse": true
+      },
+      "id": "1dc3d7c7-cc63-4f25-bf42-f1d8d96fcbea"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "7603c5d9-f585-43e2-a8f1-9e9eb93df80b",
+        "__collapse": true
+      },
+      "id": "d071a274-9563-4a03-8797-d5b1c139672b"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "8dc349fa-fedd-41d5-9388-1f9f0dd0621d"
+}

@@ -1,0 +1,95 @@
+{
+  "_resourceType": "script",
+  "id": "34495c00-0210-4441-bc49-dfe0613dd2a9",
+  "name": "Minigames/Clownfish Big Top/Win!",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_31",
+  "script": [
+    {
+      "command": "EVENT_TIMER_DISABLE",
+      "args": {
+        "timer": 1,
+        "__collapse": true
+      },
+      "id": "2f46d908-0dfe-4e68-8610-c839cfaf35c2"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Yay! We knew he\ncould do it!",
+          "You win!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "3c20c474-142c-48a6-855b-8f762d883fde"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "17",
+        "operation": "set",
+        "other": "val",
+        "vectorY": "V0",
+        "value": 5,
+        "minValue": "0",
+        "maxValue": "32767",
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "9d291bf5-51b2-4a13-8ba7-6a02fb0dac1c"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "bb64713f-4336-4ad0-8c42-bcfdce0b3620",
+        "__collapse": true
+      },
+      "id": "976be7c3-164e-4870-b41c-642e2357b601"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "c59ae790-47a0-4516-9434-a30cab7eb2fa",
+        "__collapse": true
+      },
+      "id": "b1a65b16-39b7-4f93-8a8b-2970f0fb9db4"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+        "x": {
+          "type": "number",
+          "value": 8
+        },
+        "y": {
+          "type": "number",
+          "value": 8
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "c9503d33-8163-4c53-bf02-35f1d3bb751b"
+    }
+  ]
+}

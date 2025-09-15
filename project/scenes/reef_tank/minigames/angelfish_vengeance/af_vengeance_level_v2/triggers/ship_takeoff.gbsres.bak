@@ -1,0 +1,258 @@
+{
+  "_resourceType": "trigger",
+  "id": "e778e4f9-a8ad-4e2e-a16b-854d57ee058d",
+  "name": "Ship takeoff!",
+  "prefabId": "",
+  "x": 24,
+  "y": 53,
+  "symbol": "trigger_15",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "17"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 8
+              },
+              "y": {
+                "type": "number",
+                "value": 47
+              },
+              "speed": 3,
+              "__collapse": true
+            },
+            "id": "e96d2470-5d9b-48bb-9b03-f7d67144cf3b"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 22
+              },
+              "y": {
+                "type": "number",
+                "value": 56
+              },
+              "moveType": "vertical",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "b407d266-9b46-4089-b5b6-a2fc4689a157"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "19c5c6b0-1222-49a7-a614-8f18c9331877",
+              "spriteStateId": "AF Vengeance - Takeoff!",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "238dbb05-4378-4557-8d24-e2c5853bdfa3"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "66c8ea98-a76f-47b1-8afb-51d8ef50af95"
+          },
+          {
+            "command": "EVENT_CAMERA_SHAKE",
+            "args": {
+              "time": 1,
+              "frames": 30,
+              "shakeDirection": "horizontal",
+              "magnitude": {
+                "type": "number",
+                "value": 5
+              },
+              "__collapse": true
+            },
+            "id": "4571a3fd-369b-4960-8312-baaa76b077df"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "19c5c6b0-1222-49a7-a614-8f18c9331877",
+              "x": {
+                "type": "number",
+                "value": 17
+              },
+              "y": {
+                "type": "number",
+                "value": 56
+              },
+              "moveType": "horizontal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "f629c425-9c7d-415f-a557-acfd1f87dab8"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+            "args": {
+              "actorId": "19c5c6b0-1222-49a7-a614-8f18c9331877",
+              "speed": 6,
+              "__collapse": true
+            },
+            "id": "18766ad7-758a-4f64-bb91-b6f6f8b0631f"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "19c5c6b0-1222-49a7-a614-8f18c9331877",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 56
+              },
+              "moveType": "horizontal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "d75ce860-7cd9-4090-a51d-e6d2b5e6cc3c"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "17",
+              "value": {
+                "type": "number",
+                "value": 5
+              },
+              "__collapse": true
+            },
+            "id": "09e5c000-bb56-45bb-9c36-ed9d143e3947"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Good job soldier!\nAll scientists \nare safe.",
+                "This simulation is\nover. Hopefully\nthis training is\nnever needed..."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 6,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "40f1cad3-7925-4a5e-8d75-e01f739c02f2"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "6bae828e-40ae-46dd-a090-d77a411edaf9",
+              "__collapse": true
+            },
+            "id": "eddc63db-e707-432b-8edb-7410f0e35366"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "5b437683-2659-45d1-8d72-05851820b0c1"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "We can't abandon\nthe scientists!"
+              ],
+              "__section": "behavior",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "7df983c6-5b21-4570-b28e-13e0a425f722"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 30
+              },
+              "y": {
+                "type": "number",
+                "value": 55
+              },
+              "moveType": "horizontal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "48f5ead0-f315-494d-ba17-783109630102"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "f254fb15-8605-4487-8539-c1cd5ad0b5a2"
+          }
+        ]
+      },
+      "id": "cdad2d21-098b-4c6a-b708-53e32595a590"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 12
+}

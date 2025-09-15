@@ -1,0 +1,74 @@
+{
+  "_resourceType": "scene",
+  "id": "7f29def1-86b8-443b-9e79-309c6b8c0062",
+  "_index": 10,
+  "name": "Reef Tank/Minigames/Blue Tang Hideaway/BT Hideaway Level",
+  "backgroundId": "9fe480bc-1dd7-4b67-9062-3b40fe0099ec",
+  "tilesetId": "",
+  "width": 41,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "paletteIds": [
+    "383f6bcf-10a5-42ce-9534-75d9c0c299dc",
+    "c93a11b3-276d-4254-9d44-073eaf219e5e",
+    "4b5c5de9-2b84-4d96-b6ad-a53ae8a7fcc1",
+    "f64fb0c9-d009-407b-a990-e9c483b7e50c",
+    "d53cdeb3-aadc-4a55-bf05-08c34baecaa1",
+    "7c006c57-1abb-4a00-a642-d591cfdb9723",
+    "f5490176-fb45-455e-8ede-6e538d6c8cc9"
+  ],
+  "spritePaletteIds": [
+    "f6264371-f151-483d-86c4-80738c0359ea",
+    "baa16cbb-adb1-4844-9bbc-7f8e909b3567",
+    "036344bc-e0bf-4a7f-8852-ee90a2f666fe",
+    "a63fec78-8018-46a4-a2cf-bcfd801efac7",
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "d7f59ce2-0c66-45ca-9377-bf5de9a4da0e",
+    "49bcce43-f1e3-4d69-acb9-dc6f6c0a9b8e",
+    "d0d1fb78-3d54-4943-8be9-cf2f06851d5d"
+  ],
+  "collisions": "002e2+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_15",
+  "x": 280,
+  "y": 1584,
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6"
+      },
+      "id": "61b01763-bc1d-48f9-b553-f8a4b571d2d2"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+        "__collapse": true
+      },
+      "id": "28457bbb-8b8f-4cc8-aa8c-05d7d28930a6"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "32b8612a-ab59-4a0b-ac73-142942c279b0",
+        "__collapse": true
+      },
+      "id": "ee20f01b-568b-46a1-a299-8bede5d9b7c1"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "28b8f1ab-d5f4-4713-8a59-16502e3defb4",
+        "__collapse": true
+      },
+      "id": "31f0d60a-d779-44ce-a5de-09823a33eece"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "autoFadeEventCollapse": true,
+  "labelColor": "blue"
+}

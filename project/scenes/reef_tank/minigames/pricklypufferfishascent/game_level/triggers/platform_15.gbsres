@@ -1,0 +1,23 @@
+{
+  "_resourceType": "trigger",
+  "id": "e70095c5-dbb3-463f-90de-379782f858a2",
+  "name": "Platform",
+  "prefabId": "",
+  "x": 17,
+  "y": 78,
+  "symbol": "trigger_7",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "b5c97da2-dc78-464d-b65b-43ee0712f986"
+      },
+      "id": "8594a693-3f05-4efb-a58b-d4ced11565e1"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 18
+}

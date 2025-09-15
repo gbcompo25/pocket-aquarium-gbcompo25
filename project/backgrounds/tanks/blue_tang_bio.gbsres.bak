@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "44288d1d-61f2-4306-82cb-d2f58d7c808d",
+  "name": "Tanks/Blue Tang Bio",
+  "symbol": "bg_blue_tang_bio",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Tanks/Blue Tang Bio.png",
+  "tileColors": "0150+00c8+013+0011+013c+",
+  "autoColor": false
+}

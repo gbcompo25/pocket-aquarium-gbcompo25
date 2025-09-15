@@ -1,0 +1,108 @@
+{
+  "_resourceType": "trigger",
+  "id": "d9f95573-93b5-45eb-8d21-41039e9d4755",
+  "name": "Piggy Bank",
+  "prefabId": "",
+  "x": 16,
+  "y": 9,
+  "symbol": "trigger_4",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 3,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Bubble",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "d9d7e219-7f05-4c93-b98e-97f848ee561a"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "2147da3a-e5af-4f49-9bf1-8dd04130fdfc"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Money:$00$\nBasic Food:$09$\nFancy Food:$10$"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "687a5025-d9ec-4bc2-a004-4e2b67e3ff21"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Bubble",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "7573663d-a412-4c02-869e-1da1a802e739"
+          }
+        ]
+      },
+      "id": "2945e60b-cb1f-4383-be15-f7d7f00a1e52"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ]
+      },
+      "id": "660beddc-f240-455c-b3cd-a129a9ec67b0"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "",
+        "loopAnim": true,
+        "__collapse": false
+      },
+      "id": "14783e28-096f-42ab-8311-f8b9ecfe3085"
+    }
+  ],
+  "_index": 3
+}

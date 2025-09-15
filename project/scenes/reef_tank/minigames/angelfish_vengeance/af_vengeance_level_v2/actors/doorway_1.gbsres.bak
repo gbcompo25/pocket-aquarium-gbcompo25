@@ -1,0 +1,171 @@
+{
+  "_resourceType": "actor",
+  "id": "28e44ff3-040f-4694-8c2b-a8fc1b3e7c3a",
+  "name": "Doorway 1",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "a8ce2d21-6b40-47f3-9db1-98cde4603abb",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_99",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_STOP_UPDATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": false
+      },
+      "id": "3b32834b-cf24-4a66-be53-2a3d627b384f",
+      "children": {}
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "48"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "39"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "48",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "2d2a2adc-6bac-4732-b850-2fb1f4cd4f3c"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "41",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "148e125e-71d2-47b9-a7a6-37e6f8dbf1de"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "AF Vengeance - Door Open",
+                    "loopAnim": true,
+                    "__collapse": true
+                  },
+                  "id": "683e5660-7886-4a5f-adab-06d2273743ea",
+                  "children": {}
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": 0.1,
+                    "frames": 30,
+                    "__collapse": true
+                  },
+                  "id": "79f1e624-15a0-42ab-9805-9c3bc07e9e81",
+                  "children": {}
+                },
+                {
+                  "command": "EVENT_ACTOR_DEACTIVATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "__collapse": true
+                  },
+                  "id": "85b07c62-11ba-48e3-8d88-63fc12b5b367",
+                  "children": {}
+                }
+              ],
+              "false": []
+            },
+            "id": "4330e577-c096-459d-9e39-5fc3364c3c7b"
+          }
+        ],
+        "false": []
+      },
+      "id": "270a0e3a-a28b-467e-a2a6-7fa8cd890266"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "41"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "aea21e5f-8f04-482b-882b-65aa7b813451"
+          }
+        ],
+        "false": []
+      },
+      "id": "94cb0c32-4c80-4121-992f-92c8bef62719"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 43,
+  "y": 64,
+  "_index": 7
+}

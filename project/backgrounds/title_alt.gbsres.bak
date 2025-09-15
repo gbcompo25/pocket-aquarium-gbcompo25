@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "caa97db2-3de6-4e22-a41c-d524146807de",
+  "name": "Title Alt",
+  "symbol": "bg_title_alt",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Title Alt.png",
+  "tileColors": "",
+  "autoColor": false
+}

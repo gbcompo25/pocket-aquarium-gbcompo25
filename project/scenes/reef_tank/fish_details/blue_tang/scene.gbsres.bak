@@ -1,0 +1,29 @@
+{
+  "_resourceType": "scene",
+  "id": "f29322ee-e5bb-4e4e-8761-d8e4077754cd",
+  "_index": 12,
+  "type": "TOPDOWN",
+  "name": "Reef Tank/Fish Details/Blue Tang",
+  "symbol": "scene_13",
+  "labelColor": "blue",
+  "x": 472,
+  "y": 1184,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "3d7d979b-9df2-4406-9c64-7c0f5eaf432f",
+  "tilesetId": "",
+  "paletteIds": [
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "",
+    "",
+    "",
+    "5252982c-aec2-472a-860c-9d352d41c58b"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

@@ -1,0 +1,81 @@
+{
+  "_resourceType": "actor",
+  "id": "9c6cebae-b660-4e10-8f07-aebf4aac8b12",
+  "name": "Plane",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "74755d7e-459a-415a-a782-ca612b811bd7",
+  "prefabId": "",
+  "direction": "right",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_26",
+  "script": [
+    {
+      "command": "EVENT_PLAYER_BOUNCE",
+      "args": {
+        "height": "high",
+        "__collapse": true
+      },
+      "id": "4a8f1153-161d-4258-b288-b3ca65000d64"
+    },
+    {
+      "command": "EVENT_PLAYER_BOUNCE",
+      "args": {
+        "height": "high",
+        "__collapse": true
+      },
+      "id": "0bac1ceb-b798-49da-ace8-df6b51446788"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 33
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": false
+      },
+      "id": "13da98d6-3d96-438f-82fb-c4bc81e22025"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 23
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "__collapse": false
+      },
+      "id": "adcdc37a-d5e0-45c5-985a-1c69a4c6b5fc"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 9,
+  "y": 33,
+  "_index": 1
+}

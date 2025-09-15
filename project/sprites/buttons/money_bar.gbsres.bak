@@ -1,0 +1,167 @@
+{
+  "_resourceType": "sprite",
+  "id": "9637a01c-e2ac-4e51-a77f-123f4be64bcb",
+  "name": "Buttons/Money Bar",
+  "symbol": "sprite_buttons_money_bar",
+  "numFrames": 2.5,
+  "filename": "Buttons/Money Bar.png",
+  "checksum": "12f967d072976ea57349bae8fd3f5a5e735cff92",
+  "width": 40,
+  "height": 8,
+  "states": [
+    {
+      "id": "2682f7e5-512b-4ade-962e-568a967f4a53",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "92bf825a-b861-4ea0-9a62-604fc71e58e4",
+          "frames": [
+            {
+              "id": "3b21dabe-4811-46f9-99a8-8e5b9f798d4d",
+              "tiles": [
+                {
+                  "id": "9e558958-09a5-4e11-826a-5f23de74e6e8",
+                  "x": -12,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "c28adb1a-3bd3-4792-9c0d-b25d85161e12",
+                  "x": -4,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "ca4fec62-b2f6-4364-9fa8-175535dfafd8",
+                  "x": 4,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "5bebc296-1a5b-41ec-a536-9dd48a95ed1a",
+                  "x": 12,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "9b6a132b-d974-4eed-91f8-d22856c3236b",
+                  "x": 20,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8f9bbecc-7599-492f-9059-704543999a54",
+          "frames": [
+            {
+              "id": "cf6420e5-faa0-467c-8da0-15838b54900e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "49ec0bdd-6ee2-42fb-b0ba-0c17bb76188d",
+          "frames": [
+            {
+              "id": "b89f9884-c6bb-4711-a4bd-8dd0e6708d72",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4a6ccffc-3aab-458b-81ed-2cebbcf326e5",
+          "frames": [
+            {
+              "id": "3871d299-69eb-4762-a4e4-400037bfc5fb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9d42916c-d0c3-49ef-9bcf-a7ce759cf595",
+          "frames": [
+            {
+              "id": "a54f11fb-75d5-46f6-a86f-023f63978def",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb43ab5c-9d9d-432e-b6bb-8a4b99498d66",
+          "frames": [
+            {
+              "id": "7316deac-a0b2-4ece-88d6-7f0786ff4f94",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "805e3114-6376-4bac-b7c8-85227608595f",
+          "frames": [
+            {
+              "id": "faa94aaf-90ac-4cad-89f1-47a52874d8fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2bffefee-9fba-4ec4-bc61-56107d634f39",
+          "frames": [
+            {
+              "id": "9945b208-a167-4dc1-a1be-928b4355718e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 3,
+  "canvasWidth": 40,
+  "canvasHeight": 16,
+  "boundsX": -12,
+  "boundsY": 0,
+  "boundsWidth": 40,
+  "boundsHeight": 8,
+  "animSpeed": 15
+}

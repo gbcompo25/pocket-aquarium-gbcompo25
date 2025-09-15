@@ -1,0 +1,45 @@
+{
+  "_resourceType": "script",
+  "id": "6bae828e-40ae-46dd-a090-d77a411edaf9",
+  "name": "Minigames/Angelfish Vengeance/AF Vengeance Closeout",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_17",
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "bb64713f-4336-4ad0-8c42-bcfdce0b3620",
+        "__collapse": true
+      },
+      "id": "56157994-a56b-485f-93e4-b33dc3f9063b"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "188eb5d8-4312-4056-a60b-71d170cc88ad",
+        "__collapse": true
+      },
+      "id": "4fcbfedf-326b-49f6-ad9c-cf9dbeb6de74"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+        "x": {
+          "type": "number",
+          "value": 8
+        },
+        "y": {
+          "type": "number",
+          "value": 8
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": false
+      },
+      "id": "9500247f-3608-46b4-90b2-c48388961223"
+    }
+  ]
+}

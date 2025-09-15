@@ -1,0 +1,159 @@
+{
+  "_resourceType": "actor",
+  "id": "d9ef2475-3812-4924-afe4-fff50e2d71fc",
+  "name": "Racer 2",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "a31c904e-3f9b-471b-9031-29bb4dae4b48",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 3.4375,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_58",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_SET_TIMER_SCRIPT",
+      "args": {
+        "timer": 2,
+        "duration": 0.2,
+        "frames": 30,
+        "__scriptTabs": "end"
+      },
+      "children": {
+        "script": [
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "32",
+              "operation": "set",
+              "other": "rnd",
+              "vectorY": "V0",
+              "value": "0",
+              "minValue": 1,
+              "maxValue": 8,
+              "clamp": false,
+              "__collapse": false
+            },
+            "id": "c00cf063-85a7-47bb-8265-4faddae5a9a2"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "32"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 8
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": true,
+              "__disableElse": true,
+              "__label": "Speed Boost"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "d82b5da2-c658-4b08-a745-e680209b06b2",
+                    "__collapse": false
+                  },
+                  "id": "b9f78079-6f68-42b2-8e51-a720352a48cb"
+                }
+              ],
+              "false": []
+            },
+            "id": "baa4befa-fe9d-49dd-a68b-a0c6103c7e75"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "31"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 5
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": true,
+              "__label": "Bounce",
+              "__disableElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_PLAYER_BOUNCE",
+                  "args": {
+                    "height": "low"
+                  },
+                  "id": "3223124c-9b07-4010-96b0-c1a52a0fde66"
+                }
+              ],
+              "false": []
+            },
+            "id": "b79c1da4-5853-45f0-b7a5-0e3742ea7039"
+          }
+        ]
+      },
+      "id": "0abf1b52-6ec5-4285-aca8-4081a7eb0fe8"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "35"
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 109
+              },
+              "y": {
+                "type": "number",
+                "value": 12
+              },
+              "moveType": "horizontal",
+              "useCollisions": true
+            },
+            "id": "26a2ff62-99e4-4f6a-841b-5ce356dd9327"
+          }
+        ],
+        "false": []
+      },
+      "id": "585a457f-124d-4972-a4cb-4ebe439ccda0"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 3,
+  "y": 12,
+  "_index": 1
+}

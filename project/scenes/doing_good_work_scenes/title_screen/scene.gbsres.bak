@@ -1,0 +1,125 @@
+{
+  "_resourceType": "scene",
+  "id": "1bc57f81-612a-4af3-aa9d-5254dce31a6a",
+  "_index": 2,
+  "type": "TOPDOWN",
+  "name": "Doing Good Work Scenes/Title Screen",
+  "symbol": "scene_5",
+  "x": 136,
+  "y": 48,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "2880a728-4ffa-4055-b19f-0bbb9e4754af",
+  "tilesetId": "",
+  "paletteIds": [
+    "f64fb0c9-d009-407b-a990-e9c483b7e50c",
+    "d53cdeb3-aadc-4a55-bf05-08c34baecaa1",
+    "a3c72d10-61c8-4d09-bc4e-2bb69453bd66",
+    "383f6bcf-10a5-42ce-9534-75d9c0c299dc",
+    "0bb1d538-e912-4386-802e-efd3327f21e9",
+    "4b5c5de9-2b84-4d96-b6ad-a53ae8a7fcc1",
+    "1fc11907-b15f-4935-ad2b-b302c11ca557"
+  ],
+  "spritePaletteIds": [
+    "",
+    "",
+    "",
+    "ac6ba8ee-0395-489b-af61-604cecde3bea"
+  ],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "53e90f7b-7405-4bf4-93ff-881cdebed705",
+        "__collapse": true
+      },
+      "id": "bbabd2cd-ed26-4b3a-a968-1863cd1c6d47"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "1f544db5-0f6d-4bb5-a12f-37b2c2c2ac8e"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "V2.4 (pls tell me\nthis number if you\nreport bug)"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "text",
+        "closeButton": "a",
+        "closeDelayTime": 1,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "b522cdba-27d4-47f2-80b3-736820c7e8d1"
+    },
+    {
+      "id": "74f13d40-faef-4b19-b207-5fd2c94f0b95",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "player",
+        "__collapse": true
+      }
+    },
+    {
+      "command": "EVENT_RNG_SEED",
+      "args": {
+        "__collapse": true
+      },
+      "id": "feeb006d-9882-40e5-bf61-b87d8ffdeb6b"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "start",
+          "a",
+          "right",
+          "down",
+          "up",
+          "left",
+          "select"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "e98d3416-b7e7-4ec6-afeb-a93481d37fd3"
+            },
+            "id": "09376af8-d043-42f7-8fd8-12f2e6c313df"
+          }
+        ]
+      },
+      "id": "4f5babb9-022e-4309-9716-a6d3a340a7fe"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+",
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6"
+}

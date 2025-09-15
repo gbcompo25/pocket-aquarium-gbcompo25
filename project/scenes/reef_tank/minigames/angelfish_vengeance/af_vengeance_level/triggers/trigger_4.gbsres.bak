@@ -1,0 +1,158 @@
+{
+  "_resourceType": "trigger",
+  "id": "9c3dd5e6-553f-4533-bb78-b97d35801a16",
+  "name": "",
+  "prefabId": "",
+  "x": 40,
+  "y": 33,
+  "symbol": "trigger_6",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 3,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "17"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "4b0cb599-c99b-4fee-b36a-f90be1ea55da",
+              "__collapse": true
+            },
+            "id": "1ebc5a2d-ebff-4933-9d68-3dae72d91772"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "a1169654-6c92-4a8a-9ac6-136a211b4329",
+              "__collapse": true
+            },
+            "id": "399b337b-35e8-4bb6-ae73-5d8a0cbf2750"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "13592cc2-b886-4ed2-a0b0-546d2e44ab28",
+              "__collapse": true
+            },
+            "id": "fbe02976-c6f2-4381-9df8-af937f76aca2"
+          },
+          {
+            "command": "EVENT_ACTOR_HIDE",
+            "args": {
+              "actorId": "13592cc2-b886-4ed2-a0b0-546d2e44ab28",
+              "__collapse": true
+            },
+            "id": "48b292e0-fc01-4b4f-8699-cb7203b68001"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 61
+              },
+              "y": {
+                "type": "number",
+                "value": 26
+              },
+              "moveType": "horizontal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "999b609f-9aa5-482e-9c06-e335008b84ac"
+          },
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 57
+              },
+              "y": {
+                "type": "number",
+                "value": 18
+              },
+              "speed": 2,
+              "__collapse": true
+            },
+            "id": "d704f8fd-ed9c-4ef0-9398-74b33b47c47e"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Watch out!\nThis guy's crazy!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "914bf6d3-b61a-44aa-a8ff-5b2ff1a582ed"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Kill that piece of\n$h*t!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "a7b4aba7-a984-4f0e-8f9b-158afe11694f"
+          }
+        ],
+        "false": []
+      },
+      "id": "f63a49f6-c67a-4ba5-b98c-8145d2d08e71"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 3
+}

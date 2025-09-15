@@ -1,0 +1,249 @@
+{
+  "_resourceType": "scene",
+  "id": "f167786e-5e3e-498a-8ac0-93e6ca97f382",
+  "_index": 3,
+  "type": "POINTNCLICK",
+  "name": "Store/Buying Fish Scenes/Reef Tank Fish",
+  "symbol": "scene_0",
+  "x": 520,
+  "y": 416,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "06281e82-b6cd-4834-9d70-78bf5407534b",
+  "tilesetId": "",
+  "paletteIds": [
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba",
+    "a6a3e69e-dfbf-4d75-900b-98608c8c94da",
+    "eb8294e7-9f8e-4d4e-99a6-d3d639fb4d6f",
+    "4b5c5de9-2b84-4d96-b6ad-a53ae8a7fcc1",
+    "ac6ba8ee-0395-489b-af61-604cecde3bea"
+  ],
+  "spritePaletteIds": [
+    "50e505e0-ada3-4a68-b30c-7b928190e67c",
+    "",
+    "198a2dd7-8e51-4600-a9b4-91c292fb02e0",
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "4a2c125c-ee76-4dab-baf6-be714f6e34c5",
+    null,
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "4e13ad7b-1e0b-41b5-aec7-2076ce150eba",
+        "__collapse": true
+      },
+      "id": "f5b15a1f-d20b-4462-91b8-977827bdec6b"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "62",
+        "value": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "6b3c4582-73a4-49b1-9f6b-4e294e66b3bb"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "What do you want\nto do?"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "2f16f641-1276-4ded-9348-396ce5481d4b"
+          },
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "60",
+              "items": 2,
+              "option1": "Buy Food",
+              "option2": "Go Home",
+              "option3": "",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue",
+              "cancelOnLastOption": true,
+              "__collapse": false,
+              "__comment": false
+            },
+            "id": "de52d549-55c9-4136-9228-b6a470758d2c"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "60"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": false,
+              "__label": "Fish Food",
+              "__comment": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "0d521908-c750-4148-b431-92f1396bdcc2"
+                  },
+                  "id": "bca0ebc2-efc5-4a84-ac1d-90ad1666bc38"
+                }
+              ],
+              "false": []
+            },
+            "id": "95f2bcb0-9185-4add-bc96-bfb87fdfb06b"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "60"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false,
+              "__disableElse": true,
+              "__label": "Go Home",
+              "__comment": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 15
+                    },
+                    "direction": "up",
+                    "fadeSpeed": "2",
+                    "__collapse": false
+                  },
+                  "id": "3a1204d6-764e-4944-9796-dd0239cd0840"
+                }
+              ],
+              "false": []
+            },
+            "id": "83480e26-e2bf-41bb-9c41-83241bbe6b9c"
+          }
+        ]
+      },
+      "id": "a8ee3900-8ded-4c6d-a57c-1405cf89ad33"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Click",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "80fd4c0d-04be-49a6-aa24-6d567f800609"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.8,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "2e4eb3fd-84e3-453d-a54b-80140eeafb6d"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "f04511fc-c58e-41d2-b805-a754e74a9d4c"
+          }
+        ]
+      },
+      "id": "275ecb0a-d8b3-48c5-b8ed-e600be7328f3"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "",
+  "labelColor": "green",
+  "autoFadeEventCollapse": true
+}

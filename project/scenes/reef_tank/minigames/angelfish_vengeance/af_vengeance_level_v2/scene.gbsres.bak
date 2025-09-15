@@ -1,0 +1,518 @@
+{
+  "_resourceType": "scene",
+  "id": "46f5aa6c-5d27-4912-beb3-9e3099d64703",
+  "_index": 19,
+  "name": "Reef Tank/Minigames/Angelfish Vengeance/AF Vengeance Level V2",
+  "backgroundId": "3a252a85-3733-4b8d-b698-54c4473ab75b",
+  "tilesetId": "",
+  "width": 125,
+  "height": 125,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "68a07b32-b957-4c3b-9749-31ce95368ef2"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "001fe+0f1f+005e+0f!001d+0f51+00e+0f!001d+0f!004f+0f!00e+0f!001d+0f!004f+0f!00e+0f!006d+0f!00e+0f!006d+0f!00e+0f!006d+0f!00e+0f!006d+0f!00e+0f!001d+0f!004f+0f!00e+0f!001d+0f!004f+0f!00e+0f!001d+0f!004f+0f!00e+0f!001d+0fe+004+0f10+004+0f23+005+0f3+00e+0f!001d+0f7+0012+0f7+008+0f1f+009+0f!00e+0f!001d+0f7+0012+0f7+008+0f1f+009+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!008+0f!001d+0f!009+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!008+0f!001d+0f!009+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!008+0f1f+009+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f7+0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f!001d+0f!005+0f!0012+0f!005+0f!0030+0f!00e+0f6+004+0f2e+005+0f!0030+0f!00e+0f4+008+0f5+001d+0fa+005+0f!0030+0f!00e+0f4+008+0f5+001d+0fa+005+0f!0030+0f!0011+0f!008+0f!003+0f!001d+0f!00e+0f!0030+0f!0011+0f!008+0f5+001d+0f!00e+0f!0030+0f!0011+0f!00c+0f!001d+0f!004+0fb+0030+0f!0011+0f!00c+0f!001d+0f!004+0f!003a+0f!0011+0f!002a+0f!004+0f!003a+0f!0011+0f!002a+0f!004+0f!003a+0f!0011+0f!002a+0f!004+0f!003a+0f!0011+0f!002a+0f!004+0f!003a+0f!0011+0f!00c+0f!001d+0f!004+0f!003a+0f!0011+0f!00c+0f!001d+0f!004+0f!003a+0f!0011+0fe+001d+0f!004+0f!003a+0f!0011+0fe+001d+0f!004+0f!003a+0f!0011+0fe+001d+0f!004+0f!003a+0f!001e+0f!001d+0f!004+0f!003a+0f!0019+0f6+001d+0f!004+0f!003a+0f!0019+0f!004+0f!001d+0f!004+0f!003a+0f!0019+0f!004+0f!001d+0f6+003a+0f!003c+0f!004+0f!003a+0f!003c+0f!004+0f!003a+0f!003c+0f!004+0f!003a+0f!003c+0f!004+0f!003a+0f!0019+0f!004+0f!001d+0f!004+0f!003a+0f!0019+0f!004+0f!001d+0f!004+0f25+008+0ff+0019+0f6+001d+0f!004+0f2+00!0f22+008+0ff+0019+0f6+001d+0f!004+0f25+008+0ff+0019+0f15+004+0fb+0028+0f!008+0f!002c+0fe+008+0f9+0028+0f!008+0f!002c+0fe+008+0f9+0028+0f!008+0f!0039+0f!008+0f32+008+0fb+002f+0f!008+0f!0043+0f!002f+0f!008+0f!0043+0f!002f+0f!008+0f!0043+0f!002f+0f!008+0f!0043+0f!002f+0f!008+0f!0043+0f!002f+0f!008+0f!00c+0f1f+0018+0f!002f+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f19+00b+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f!0017+0f!00b+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f!0017+0f!00b+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f!0017+0f!00b+0f!008+0f!00c+0f!0036+0f!00b+0f!0017+0f!00b+0f!008+0f!00c+0f!0036+0f!00b+0f!0017+0f!00b+0f!008+0f!00c+0f!0036+0f!00b+0f!0017+0f!00b+0f!004c+0f!00b+0f!0017+0f!00b+0f!0033+0f!0018+0f!00b+0f!0017+0f8+004+0f!0033+0f!0018+0f!00b+0f!001e+0f!004+0f!0033+0f!0018+0f!00b+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!0018+0f!00b+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0fd+004+0fc+008+0f!001e+0f!004+0f!008+0fe+001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0fe+001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0fe+001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0fe+001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f!001d+0f!001b+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f1f+001b+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f13+0027+0f!008+0f!001e+0f!004+0f!008+0f!00c+0f13+0027+0f!008+0f!001e+0f6+008+0f!004+0fc+00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f!004+0f!00a+0f!00e+0f!0027+0f!008+0f!001e+0f!004+0f!008+0f9+004+0f13+0027+0f!008+0f!001e+0f!004+0f!0027+0f!0027+0f!008+0f!001e+0f!004+0f!0027+0f!0027+0f!008+0f20+004+0f!004f+0f!008+0f20+004+0f!004f+0f!008+0f20+004+0f!004f+0f!002c+0f!004f+0f!002c+0f!0027+0f!0027+0f!002c+0f!0027+0f!0027+0f!002c+0f51+002c+0f51+002c+0f51+00276+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_21",
+  "x": 1720,
+  "y": 1584,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "39",
+        "value": {
+          "type": "number",
+          "value": 35
+        },
+        "__collapse": true
+      },
+      "id": "4f77baf6-beef-47d8-a9da-995d93e9c980"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "43",
+        "value": {
+          "type": "rnd",
+          "value": {
+            "type": "number",
+            "value": 7
+          }
+        },
+        "__collapse": true
+      },
+      "id": "f03cbda2-6e3f-4ef7-bb1d-d90ece3d12e6"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "42",
+        "value": {
+          "type": "rnd",
+          "value": {
+            "type": "number",
+            "value": 7
+          }
+        },
+        "__collapse": true
+      },
+      "id": "2bbbcc66-89c5-4516-b3d3-e9b7c9421005"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "44",
+        "value": {
+          "type": "rnd",
+          "value": {
+            "type": "number",
+            "value": 7
+          }
+        },
+        "__collapse": true
+      },
+      "id": "58e6e326-faf8-4c1f-863f-c03556b8669c"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "3dec13e5-db51-430b-92f6-9a8ce2aa485a",
+              "spriteStateId": "",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 0,
+              "directionType": "actor",
+              "otherActorId": "$self$",
+              "direction": "right",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "$self$",
+              "initialOffset": 0,
+              "speed": 4,
+              "animSpeed": 15,
+              "lifeTime": 1,
+              "loopAnim": true,
+              "destroyOnHit": true,
+              "collisionGroup": "1",
+              "collisionMask": [
+                "1"
+              ],
+              "__collapse": true
+            },
+            "id": "af101fc4-5d24-4d38-af90-4b322aaf1943"
+          }
+        ]
+      },
+      "id": "a54b15fe-c49e-41be-a573-c855d186457d"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+        "__collapse": true
+      },
+      "id": "038b0957-dbfc-4559-a799-3fbda7e18a44"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "40",
+        "value": {
+          "type": "number",
+          "value": 20
+        },
+        "__collapse": true
+      },
+      "id": "5dd1cd38-4027-4d09-ade2-ba41ff63b76a"
+    }
+  ],
+  "playerHit1Script": [
+    {
+      "id": "0bf83169-3072-4e74-ab5d-f04ec41c2756",
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "Weak Hit",
+        "__collapse": true,
+        "__comment": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "2d22fa4a-f577-4ebc-b996-2d4296b8ebfa"
+          },
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "flicker",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 0.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "55f2685b-48f2-4454-b2f3-1de2b7e3c015"
+          },
+          {
+            "command": "EVENT_DEC_VALUE",
+            "args": {
+              "variable": "40",
+              "__collapse": true
+            },
+            "id": "7a02950b-734e-4833-bf0d-a72007873ade"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "40"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "You died with \nhonor, old friend."
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": true
+                  },
+                  "id": "028f8ff8-8edb-4971-8fa1-2a64173c6eb5"
+                },
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "6bae828e-40ae-46dd-a090-d77a411edaf9"
+                  },
+                  "id": "147cb325-7cd1-465f-a60d-0371e92c3acb"
+                }
+              ],
+              "false": []
+            },
+            "id": "b300be25-b1c8-407f-a529-0be7fa3e70da"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "ac485388-26f4-4818-8c61-310154f8c602"
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit2Script": [
+    {
+      "id": "1835a55f-fdef-4fa7-8399-b1f9c745b797",
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "Strong Hit",
+        "__collapse": false,
+        "__comment": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "997440f7-4610-49c7-9eac-19351270af79"
+          },
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "flicker",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 0.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "70726869-77c7-43d0-ab49-2c63b4cb89e1"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "40",
+              "operation": "sub",
+              "other": "val",
+              "vectorY": "L0",
+              "value": 2,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": true,
+              "__collapse": true
+            },
+            "id": "8530e7a6-7bd0-4598-90bd-700db7017a12"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "40"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "You died with \nhonor, old friend."
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": true
+                  },
+                  "id": "3cee5d19-0421-43f5-a3d3-ef43e351765f"
+                },
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "6bae828e-40ae-46dd-a090-d77a411edaf9",
+                    "__collapse": true
+                  },
+                  "id": "7bb65546-e689-45ba-b626-402df391fc61"
+                }
+              ],
+              "false": []
+            },
+            "id": "ec4bf11f-f2a7-4a09-a948-37ae104e789f"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "6efa8596-3f17-48b0-8b9f-8b44c0e61be8"
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit3Script": [
+    {
+      "id": "8542f068-a10b-4b74-9d6e-1daf38c58a94",
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "Strongest Hit",
+        "__collapse": true,
+        "__comment": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "eb254756-c41a-47e0-95a9-39ad807780fb"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+            "args": {
+              "actorId": "$self$",
+              "speed": 1e-22,
+              "__collapse": true
+            },
+            "id": "cba9f004-177a-40a5-8083-8b94795284e7"
+          },
+          {
+            "command": "EVENT_ACTOR_EFFECTS",
+            "args": {
+              "effect": "flicker",
+              "actorId": "$self$",
+              "distance": 20,
+              "speed": 2,
+              "time": 0.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "32e8b6d6-20e5-43d8-bdb7-6d95b9355933"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "40",
+              "operation": "sub",
+              "other": "val",
+              "vectorY": "L0",
+              "value": 3,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": true,
+              "__collapse": true
+            },
+            "id": "3afe0bde-e0c4-4f90-8661-4b749e210e61"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "40"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "You died with \nhonor, old friend."
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": true
+                  },
+                  "id": "67447cc9-9d7d-4b11-8091-1be1b7881ea5"
+                },
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "96ca7ed6-55e7-461b-b1f3-f231e7253d97",
+                    "x": {
+                      "type": "number",
+                      "value": 37
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 8
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2",
+                    "__collapse": true
+                  },
+                  "id": "1ecb395a-d371-42ff-931e-a9515840cbff"
+                }
+              ],
+              "false": []
+            },
+            "id": "a0322266-6100-41a6-8d56-9721861e2892"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "04bec526-1978-4d20-8230-f142a3338e80"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+            "args": {
+              "actorId": "$self$",
+              "speed": 1,
+              "__collapse": true
+            },
+            "id": "ebabc471-c5f9-4d45-8c9f-052c664b57d1"
+          }
+        ]
+      }
+    }
+  ],
+  "labelColor": "blue",
+  "playerSpriteSheetId": "8a8d7131-5400-4b47-b554-257e7653b32e",
+  "autoFadeEventCollapse": true
+}

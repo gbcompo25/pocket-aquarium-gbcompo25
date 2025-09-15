@@ -1,0 +1,137 @@
+{
+  "_resourceType": "actorPrefab",
+  "id": "0c3bcef9-aadb-40b4-96f6-d8aec834c31d",
+  "name": "Arena 2 Enemy 1",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "87b6b048-f9a9-4116-af06-3bb2769a239d",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "81863d31-94c3-47c5-be31-19ea2bd24eec"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "projectile",
+        "spriteSheetId": "719f1af8-ec31-4404-b3ea-8084df2c4246",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 3,
+        "y": -1,
+        "directionType": "target",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 0,
+        "angleVariable": "0",
+        "targetActorId": "player",
+        "initialOffset": 0,
+        "speed": 2,
+        "animSpeed": 15,
+        "lifeTime": 2,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "3",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "cedb312f-7c48-4b40-a101-7cef5c4571f0"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.7,
+        "frames": 30,
+        "__collapse": false
+      },
+      "id": "6ac76ad8-76ad-453b-89b4-5aeea05a8134"
+    }
+  ],
+  "hit1Script": [
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "L0",
+        "__collapse": true
+      },
+      "id": "470e6e38-4bb6-4fab-9752-87b79e070191"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "gte",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "39"
+            },
+            "id": "b1c5dccd-8f27-4417-ae88-21f78cbdcb0a"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L1",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": false
+            },
+            "id": "fcc2818a-10e6-4070-a63f-65a158cab14a"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "615d602d-c905-4643-84b1-087fc3d9e058"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "9df5f63f-ea47-447e-9b14-cb2dbafb697d",
+              "__collapse": true
+            },
+            "id": "1b88bc89-8232-4c5d-8851-888bed8eb15f",
+            "children": {}
+          }
+        ]
+      },
+      "id": "5900cc08-0306-424a-bc45-87a26c59b360"
+    }
+  ],
+  "hit2Script": [],
+  "hit3Script": []
+}

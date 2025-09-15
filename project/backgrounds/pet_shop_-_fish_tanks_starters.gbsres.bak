@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "06281e82-b6cd-4834-9d70-78bf5407534b",
+  "name": "Pet Shop - Fish Tanks Starters",
+  "symbol": "bg_pet_shop_fish_tanks_star",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Pet Shop - Fish Tanks Starters.png",
+  "tileColors": "0020+018+00a+01a+009+013+005+013+009+012+006+013+03!008+012+006+013+009+012+006+013+009+012+006+013+002+012+004+012+007+018+00f+019+004+012+02!019+00d+017+00d+017+00d+017+00d+013+023+01!02d+012+002+014+008+014+0016+",
+  "autoColor": false
+}

@@ -1,0 +1,35 @@
+{
+  "_resourceType": "actor",
+  "id": "4ef4154a-df32-4304-82c3-0327960e21ac",
+  "name": "Big Bar",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "9b1b9744-20ed-4ce3-a691-28b0ca473a55",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_90",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "d58f58d7-1e33-49a1-8257-9b4b8fbfaea2"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 89,
+  "y": 3,
+  "_index": 20
+}

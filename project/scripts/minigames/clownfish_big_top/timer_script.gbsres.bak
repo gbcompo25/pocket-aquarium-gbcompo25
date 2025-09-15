@@ -1,0 +1,86 @@
+{
+  "_resourceType": "script",
+  "id": "f04a680b-586e-43c0-848d-44cd5b2af9a0",
+  "name": "Minigames/Clownfish Big Top/Timer Script",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_12",
+  "script": [
+    {
+      "id": "1f804770-0bca-4897-9579-eccd06a4556b",
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "Timer",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_TIMER_SCRIPT",
+            "args": {
+              "timer": 1,
+              "duration": 0.16,
+              "frames": 30,
+              "__scriptTabs": "end",
+              "__collapse": false
+            },
+            "children": {
+              "script": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "gt",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "16"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 0
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_VARIABLE_MATH",
+                        "args": {
+                          "vectorX": "16",
+                          "operation": "sub",
+                          "other": "val",
+                          "vectorY": "0",
+                          "value": 1,
+                          "minValue": "0",
+                          "maxValue": "32767",
+                          "clamp": true,
+                          "__collapse": true
+                        },
+                        "id": "c43096c5-3d91-4fa8-8871-98353c95d702"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "04166613-c8c5-45ca-912a-d9d9426f458a",
+                          "__collapse": false
+                        },
+                        "id": "4f3dbd27-408c-4b4f-beba-f4d3b449e852"
+                      }
+                    ]
+                  },
+                  "id": "044e6079-5757-4a94-beaf-3c5e562a3058"
+                }
+              ]
+            },
+            "id": "541b5460-2d75-48b2-a07d-aac4ce5dcd25"
+          }
+        ]
+      }
+    }
+  ]
+}

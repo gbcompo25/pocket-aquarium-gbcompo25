@@ -1,0 +1,702 @@
+{
+  "_resourceType": "scene",
+  "id": "f9378a1e-2a93-49a7-a71b-df94eff19edc",
+  "_index": 5,
+  "name": "Shop Hub",
+  "backgroundId": "ebcb77ae-2788-4cba-9690-904c8d6edf97",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "dmg"
+  ],
+  "spritePaletteIds": [
+    "dmg"
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_6",
+  "x": 600,
+  "y": 240,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "c2c259e1-3218-4e54-9213-bd77ecc229f4"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "28e9b62f-51f6-42d8-83ce-c2cca6edb0df"
+      },
+      "id": "c3fe0130-e6a3-4215-a419-2635ecbad5ca"
+    },
+    {
+      "command": "EVENT_LOOP",
+      "args": {
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "L0",
+              "items": 3,
+              "option1": "Buy Fish",
+              "option2": "Buy Food",
+              "option3": "Go Home",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue",
+              "__collapse": false
+            },
+            "id": "5f738665-28b6-4be2-ad91-33538ee12679"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false,
+              "__disableElse": true,
+              "__label": "Buy Fish"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_MENU",
+                  "args": {
+                    "variable": "L1",
+                    "items": 4,
+                    "option1": "Reef",
+                    "option2": "River",
+                    "option3": "Swamp",
+                    "option4": "More...",
+                    "option5": "???",
+                    "option6": "",
+                    "option7": "",
+                    "option8": "",
+                    "cancelOnB": true,
+                    "layout": "dialogue",
+                    "__label": "Fish Types Page 1",
+                    "__collapse": true
+                  },
+                  "id": "b06762da-c534-4b93-ba9d-8784ac5d1cf8"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L1"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__collapse": true,
+                    "__label": "Reef Scene",
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_SWITCH_SCENE",
+                        "args": {
+                          "sceneId": "f167786e-5e3e-498a-8ac0-93e6ca97f382",
+                          "x": {
+                            "type": "number",
+                            "value": 9
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 8
+                          },
+                          "direction": "",
+                          "fadeSpeed": "2"
+                        },
+                        "id": "9654736d-0acf-4511-97d3-ceb20a7dd240"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "5468fee4-679f-4ef7-9bff-e9cf71cf05f2"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L1"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 4
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true,
+                    "__label": "Fish Options Page 2"
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_MENU",
+                        "args": {
+                          "variable": "L2",
+                          "items": 3,
+                          "option1": "Deep Sea",
+                          "option2": "???",
+                          "option3": "Cancel",
+                          "option4": "",
+                          "option5": "",
+                          "option6": "",
+                          "option7": "",
+                          "option8": "",
+                          "cancelOnB": true,
+                          "layout": "dialogue",
+                          "cancelOnLastOption": false
+                        },
+                        "id": "f60cfbdf-3e87-44bf-ba93-3119e01c33a7"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "L2"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": true,
+                          "__collapse": false,
+                          "__disableElse": true
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "L5",
+                                "value": {
+                                  "type": "true"
+                                }
+                              },
+                              "id": "b1b8db07-df51-4fce-bef6-ffc08d1dd50b"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "3bf2b3b1-c4a5-4aeb-adfe-efb348fab50f"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "3ac18e1b-c92f-4b2d-a772-83899d1351ac"
+                }
+              ],
+              "false": []
+            },
+            "id": "8dea1874-0c2e-4c06-b7fe-5d7a87263374"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false,
+              "__disableElse": true,
+              "__label": "Buy Food"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_MENU",
+                  "args": {
+                    "variable": "L3",
+                    "items": 3,
+                    "option1": "Basic Food",
+                    "option2": "Fancy Food",
+                    "option3": "Cancel",
+                    "option4": "",
+                    "option5": "",
+                    "option6": "",
+                    "option7": "",
+                    "option8": "",
+                    "cancelOnB": true,
+                    "layout": "dialogue",
+                    "cancelOnLastOption": true
+                  },
+                  "id": "7b3d73e5-c672-40a1-ac11-8d5dc3c764f4"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L3"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": false,
+                    "__label": "Buy Basic Food"
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Basic Food works\nfor most fish."
+                          ],
+                          "__section": "text",
+                          "avatarId": "3341d897-d680-44b8-a721-1abbe3ae4c40",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30,
+                          "__collapse": true
+                        },
+                        "id": "9364639e-1c8c-4982-80c6-31e727795bb8"
+                      },
+                      {
+                        "command": "EVENT_MENU",
+                        "args": {
+                          "variable": "6",
+                          "items": 3,
+                          "option1": "Buy 5........$05",
+                          "option2": "Buy 10.......$10",
+                          "option3": "Cancel",
+                          "option4": "",
+                          "option5": "",
+                          "option6": "",
+                          "option7": "",
+                          "option8": "",
+                          "cancelOnB": true,
+                          "layout": "dialogue",
+                          "cancelOnLastOption": true,
+                          "__collapse": true
+                        },
+                        "id": "b3448c7e-3978-4f48-b7bd-3e5d62b96a9c"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "6"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 1
+                            }
+                          },
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__disableElse": true,
+                          "__label": "Buy 5"
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "gte",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "0"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 5
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": [
+                                        "You bought 5\nBasic Food."
+                                      ],
+                                      "__section": "text",
+                                      "avatarId": "",
+                                      "minHeight": 4,
+                                      "maxHeight": 7,
+                                      "textX": 1,
+                                      "textY": 1,
+                                      "textHeight": 5,
+                                      "position": "bottom",
+                                      "clearPrevious": true,
+                                      "showFrame": "true",
+                                      "speedIn": -1,
+                                      "speedOut": -1,
+                                      "closeWhen": "key",
+                                      "closeButton": "a",
+                                      "closeDelayTime": 0.5,
+                                      "closeDelayFrames": 30
+                                    },
+                                    "id": "24b562f7-65ff-4d07-b281-201a9dc70b56"
+                                  },
+                                  {
+                                    "command": "EVENT_VARIABLE_MATH",
+                                    "args": {
+                                      "vectorX": "0",
+                                      "operation": "sub",
+                                      "other": "val",
+                                      "vectorY": "L0",
+                                      "value": 5,
+                                      "minValue": "0",
+                                      "maxValue": "32767",
+                                      "clamp": true
+                                    },
+                                    "id": "6ad5ee95-bd62-4613-bc1c-3479be0d746a"
+                                  },
+                                  {
+                                    "command": "EVENT_VARIABLE_MATH",
+                                    "args": {
+                                      "vectorX": "9",
+                                      "operation": "add",
+                                      "other": "val",
+                                      "vectorY": "L0",
+                                      "value": 5,
+                                      "minValue": "0",
+                                      "maxValue": "32767",
+                                      "clamp": true
+                                    },
+                                    "id": "5bbbc23b-5773-4d1a-b97b-4aff237e8983"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": [
+                                        "You don't have\nenough money!"
+                                      ],
+                                      "__section": "text",
+                                      "avatarId": "",
+                                      "minHeight": 4,
+                                      "maxHeight": 7,
+                                      "textX": 1,
+                                      "textY": 1,
+                                      "textHeight": 5,
+                                      "position": "bottom",
+                                      "clearPrevious": true,
+                                      "showFrame": "true",
+                                      "speedIn": -1,
+                                      "speedOut": -1,
+                                      "closeWhen": "key",
+                                      "closeButton": "a",
+                                      "closeDelayTime": 0.5,
+                                      "closeDelayFrames": 30,
+                                      "__collapse": true
+                                    },
+                                    "id": "f7a7c035-7d7c-4054-8d05-73dda59e1b11"
+                                  }
+                                ]
+                              },
+                              "id": "f9e1436d-6e55-4b5a-b870-5a8968852bcd"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "12fc73f5-56da-4571-8c2d-d496dcadbfaf"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "6"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 2
+                            }
+                          },
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__disableElse": true,
+                          "__label": "Buy 10"
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "gte",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "0"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 10
+                                  }
+                                },
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": [
+                                        "You bought 10\nBasic Food."
+                                      ],
+                                      "__section": "text",
+                                      "avatarId": "",
+                                      "minHeight": 4,
+                                      "maxHeight": 7,
+                                      "textX": 1,
+                                      "textY": 1,
+                                      "textHeight": 5,
+                                      "position": "bottom",
+                                      "clearPrevious": true,
+                                      "showFrame": "true",
+                                      "speedIn": -1,
+                                      "speedOut": -1,
+                                      "closeWhen": "key",
+                                      "closeButton": "a",
+                                      "closeDelayTime": 0.5,
+                                      "closeDelayFrames": 30
+                                    },
+                                    "id": "d636ed16-7bf4-43d3-893d-d47e2445720e"
+                                  },
+                                  {
+                                    "command": "EVENT_VARIABLE_MATH",
+                                    "args": {
+                                      "vectorX": "0",
+                                      "operation": "sub",
+                                      "other": "val",
+                                      "vectorY": "L0",
+                                      "value": 10,
+                                      "minValue": "0",
+                                      "maxValue": "32767",
+                                      "clamp": true
+                                    },
+                                    "id": "875ea1b9-46dc-4306-a00e-f958338e4761"
+                                  },
+                                  {
+                                    "command": "EVENT_VARIABLE_MATH",
+                                    "args": {
+                                      "vectorX": "9",
+                                      "operation": "add",
+                                      "other": "val",
+                                      "vectorY": "L0",
+                                      "value": 10,
+                                      "minValue": "0",
+                                      "maxValue": "32767",
+                                      "clamp": true
+                                    },
+                                    "id": "65bc7e01-9cd2-4581-a476-ae13581cdeea"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": [
+                                        "You don't have\nenough money!"
+                                      ],
+                                      "__section": "text",
+                                      "avatarId": "",
+                                      "minHeight": 4,
+                                      "maxHeight": 7,
+                                      "textX": 1,
+                                      "textY": 1,
+                                      "textHeight": 5,
+                                      "position": "bottom",
+                                      "clearPrevious": true,
+                                      "showFrame": "true",
+                                      "speedIn": -1,
+                                      "speedOut": -1,
+                                      "closeWhen": "key",
+                                      "closeButton": "a",
+                                      "closeDelayTime": 0.5,
+                                      "closeDelayFrames": 30,
+                                      "__collapse": true
+                                    },
+                                    "id": "a1c28779-f58c-4043-be77-8a3d17500cc7"
+                                  }
+                                ]
+                              },
+                              "id": "db3da632-c057-4702-a93e-46c697da24ca"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "2cfcfa1d-323b-490c-8851-484c56e5bb31"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "3e2bb017-b86e-4e18-a0a4-25c892d116c5"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L3"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 0
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__label": "Refresh Shop",
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_SWITCH_SCENE",
+                        "args": {
+                          "sceneId": "f9378a1e-2a93-49a7-a71b-df94eff19edc",
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "direction": "",
+                          "fadeSpeed": "2"
+                        },
+                        "id": "a4df3798-5904-45ba-891f-0daf15b5e0ea"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "1e68f68f-a715-431d-be1b-63abe0a0440d"
+                }
+              ],
+              "false": []
+            },
+            "id": "c2649fff-21d4-4874-92b8-b4a015ba9bf1"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": true,
+              "__disableElse": true,
+              "__label": "Go Back"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 13
+                    },
+                    "direction": "up",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "a163b1c5-643f-4ae0-a9be-51b552169781"
+                }
+              ],
+              "false": []
+            },
+            "id": "36159be1-6f45-4c7a-ab44-1a169f6355d6"
+          }
+        ]
+      },
+      "id": "dcfff8ef-aca8-4930-96f9-57752e0638bb"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

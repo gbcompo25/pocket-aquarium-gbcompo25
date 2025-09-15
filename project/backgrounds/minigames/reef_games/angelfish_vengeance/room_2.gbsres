@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "524200e4-b3ea-43b7-b421-81b5268fec68",
+  "name": "Minigames/Reef Games/Angelfish Vengeance/Room 2",
+  "symbol": "bg_minigames_reef_games_ang_2",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Minigames/Reef Games/Angelfish Vengeance/Room 2.png",
+  "tileColors": "018+024+0110+024+0110+024+019+0212+012+0212+012+023+00c+023+012+023+00!01a+00!023+012+023+00!01!008+01!00!023+012+023+00!01!008+01!00!023+012+023+00!01!008+01!00!023+012+023+00!01!008+01!00!023+012+023+00!01!008+01!00!023+012+023+00!01a+00!023+012+023+01!00b+023+012+0212+012+0212+019+024+0110+024+018+",
+  "autoColor": false
+}

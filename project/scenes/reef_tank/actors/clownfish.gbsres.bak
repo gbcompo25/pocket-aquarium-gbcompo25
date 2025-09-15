@@ -1,0 +1,598 @@
+{
+  "_resourceType": "actor",
+  "id": "50ba056e-c527-4b3b-b42c-d83ab6b0de0f",
+  "name": "Clownfish",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "317e603c-8c7d-4e00-9d97-e1eca2939927",
+  "prefabId": "",
+  "direction": "left",
+  "moveSpeed": 0.25,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_4",
+  "script": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "cc26d6c3-f596-4be9-8561-5dbf53429d68",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 8,
+        "y": 8,
+        "directionType": "direction",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 0,
+        "animSpeed": 15,
+        "lifeTime": 0.85,
+        "loopAnim": true,
+        "destroyOnHit": false,
+        "collisionGroup": "3",
+        "collisionMask": [],
+        "__label": "Bubbles on Click",
+        "__collapse": true
+      },
+      "id": "8ea625a6-8876-4523-ab99-420d29eebffa"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.5,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "2e20ca87-b625-4de4-882a-e991eb9dccbf"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "648dc2e0-97d6-4218-a40b-85c327d2094e",
+        "x": {
+          "type": "number",
+          "value": 12
+        },
+        "y": {
+          "type": "number",
+          "value": 14
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "014c156b-9bc4-47ff-aa95-889db408760b"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "55"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L0",
+              "value": {
+                "type": "rnd",
+                "value": {
+                  "type": "number",
+                  "value": 4
+                }
+              },
+              "__collapse": true
+            },
+            "id": "c66c7e61-97b8-464e-a3bf-709e2e8b8165"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "Clownfish - LEFT",
+                    "loopAnim": true,
+                    "__collapse": true
+                  },
+                  "id": "5779b6e6-39e1-460d-9ae4-9d47ec314176"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 10
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 2
+                    },
+                    "__collapse": true
+                  },
+                  "id": "dbcf5728-0bf5-4b68-961c-8d69f9313f63"
+                }
+              ],
+              "false": []
+            },
+            "id": "950dc9b3-51d9-4d9e-adca-7fdfdada1366"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 5
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 7
+                    },
+                    "__collapse": true
+                  },
+                  "id": "974d277e-45c5-474a-bb9c-48e75a3100cc"
+                }
+              ],
+              "false": []
+            },
+            "id": "a402c0db-5361-42d0-be81-9d13f564ed21"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "Clownfish - LEFT",
+                    "loopAnim": true,
+                    "__collapse": true
+                  },
+                  "id": "d3faf812-4c2a-4826-b96d-04afc6763917"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 15
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 12
+                    },
+                    "__collapse": true
+                  },
+                  "id": "932df1e1-b88e-4d4e-b656-99521f3db9a4"
+                }
+              ],
+              "false": []
+            },
+            "id": "8f3bcdc7-4af0-445f-959e-915754207946"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 4
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 15
+                    },
+                    "__collapse": false
+                  },
+                  "id": "d547d59b-c231-491a-b7a2-1ba84ee6d4ef"
+                }
+              ],
+              "false": []
+            },
+            "id": "76254a3b-73c9-4050-9042-b4807570ef8e"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 7
+              },
+              "y": {
+                "type": "number",
+                "value": 17
+              },
+              "__collapse": false
+            },
+            "id": "cc6d315b-c7ae-4f7f-b9d1-7a86086b1edb"
+          }
+        ]
+      },
+      "id": "ffe26ae6-10a8-4f23-92be-97991988b43d"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "55"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 7
+              },
+              "y": {
+                "type": "number",
+                "value": 17
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "58ea3178-dada-4316-a883-952f31e6e90f"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "52352bc6-3dbd-4905-aeee-f32d0db1d872"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "3f80d4bb-1501-4fac-850c-39e32b7f981f"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 16
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "31d1fbba-5306-4bd0-af57-cdb3aa91e4f5"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 3.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "20a895db-4cbe-423b-afc6-f7e632eecbf1"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Clownfish - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "94e5e04b-57e9-404f-875f-185042b13797"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 8
+              },
+              "y": {
+                "type": "number",
+                "value": 5
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "1f390a77-3156-4e59-b974-3b61ed101808"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "9bab3251-38e2-471d-ab83-fc439875a127"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 6
+              },
+              "y": {
+                "type": "number",
+                "value": 10
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "f4c731ad-c54e-4ccb-a73a-39e9d702f6e8"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 4.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "aaef29cb-7d15-4363-b4fb-b65bd6bd4c5b"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "84f72664-4918-4f3b-b476-609368836c9b"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 16
+              },
+              "y": {
+                "type": "number",
+                "value": 13
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "a7b9b914-7d20-47af-8216-5feca92b9518"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "29f34269-4030-4fa1-8a01-58eea8cf5d3d"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Clownfish - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "f76ce1b8-a2d7-4c8c-ac52-ad0133d45bb3"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 1
+              },
+              "y": {
+                "type": "number",
+                "value": 5
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "b5dd3922-e4f4-488f-ae33-df4422f00c7f"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "a65325bc-5e55-4847-8758-7f2296a750fd"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "1daa3bfd-226d-44fb-81de-f4f97d6c4bb1"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 13
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "8bfde692-d61d-48cf-b373-4ca23f0da320"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "3c04d94d-943e-415f-910f-17cbd38e2b5e"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "023bc133-2fea-4774-9c28-a0768a6ffc9d"
+          }
+        ],
+        "false": []
+      },
+      "id": "d943b620-72b8-4262-bf19-d2a9755cb6f2"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 3,
+  "y": 13,
+  "_index": 0
+}

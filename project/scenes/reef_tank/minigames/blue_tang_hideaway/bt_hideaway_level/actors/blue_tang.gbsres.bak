@@ -1,0 +1,144 @@
+{
+  "_resourceType": "actor",
+  "id": "3ef0f3f9-317e-47ea-8436-13a6faa8cc7f",
+  "name": "Blue Tang",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "61993aed-ea2b-47e7-964c-653206181840",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 2,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_61",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "86f2055e-d6c1-4dd8-837d-23ecebf46109"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "17"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true,
+        "__label": "Round 2 Setup",
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "698252a2-0bc4-4bc4-bd34-9a04c9092110"
+            },
+            "id": "43d84bbb-5b3e-4bcb-a5ce-a50a72e81411"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "ad22382d-5146-4dee-b01f-48f64a20e6ae"
+            },
+            "id": "22769b4e-3b99-4baa-96d1-5c684b7f9014"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "bfe0cdaa-6071-4f7f-9850-b921573a2349"
+            },
+            "id": "aa12625e-678d-4733-a6dc-1b087c81ba41"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "90a18a6e-1180-44cd-95de-48afd823f76e"
+          }
+        ],
+        "false": []
+      },
+      "id": "4f5635c9-4f04-4fdd-a6e9-ec5f7e776f79"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "17"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true,
+        "__label": "Round 3 Setup",
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "b7714f50-1d08-4f8f-9770-ff72b3b38fa6"
+            },
+            "id": "de90460c-98d3-4134-bfd2-9e4ca1e29367"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "28906f88-b0b5-4848-8362-312faf8d37e6"
+            },
+            "id": "3d2f00c7-f272-4f8a-b5e9-0c911418cb80"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "e9d1f32e-f845-4e03-bfe5-739f1ca6b4ec"
+            },
+            "id": "201a5a17-7fc4-45cb-98f8-05c412d237ea"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "35294b4b-66cf-40d4-b586-e7436faf27c5"
+          }
+        ],
+        "false": []
+      },
+      "id": "793d3b57-e7e2-4d23-9221-f26aec54a1e3"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 16,
+  "y": 5,
+  "_index": 1
+}

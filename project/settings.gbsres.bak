@@ -1,0 +1,216 @@
+{
+  "_resourceType": "settings",
+  "startSceneId": "02611df2-18be-4c3a-997f-5d4b2cde773c",
+  "startX": 4,
+  "startY": 11,
+  "startMoveSpeed": 1,
+  "startAnimSpeed": 15,
+  "startDirection": "up",
+  "showCollisionExtraTiles": false,
+  "sgbEnabled": false,
+  "customHead": "",
+  "defaultBackgroundPaletteIds": [
+    "default-bg-1",
+    "default-bg-2",
+    "default-bg-3",
+    "default-bg-4",
+    "default-bg-5",
+    "default-bg-6",
+    "dmg",
+    "default-ui"
+  ],
+  "defaultSpritePaletteIds": [
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite"
+  ],
+  "defaultSpritePaletteId": "default-sprite",
+  "defaultUIPaletteId": "default-ui",
+  "playerPaletteId": "",
+  "defaultFontId": "4bd653f0-e08d-424e-9e5b-c1f3aaa21e47",
+  "defaultCharacterEncoding": "",
+  "defaultPlayerSprites": {
+    "TOPDOWN": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+    "PLATFORM": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+    "ADVENTURE": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+    "SHMUP": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+    "POINTNCLICK": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
+    "LOGO": "581d34d0-9591-4e6e-a609-1d94f203b0cd"
+  },
+  "musicDriver": "huge",
+  "cartType": "mbc5",
+  "batterylessEnabled": false,
+  "customColorsWhite": "E8F8E0",
+  "customColorsLight": "B0F088",
+  "customColorsDark": "509878",
+  "customColorsBlack": "202850",
+  "customControlsUp": [
+    "ArrowUp",
+    "w"
+  ],
+  "customControlsDown": [
+    "ArrowDown",
+    "s"
+  ],
+  "customControlsLeft": [
+    "ArrowLeft",
+    "a"
+  ],
+  "customControlsRight": [
+    "ArrowRight",
+    "d"
+  ],
+  "customControlsA": [
+    "Alt",
+    "z",
+    "j"
+  ],
+  "customControlsB": [
+    "Control",
+    "k",
+    "x"
+  ],
+  "customControlsStart": [
+    "Enter"
+  ],
+  "customControlsSelect": [
+    "Shift"
+  ],
+  "colorMode": "mixed",
+  "generateDebugFilesEnabled": true,
+  "compilerPreset": 3000,
+  "scriptEventPresets": {
+    "EVENT_TEXT": {
+      "7084c677-5af2-41e2-9eb8-532af6fa323c": {
+        "id": "7084c677-5af2-41e2-9eb8-532af6fa323c",
+        "name": "Quick pop up",
+        "groups": [
+          "layout",
+          "behaviour",
+          "text",
+          "avatar"
+        ],
+        "args": {
+          "text": [
+            "Go Crazy!!"
+          ],
+          "avatarId": "",
+          "position": "bottom",
+          "minHeight": 3,
+          "maxHeight": 7,
+          "textX": 5,
+          "textY": 1,
+          "textHeight": 5,
+          "clearPrevious": true,
+          "showFrame": "true",
+          "speedIn": 0,
+          "speedOut": -1,
+          "closeWhen": "text",
+          "closeButton": "a",
+          "closeDelayTime": 0.5,
+          "closeDelayFrames": 30
+        }
+      }
+    },
+    "EVENT_LAUNCH_PROJECTILE": {
+      "c81b88e3-f1f3-4571-a1f2-931025576806": {
+        "id": "c81b88e3-f1f3-4571-a1f2-931025576806",
+        "name": "Mace Guy Shot",
+        "groups": [
+          "projectile",
+          "source",
+          "direction"
+        ],
+        "args": {
+          "spriteSheetId": "3dec13e5-db51-430b-92f6-9a8ce2aa485a",
+          "spriteStateId": "",
+          "speed": 3,
+          "animSpeed": 15,
+          "lifeTime": 1,
+          "loopAnim": true,
+          "destroyOnHit": true,
+          "collisionGroup": "3",
+          "collisionMask": [
+            "player"
+          ],
+          "actorId": "$self$",
+          "x": 0,
+          "y": 0,
+          "directionType": "target",
+          "otherActorId": "$self$",
+          "direction": "right",
+          "angle": 0,
+          "angleVariable": "L0",
+          "targetActorId": "player",
+          "initialOffset": 0
+        }
+      },
+      "481895d2-c1a1-4f9a-a3ef-eefcd82ef21d": {
+        "id": "481895d2-c1a1-4f9a-a3ef-eefcd82ef21d",
+        "name": "Basic Fish Food",
+        "groups": [
+          "projectile",
+          "source",
+          "direction"
+        ],
+        "args": {
+          "spriteSheetId": "24c2131c-de99-4e82-b0a1-60d8d34bd1af",
+          "spriteStateId": "",
+          "speed": 0,
+          "animSpeed": 15,
+          "lifeTime": 0.85,
+          "loopAnim": false,
+          "destroyOnHit": false,
+          "collisionGroup": "3",
+          "collisionMask": [],
+          "actorId": "4",
+          "x": 0,
+          "y": 12,
+          "directionType": "direction",
+          "otherActorId": "$self$",
+          "direction": "right",
+          "angle": 0,
+          "angleVariable": "L0",
+          "targetActorId": "$self$",
+          "initialOffset": 0
+        }
+      },
+      "ff06be9b-3275-4846-8fc9-7bb3f096ed80": {
+        "id": "ff06be9b-3275-4846-8fc9-7bb3f096ed80",
+        "name": "Fancy Fish Food",
+        "groups": [
+          "projectile",
+          "source",
+          "direction"
+        ],
+        "args": {
+          "spriteSheetId": "41b50431-627b-43b5-b61c-c92a5e40ba7f",
+          "spriteStateId": "",
+          "speed": 0,
+          "animSpeed": 15,
+          "lifeTime": 0.85,
+          "loopAnim": false,
+          "destroyOnHit": false,
+          "collisionGroup": "3",
+          "collisionMask": [],
+          "actorId": "4",
+          "x": 0,
+          "y": 12,
+          "directionType": "direction",
+          "otherActorId": "$self$",
+          "direction": "right",
+          "angle": 0,
+          "angleVariable": "L0",
+          "targetActorId": "$self$",
+          "initialOffset": 0
+        }
+      }
+    }
+  },
+  "scriptEventDefaultPresets": {}
+}

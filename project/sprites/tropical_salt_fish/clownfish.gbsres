@@ -1,0 +1,297 @@
+{
+  "_resourceType": "sprite",
+  "id": "317e603c-8c7d-4e00-9d97-e1eca2939927",
+  "name": "Tropical Salt Fish/Clownfish",
+  "symbol": "sprite_clownfish_0",
+  "numFrames": 4,
+  "filename": "Tropical Salt Fish/Clownfish.png",
+  "checksum": "f086eeaec110dda3d4d3f3d272f390bd537bc0a2",
+  "width": 64,
+  "height": 16,
+  "states": [
+    {
+      "id": "42be254e-1971-4c6a-8013-c7878b1013c2",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "54f97c75-0e04-464c-a1c3-40b2900772da",
+          "frames": [
+            {
+              "id": "723b5bb0-1de0-4958-8c48-9a06e979f10a",
+              "tiles": [
+                {
+                  "id": "f22d2e9a-7907-4595-b53a-78a5c52cb0c4",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "3b48d714-bde6-4341-a1a2-92fef2cc0537",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "6d8ab3cb-0cbf-4274-88d2-20fe671e3e4f",
+              "tiles": [
+                {
+                  "id": "a72c8d34-f2ba-4d65-b9c1-d740c73c9b65",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "83aad6b0-d842-4dfc-9beb-9819a48c2318",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 3,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "985561c0-c692-4f04-96b7-9227ea545ebd",
+          "frames": [
+            {
+              "id": "dd3f5590-ea7a-45e4-9896-b540e87a83c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f9cb7463-cc06-41e9-867e-1cd0387e31d8",
+          "frames": [
+            {
+              "id": "cb9471a8-4fcf-4f30-b628-f5780acbb487",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2cf127fd-b002-4fba-92bf-798ed796de20",
+          "frames": [
+            {
+              "id": "be65fd78-896c-4de2-a6bf-9b6110e107ee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "53654b20-098b-4b01-84df-fb9e46286682",
+          "frames": [
+            {
+              "id": "b1fd309c-c618-42cb-be5c-80d84af28014",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f7f3bc0c-ccd0-4cd7-9176-bae669b805ac",
+          "frames": [
+            {
+              "id": "b14f07c5-491b-4e3a-a7cf-378aa931ab05",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "de579eea-ad4d-4c00-b199-f3ee09a6b8d4",
+          "frames": [
+            {
+              "id": "40b59e2b-8fa5-4207-89f0-535fc7a43d57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "797f37a2-7bbd-47df-9d19-02dca74389ba",
+          "frames": [
+            {
+              "id": "f80cea47-dc62-49a5-8da7-58218238747c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ce65945-e214-4006-ac7c-93845fa014f0",
+      "name": "Clownfish - LEFT",
+      "animations": [
+        {
+          "id": "e6ef35b8-7da9-4412-b50e-fffd6c7423be",
+          "frames": [
+            {
+              "id": "0d317d12-50de-4e7d-b387-329e22d0acd6",
+              "tiles": [
+                {
+                  "id": "f4b38dff-e75c-4e40-961d-cdfefdd234f6",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": true,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                },
+                {
+                  "id": "bba82df5-faeb-4884-b175-10644fb6bd10",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": true,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "ad4d846f-99fa-4677-bb0a-d5e33dae07a5",
+              "tiles": [
+                {
+                  "id": "02dbb673-dea0-4a46-b3ca-ef56b4441b79",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": true,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                },
+                {
+                  "id": "c6b090bb-4b92-4af7-87f6-59929bd6efec",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": true,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 3,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "229db7e4-1e6e-4279-8322-50cb6745b2d3",
+          "frames": [
+            {
+              "id": "c095cc8c-062b-4939-ae6f-a31c4af7b808",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90100833-4ab0-46e4-b6c7-9fbd554aa586",
+          "frames": [
+            {
+              "id": "7f21dcdf-dcbd-4cd9-9438-9c9abbcec516",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42546b7c-9b8e-489d-b719-126c9b7d6952",
+          "frames": [
+            {
+              "id": "78df4963-9970-464f-b288-56c295f7a9c4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7a669911-0677-4f64-bd4f-ec0e1017a6bb",
+          "frames": [
+            {
+              "id": "1aae5b06-a207-48b2-b065-61019acf4b59",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f799e81e-29bd-4cdc-96af-da98fab5b27d",
+          "frames": [
+            {
+              "id": "592e03c3-069b-4ae5-b058-00fa61f14ee1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dc3dfcd2-d735-4e67-9e5c-83988273bca7",
+          "frames": [
+            {
+              "id": "509cc43b-3b2a-47e9-a929-d45a981410c4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1311d10b-287b-4de5-8cfa-45593970c121",
+          "frames": [
+            {
+              "id": "4f696f5f-f0ab-4bb0-9f90-33cba4f98b74",
+              "tiles": []
+            }
+          ]
+        }
+      ],
+      "animationType": "fixed",
+      "flipLeft": true
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

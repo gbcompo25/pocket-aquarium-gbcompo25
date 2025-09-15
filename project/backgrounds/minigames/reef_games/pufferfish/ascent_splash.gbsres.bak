@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "aad89955-c2d1-4041-a45c-95f73abec393",
+  "name": "Minigames/Reef Games/Pufferfish/Ascent Splash",
+  "symbol": "bg_minigames_reef_games_puf_1",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Minigames/Reef Games/Pufferfish/Ascent Splash.png",
+  "tileColors": "007+01!00c+01!00c+01!005+01!00a+01!0011+013+009+01!00!01!005+014+004+01!008+01b+007+01e+005+01!00!01c+002+01!003+01!00!01c+008+016+00!015+00a4+"
+}

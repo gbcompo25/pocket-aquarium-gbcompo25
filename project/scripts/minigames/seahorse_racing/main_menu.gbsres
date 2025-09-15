@@ -1,0 +1,192 @@
+{
+  "_resourceType": "script",
+  "id": "7603c5d9-f585-43e2-a8f1-9e9eb93df80b",
+  "name": "Minigames/Seahorse Racing/Main Menu",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_29",
+  "script": [
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "66",
+        "items": 3,
+        "option1": "Play",
+        "option2": "Tutorial",
+        "option3": "Back",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "cancelOnLastOption": true,
+        "__collapse": true
+      },
+      "id": "d78dbf7f-0ac6-471d-b009-c3b12da7541a"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "66"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "7e9bc519-aa50-48ec-83c2-6494c5c99b9a"
+          }
+        ],
+        "false": []
+      },
+      "id": "9d81ddd1-339c-46ab-acdb-68eced508b07"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "66"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "54",
+              "__collapse": true
+            },
+            "id": "bc097c67-ee79-4590-b948-9479358f6eb0"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "12",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "e51109fc-7da7-4dc1-a6ec-4881899d83ba"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "90a58b59-992e-47ca-9a91-595c5d785ed6",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 6
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "e12a6b01-2d45-4056-8dbf-94d5e679e16a"
+          }
+        ],
+        "false": []
+      },
+      "id": "c8753b7a-3f6e-4a00-aa1a-efcd6c2f9f50"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "66"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "82",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "6e557df3-b227-4a18-a7a5-2225287d5784"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "90a58b59-992e-47ca-9a91-595c5d785ed6",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 6
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "6ff77b96-21cd-45fb-bb02-61e3a2b9a9bc"
+          }
+        ],
+        "false": []
+      },
+      "id": "0f6bb298-7bad-4f31-9720-e09c79a60cce"
+    }
+  ]
+}

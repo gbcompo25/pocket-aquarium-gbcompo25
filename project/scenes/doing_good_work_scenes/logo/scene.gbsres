@@ -1,0 +1,114 @@
+{
+  "_resourceType": "scene",
+  "id": "d1e8f35c-e2e3-4aee-93ef-59f33fa00012",
+  "_index": 30,
+  "name": "Doing Good Work Scenes/Logo",
+  "backgroundId": "5340e6a4-2ceb-4ee6-b10f-4ce53707bedb",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "6e33d6b7-e330-4849-aa03-e95513c73e64",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_31",
+  "x": 336,
+  "y": 224,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "1d63599e-3c0d-480c-ad83-a46808429f8c"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 3,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "11b5ee88-793c-49c8-b8b9-5d6f13cf4878"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a",
+          "start",
+          "select"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "00402bbc-057a-455e-b0a3-be13c3958dc3",
+              "priority": "medium",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": false
+            },
+            "id": "ae3e2315-8c89-447a-8a29-14c550a207fa"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "1bc57f81-612a-4af3-aa9d-5254dce31a6a",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "1e6a0e20-1e11-4fb4-a5bc-c667686ca562"
+          }
+        ]
+      },
+      "id": "19d96827-52af-45e6-9da1-feca4f2ddbf3"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "1bc57f81-612a-4af3-aa9d-5254dce31a6a",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "8de545b2-7700-4805-9b5b-d2203d28ebb5"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+  "autoFadeEventCollapse": true
+}

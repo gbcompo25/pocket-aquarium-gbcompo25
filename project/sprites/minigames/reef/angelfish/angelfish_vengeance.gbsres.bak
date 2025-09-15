@@ -1,0 +1,101 @@
+{
+  "_resourceType": "sprite",
+  "id": "98fe444f-9a17-469f-a306-4cdccaa320d1",
+  "name": "Minigames/Reef/AngelFish/Angelfish Vengeance",
+  "symbol": "sprite_minigames_reef_angel_8",
+  "numFrames": 62.5,
+  "filename": "Minigames/Reef/AngelFish/Angelfish Vengeance.png",
+  "checksum": "04f747048ee007d4684363a74eaaa0bb78767c5f",
+  "width": 1000,
+  "height": 1000,
+  "states": [
+    {
+      "id": "6e83d694-f872-46a6-8340-cd3bddcea8bc",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "b94d6ac6-4674-4abf-ab91-8e678abb514f",
+          "frames": [
+            {
+              "id": "6eb19786-16d6-41c9-bc8e-fc929ddbd8d8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8aaa3e3a-46f9-4c2e-9534-231ff4ee3e44",
+          "frames": [
+            {
+              "id": "dcc9272e-38eb-4262-af6c-4d1097923107",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "38f26bd8-8def-4bd7-b07b-634145701885",
+          "frames": [
+            {
+              "id": "d09d4d82-f36c-4ead-ae01-b52e5587aeb2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ad80dc3-8437-466f-aeb5-73f34526f631",
+          "frames": [
+            {
+              "id": "95cb66bc-9265-4180-870b-e34936cb6e40",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e467e106-bda3-4d7e-a63f-7ab6708a2a07",
+          "frames": [
+            {
+              "id": "b20f5af1-8687-4573-978e-269ddda66847",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4efac041-c1a4-4368-a910-f48246b36482",
+          "frames": [
+            {
+              "id": "3067f5f7-301a-471f-bca0-6fdcc9ce62ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5b116af-0c22-41db-9b48-bf7b071fb62f",
+          "frames": [
+            {
+              "id": "f2523b0f-4a66-4beb-ad6d-7e98fc9e4e42",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "449f3313-70fa-41d5-aba1-20b25ef77cdd",
+          "frames": [
+            {
+              "id": "23640098-dcbe-4ddc-bfe5-fac452e5a5b4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

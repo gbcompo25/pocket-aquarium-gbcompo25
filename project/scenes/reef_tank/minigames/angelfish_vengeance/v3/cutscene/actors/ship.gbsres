@@ -1,0 +1,41 @@
+{
+  "_resourceType": "actor",
+  "id": "1912b6f7-0fc4-4dae-bd08-9125bc168efe",
+  "name": "Ship",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "9502bb26-d8de-4fcf-8a28-66cfdb0c891c",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 0.5,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_109",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "crash",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.7,
+        "wait": true,
+        "effect": 0
+      },
+      "id": "78f53d73-2a73-40f7-b54b-f4335960a61f"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 6,
+  "y": 7,
+  "_index": 0
+}

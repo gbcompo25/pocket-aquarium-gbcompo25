@@ -1,0 +1,778 @@
+{
+  "_resourceType": "actor",
+  "id": "56079463-15b2-48df-974b-64f91c8a4bbc",
+  "name": "Seahorse",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "a31c904e-3f9b-471b-9031-29bb4dae4b48",
+  "prefabId": "",
+  "direction": "right",
+  "moveSpeed": 0.75,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_31",
+  "script": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "cc26d6c3-f596-4be9-8561-5dbf53429d68",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": -8,
+        "y": 8,
+        "directionType": "direction",
+        "otherActorId": "$self$",
+        "direction": "left",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 0,
+        "animSpeed": 15,
+        "lifeTime": 0.85,
+        "loopAnim": true,
+        "destroyOnHit": false,
+        "collisionGroup": "3",
+        "collisionMask": [],
+        "__label": "Bubbles on Click",
+        "__collapse": true
+      },
+      "id": "1f04d7da-d6c1-41db-91bc-02519b988e67"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.5,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "2d1bc864-f0f5-447b-9a64-382f21355ff4"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "2dd68066-6590-4edd-b621-1ff0086a72f2",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": false
+      },
+      "id": "89419156-415f-42e8-a0c1-248912d8e102"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "4"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "cd43492d-23d1-477f-ba82-13c3aed7e54c"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "55"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 17
+                    }
+                  },
+                  "id": "5e04aebc-a723-4d2f-93ce-577b540e24c7"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "L4",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 4
+                      }
+                    },
+                    "__collapse": true
+                  },
+                  "id": "ec1b127e-84ea-44ce-a315-f6e21e1d4b00"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L4"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 1
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 9
+                          },
+                          "__collapse": true
+                        },
+                        "id": "57d73257-cc61-4f1c-b2c6-d5ed75aa70cb"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "6ac9e06c-fad8-41cc-9912-ed77fb812981"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L4"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Seahorse - LEFT",
+                          "loopAnim": true,
+                          "__collapse": true
+                        },
+                        "id": "8f674459-170f-425f-b914-66dab4b44761"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 8
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 15
+                          },
+                          "__collapse": true
+                        },
+                        "id": "cfadba3d-c702-4404-ae0b-6bda01a09266"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "2941cc3a-644a-4820-8d51-a778d8110aa1"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L4"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Seahorse - LEFT",
+                          "loopAnim": true,
+                          "__collapse": true
+                        },
+                        "id": "be544282-b87d-412f-86d0-de295000b888"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 11
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 17
+                          },
+                          "__collapse": true
+                        },
+                        "id": "56e70422-f2bf-4138-91e4-6df49f3151d3"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "cf28924b-c4ed-4377-8fa3-ab1b9e20b36d"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L4"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 4
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Seahorse - LEFT",
+                          "loopAnim": true,
+                          "__collapse": true
+                        },
+                        "id": "7e16d77a-c901-4add-b170-65f0b7453fb5"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 4
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 11
+                          },
+                          "__collapse": true
+                        },
+                        "id": "8cb611e5-f1ae-4a75-888f-6ba1f512317c"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "ca6d0997-89d4-4a09-8b82-554b4b1b3e80"
+                }
+              ]
+            },
+            "id": "779a615d-b64c-441e-ab77-00471828f1bf"
+          }
+        ]
+      },
+      "id": "bb7584fa-08c2-43d5-b3f9-5333f2ef34b7"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "55"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 2
+              },
+              "y": {
+                "type": "number",
+                "value": 15
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "43276f84-6ee6-4e02-a114-301bb01d50a9"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "448d8c3f-ff76-4e81-9134-3202ceee1679"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "ec3abfad-48bc-4c74-98ea-4f6cd0e6c48c"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 3
+              },
+              "y": {
+                "type": "number",
+                "value": 13
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "776d9800-246c-4795-a2d9-ca19a02c7ccc"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "8d825d12-84be-4da0-9099-b7661bee9133"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "2036cbe1-146f-45c3-bc78-9caed13246a1"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 1.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "72d67fbb-b04b-47ba-955c-aab14f2d300d"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 12
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "05a9f55c-2b3d-4e3a-abb8-b3a63ceefa9e"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "01dff194-f2b1-4f9c-bc04-3ff843fb06f0"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Seahorse - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "a8c40318-e98a-4519-a89b-27f1c134cee4"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 6
+              },
+              "y": {
+                "type": "number",
+                "value": 12
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "cacc4020-042f-4286-a9c3-4f1f00c7c098"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 1.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "00a83509-688c-45f3-bd03-8e3f7b28cf6b"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "ac1c8911-0f4a-4c82-947e-aeb832d08869"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 11
+              },
+              "y": {
+                "type": "number",
+                "value": 17
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "3952a57d-f5ae-4a1a-a7a9-3326afd06cec"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "c9c16a4f-1856-49ca-adeb-5a8ae5d252fd"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Seahorse - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "fdec104c-6a34-47f0-8ed7-c90fb1d08d29"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 5
+              },
+              "y": {
+                "type": "number",
+                "value": 10
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "e54f4caa-9ef4-4e12-a7b5-4c4e499102f3"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "314bbedc-403a-44f0-98c0-d65be4d7ddc6"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Seahorse - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "d0b4beb3-1d20-49b0-bd2d-696098d18845"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 14
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "d5e98c45-f70c-4239-8b5c-58d339e20d64"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 1.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "2248a5a8-142e-4fc9-82b4-84c4f298bab2"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "3ab91820-1362-4bcf-ae43-5eab5848fe80"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 18
+              },
+              "y": {
+                "type": "number",
+                "value": 12
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "2bf7070f-dd4a-4007-915a-9ee3c398aeed"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "a5569f87-5bad-402a-8d56-58fd8cca9bb6"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Seahorse - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "03690c05-efc7-4220-a4c0-145a32b55073"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 8
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "9344f1bc-5c5c-4bad-9eb6-5b4580300c07"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 1.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "d826debe-f9f8-48d9-b570-26c0370fbbd8"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Seahorse - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "568940e1-1c9c-440b-bb30-9498d7eaefc1"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 5
+              },
+              "y": {
+                "type": "number",
+                "value": 5
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "11238f0c-87d5-4f4d-8fc7-14e5f701f8d5"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "e0afba0d-0b7b-40f4-8bae-ba27ab923b6e"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Seahorse - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "a049b3f5-04ea-49e9-872b-44ec8ff23e03"
+          }
+        ],
+        "false": []
+      },
+      "id": "ee708cb8-4bca-4bb5-aa5f-2a704cf2fa96"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 5,
+  "y": 5,
+  "_index": 4
+}

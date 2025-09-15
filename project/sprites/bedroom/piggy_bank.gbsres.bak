@@ -1,0 +1,128 @@
+{
+  "_resourceType": "sprite",
+  "id": "f593d863-540b-4fe8-bd67-063242e49c0f",
+  "name": "Bedroom/Piggy Bank",
+  "symbol": "sprite_bedroom_piggy_bank",
+  "numFrames": 1,
+  "filename": "Bedroom/Piggy Bank.png",
+  "checksum": "3f4204f5d56dc4282c9e323ec763d5c24baff0c7",
+  "width": 16,
+  "height": 16,
+  "states": [
+    {
+      "id": "94c4c7f1-f52e-4f07-b81e-55ac996a9d90",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "b66688a6-e797-487b-b0d6-653c1e6c81e4",
+          "frames": [
+            {
+              "id": "b49ec231-8b8e-49ec-98c9-4aac5104fd74",
+              "tiles": [
+                {
+                  "id": "2dfd7f90-03f2-4fcd-8d44-9ea40dd81990",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "affca2da-17ac-4ed6-a0ae-86f2719a8e8e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5ae4e481-a4bd-4c96-be04-ebec3fcc3c4d",
+          "frames": [
+            {
+              "id": "e7be87dc-02b0-49f4-9bcb-98107815ccef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "db0452cc-7b73-4db7-a78a-ba3e1c58cab0",
+          "frames": [
+            {
+              "id": "7b913b9b-b7c8-4cb4-8274-f08ef93a7a66",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3512b17-44a2-4b14-9162-d6dbcc4bfbb7",
+          "frames": [
+            {
+              "id": "3a3098dd-f6d3-4595-800f-9f45a701c91a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "18ab91dd-a3bc-4a1a-8e85-e6d20560dc59",
+          "frames": [
+            {
+              "id": "b0071ecc-2af6-419c-816f-f9e8067e02b4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f4c89524-7386-4598-9650-01a6860bd54c",
+          "frames": [
+            {
+              "id": "496ee375-cf32-44cd-b8c5-b800487a43ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f0c81be7-e2d0-4525-a862-3aab5a46a856",
+          "frames": [
+            {
+              "id": "16204c38-c4aa-4550-8081-4349b2e3851b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c91f3a5d-216f-425d-8d1c-9e995b5d577c",
+          "frames": [
+            {
+              "id": "1754d05c-6c1a-4c8b-9758-2b2f3701f721",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

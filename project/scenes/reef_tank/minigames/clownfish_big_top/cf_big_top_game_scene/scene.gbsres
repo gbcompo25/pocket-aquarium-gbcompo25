@@ -1,0 +1,178 @@
+{
+  "_resourceType": "scene",
+  "id": "710d3a8f-05f3-49d0-bf18-de63de8ea410",
+  "_index": 7,
+  "type": "TOPDOWN",
+  "name": "Reef Tank/Minigames/Clownfish Big Top/CF Big Top Game Scene",
+  "symbol": "scene_12",
+  "labelColor": "blue",
+  "x": 72,
+  "y": 1584,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "e5a0fd6c-92f7-4492-b9f3-9b040eb754b8",
+  "tilesetId": "",
+  "paletteIds": [
+    "6525d4d8-0b22-416e-9816-8f0b642895ed",
+    "eb8294e7-9f8e-4d4e-99a6-d3d639fb4d6f",
+    "4e26378e-1d2f-441f-9a0b-7b955bfa7a3f"
+  ],
+  "spritePaletteIds": [
+    "ac6ba8ee-0395-489b-af61-604cecde3bea",
+    "",
+    "9101ff37-9ea0-4009-8e63-0772a5707cc5",
+    "f6fd1c82-e118-4b3c-bc4a-1012d767c5bd",
+    "a5e50b0a-9294-44a6-aac1-3e731d31ac4e"
+  ],
+  "autoFadeSpeed": 1,
+  "autoFadeEventCollapse": true,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "d50278ab-c2aa-412c-9966-78c7dd034b35",
+        "__collapse": true
+      },
+      "id": "76ff0dad-f11e-4c71-8922-bf28c8855c3e"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c2aa6d0d-0ed2-4901-8712-79b2fba07853",
+        "__collapse": true
+      },
+      "id": "5888790b-ff9d-4ed4-b5a2-b76a58773c14"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "c59ae790-47a0-4516-9434-a30cab7eb2fa",
+        "__collapse": true
+      },
+      "id": "acc93c44-4ff9-4138-a411-a86bd02b81d3"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+        "__collapse": true
+      },
+      "id": "b5e39ba6-b5bd-46d5-8674-7548205c7ca8"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "16",
+        "value": {
+          "type": "number",
+          "value": 10
+        },
+        "__collapse": true
+      },
+      "id": "f6ba1d03-6138-4729-b18e-ec42fec81d21"
+    },
+    {
+      "id": "e5168249-4ea2-4063-a410-55fda8e297e9",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "player",
+        "__collapse": true
+      }
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "82"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Our clownfish has\nhis first gig\ntonight!",
+                "We have to help \nhim make it big!",
+                "Push the button on\nscreen when it \nappears to juggle\nthe balls!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 5,
+              "maxHeight": 9,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 6,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "8014aca7-9c7d-4c6a-866f-d9c70ea1e9c0"
+          }
+        ],
+        "false": []
+      },
+      "id": "297ecf43-0f75-4d63-b7a7-b92f008f7e14"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Press A to start."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "55f5e797-046f-4e90-ae82-22d4ea107ccf"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "2ee5871e-8553-41ce-8f73-d7ca4ac71b0d",
+        "$variable[V0]$": {
+          "type": "variable",
+          "value": "18"
+        },
+        "__collapse": true
+      },
+      "id": "1b5711a8-0ec0-498a-ab6b-3cccdd01f489"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

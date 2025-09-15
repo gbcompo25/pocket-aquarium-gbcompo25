@@ -1,0 +1,22 @@
+{
+  "_resourceType": "scene",
+  "id": "bd3200ea-0947-412a-8df6-b145a2889546",
+  "_index": 26,
+  "name": "Doing Good Work Scenes/Load Code",
+  "backgroundId": "db2421da-ebe4-452a-84b4-6b05ca4fc7de",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_27",
+  "x": 312,
+  "y": 48,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

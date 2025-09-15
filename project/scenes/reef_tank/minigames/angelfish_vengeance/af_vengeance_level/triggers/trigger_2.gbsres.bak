@@ -1,0 +1,152 @@
+{
+  "_resourceType": "trigger",
+  "id": "5cae7429-a8fb-4d55-a329-9a8b7f307cdc",
+  "name": "",
+  "prefabId": "",
+  "x": 8,
+  "y": 18,
+  "symbol": "trigger_4",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "39",
+        "flag": 0,
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "511e35e0-4006-437a-9477-0acdec9f85ba",
+              "__collapse": true
+            },
+            "id": "c344b196-3486-48da-af11-bd4759974305"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "91f5b04c-4c89-4dd7-8757-0104a17a4680",
+              "__collapse": true
+            },
+            "id": "a9db2874-dfb9-400c-bbad-42eccd5ae462"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "fa19c3ce-3243-4647-a24c-514938ba7471",
+              "__collapse": true
+            },
+            "id": "a9f915ef-12ae-40db-809d-cec6a2e5087d"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 30
+              },
+              "moveType": "horizontal",
+              "useCollisions": false,
+              "__collapse": false
+            },
+            "id": "da34a6b6-f126-4196-9142-b28dd2202fa8"
+          },
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 23
+              },
+              "speed": 0,
+              "__collapse": true
+            },
+            "id": "1f3397fa-ca00-4ec6-9be8-71e0f491ab93"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "These guys are\ntough! Watch out!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "bc0c2999-60f7-4cc4-9a03-d4e1b4b25cf4"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Kill them all!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "59708859-bffc-4440-bf69-7dfe686b09f2"
+          },
+          {
+            "command": "EVENT_CAMERA_LOCK",
+            "args": {
+              "speed": 0,
+              "axis": [
+                "x",
+                "y"
+              ]
+            },
+            "id": "8a48c81f-f525-46e9-a1c8-f1d8186a3463"
+          }
+        ],
+        "false": []
+      },
+      "id": "0f9295c8-0a81-4027-99d9-1afea29d1cb4"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 1
+}

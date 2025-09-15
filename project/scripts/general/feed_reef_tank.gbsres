@@ -1,0 +1,1404 @@
+{
+  "_resourceType": "script",
+  "id": "f7a79509-8bab-4183-ae8f-b2f7fa050a02",
+  "name": "General/Feed Reef Tank",
+  "description": "",
+  "variables": {},
+  "actors": {
+    "0": {
+      "id": "0",
+      "name": "Clownfish"
+    },
+    "1": {
+      "id": "1",
+      "name": "Blue Tang"
+    },
+    "2": {
+      "id": "2",
+      "name": "Angelfish"
+    },
+    "3": {
+      "id": "3",
+      "name": "Seahorse"
+    },
+    "4": {
+      "id": "4",
+      "name": "Pufferfish"
+    }
+  },
+  "symbol": "script_5",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "7"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__label": "If Basic Chosen",
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_DEC_VALUE",
+            "args": {
+              "variable": "9",
+              "__collapse": true
+            },
+            "id": "ffa1f148-3b35-4ce9-8379-b37d6ff8f63b"
+          },
+          {
+            "id": "8cca5bec-876e-4a04-871e-81341aa87041",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Clownfish",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "51",
+                    "__collapse": true
+                  },
+                  "id": "56f2a29a-7762-49f0-9f79-0afb7ec35fac"
+                },
+                {
+                  "command": "EVENT_LAUNCH_PROJECTILE",
+                  "args": {
+                    "__section": "source",
+                    "spriteSheetId": "24c2131c-de99-4e82-b0a1-60d8d34bd1af",
+                    "spriteStateId": "",
+                    "actorId": "0",
+                    "x": 0,
+                    "y": 12,
+                    "directionType": "direction",
+                    "otherActorId": "$self$",
+                    "direction": "right",
+                    "angle": 0,
+                    "angleVariable": "L0",
+                    "targetActorId": "$self$",
+                    "initialOffset": 0,
+                    "speed": 0,
+                    "animSpeed": 15,
+                    "lifeTime": 0.85,
+                    "loopAnim": false,
+                    "destroyOnHit": false,
+                    "collisionGroup": "3",
+                    "collisionMask": [],
+                    "__label": "Food",
+                    "__collapse": true,
+                    "__presetId": "481895d2-c1a1-4f9a-a3ef-eefcd82ef21d"
+                  },
+                  "id": "52343b2f-070c-4977-840c-533001813454"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": 1,
+                    "frames": 30,
+                    "__collapse": true
+                  },
+                  "id": "5fce94c0-2872-4468-92ea-18b56ac56550"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "0",
+                    "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                    "__collapse": true
+                  },
+                  "id": "8adaef86-4fbe-4a58-b409-929dbe10a86f"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "gt",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "51"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 5
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "51",
+                          "value": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "__collapse": false
+                        },
+                        "id": "d8feb626-899e-4c75-b105-7de4e14a6c27"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "d2388678-0fe2-4c1c-b0e6-01ed8dac5219"
+                }
+              ]
+            }
+          },
+          {
+            "id": "65fc8609-5529-4e68-a5dc-89f220bd5981",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true,
+              "__label": "Blue Tang"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "1"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Blue Tang Fed",
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "source",
+                          "spriteSheetId": "24c2131c-de99-4e82-b0a1-60d8d34bd1af",
+                          "spriteStateId": "",
+                          "actorId": "1",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": true,
+                          "__presetId": "481895d2-c1a1-4f9a-a3ef-eefcd82ef21d"
+                        },
+                        "id": "d0b5ea72-6756-4ca8-839e-152c7c8e16d9"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "ffb45704-a746-4269-b55a-5543a02b476f"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "1",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "5c95d166-ffd9-45b3-8d4a-7e2aa8463c2e"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "52",
+                          "__collapse": true
+                        },
+                        "id": "0fd9294c-e5e0-442e-b35c-756a56db04fc"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "52"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "52",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": true
+                              },
+                              "id": "5e4b11c2-471f-451f-b00a-617498576db6"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "705cfee7-eb6b-4a9d-bd46-b14de3b62c7a"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "75443c8f-d07a-4c44-b216-8f85fba03f99"
+                }
+              ]
+            }
+          },
+          {
+            "id": "318f1878-b1fe-4bd2-8913-f76f5904aded",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Angelfish",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "3"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Angelfish Fed",
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "source",
+                          "spriteSheetId": "24c2131c-de99-4e82-b0a1-60d8d34bd1af",
+                          "spriteStateId": "",
+                          "actorId": "2",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": false,
+                          "__presetId": "481895d2-c1a1-4f9a-a3ef-eefcd82ef21d"
+                        },
+                        "id": "2cc647ac-e072-4a47-b18b-469485c60661"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "ba250ddc-5195-410c-bef6-7e32df10d64d"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "2",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "6cd1829b-7198-4ddc-9d16-e1063a3bceef"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "53"
+                        },
+                        "id": "c7304f97-1885-45f5-8ee6-3e2ce0b29bad"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "53"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "53",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": false
+                              },
+                              "id": "2313b754-26a7-426a-a694-3ad137b1e3f8"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "d8aa0ad3-4315-40f5-8b76-1e503afd331e"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "deda73b2-3205-4598-b7d2-44033400798f"
+                }
+              ]
+            }
+          },
+          {
+            "id": "312ded2e-7570-4f26-a336-a0f031010ec9",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Seahorse",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "4"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Seahorse Fed",
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "source",
+                          "spriteSheetId": "24c2131c-de99-4e82-b0a1-60d8d34bd1af",
+                          "spriteStateId": "",
+                          "actorId": "3",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": false,
+                          "__presetId": "481895d2-c1a1-4f9a-a3ef-eefcd82ef21d"
+                        },
+                        "id": "ceb9aa5b-fa28-4009-af97-9e58bd5eb690"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "2fba5db2-a7f6-43b7-9957-462ee30c4dfc"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "3",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "680d9627-6552-4460-b987-b30d96cfb467"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "54",
+                          "__collapse": true
+                        },
+                        "id": "00153940-92df-472a-896a-17cf48df2c8e"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "54"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "54",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": false
+                              },
+                              "id": "61371649-6dde-4756-aedd-7579d2c853f8"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "d0770c0b-1777-462e-a728-1ea49e27205c"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "0c6a9f48-5a6b-4217-a3c2-efd23ba94bf6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "22d9e687-bb75-4abe-903e-f2b2f3c6a775",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Pufferfish",
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "5"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Pufferfish",
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "projectile",
+                          "spriteSheetId": "24c2131c-de99-4e82-b0a1-60d8d34bd1af",
+                          "spriteStateId": "",
+                          "actorId": "4",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": true,
+                          "__presetId": "481895d2-c1a1-4f9a-a3ef-eefcd82ef21d"
+                        },
+                        "id": "1b21d535-0d8a-4f00-990a-7118965911d1"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "da6966e2-d026-4aeb-8516-f740236225af"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "4",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "35873a6d-5852-46cc-a2c7-3013ff2bf99e"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "50",
+                          "__collapse": true
+                        },
+                        "id": "9bcca910-a7d1-487c-a990-4395035ff3cf"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "50"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true,
+                          "__collapse": true
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "50",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": false
+                              },
+                              "id": "1733efee-164a-4bdb-92c6-bcc7bc44c572"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "27028afa-23d9-4b50-9e98-10812f9755f0"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "7d663ff7-da69-46b9-9f08-d171fb011d9d"
+                }
+              ]
+            }
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "b3b89d13-4781-4d1b-9e24-a876a57fcf1f"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "The Reef fish \nhave been fed."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "d693b243-0c07-4411-885f-4bde7c04d166"
+          }
+        ],
+        "false": []
+      },
+      "id": "c3da2f41-17a0-49ce-bfd2-e77a84d5381a"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "7"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": true,
+        "__label": "If Fancy Chosen",
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_DEC_VALUE",
+            "args": {
+              "variable": "10"
+            },
+            "id": "370ecf12-7d48-445b-95bb-2929b77b07f8"
+          },
+          {
+            "id": "d2439db0-0ff4-4991-8f44-e754d337ff30",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Clownfish",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_LAUNCH_PROJECTILE",
+                  "args": {
+                    "__section": "projectile",
+                    "spriteSheetId": "41b50431-627b-43b5-b61c-c92a5e40ba7f",
+                    "spriteStateId": "",
+                    "actorId": "4",
+                    "x": 0,
+                    "y": 12,
+                    "directionType": "direction",
+                    "otherActorId": "$self$",
+                    "direction": "right",
+                    "angle": 0,
+                    "angleVariable": "L0",
+                    "targetActorId": "$self$",
+                    "initialOffset": 0,
+                    "speed": 0,
+                    "animSpeed": 15,
+                    "lifeTime": 0.85,
+                    "loopAnim": false,
+                    "destroyOnHit": false,
+                    "collisionGroup": "3",
+                    "collisionMask": [],
+                    "__label": "Food",
+                    "__collapse": true,
+                    "__presetId": "ff06be9b-3275-4846-8fc9-7bb3f096ed80"
+                  },
+                  "id": "7401632b-9040-4796-80e0-86f142246262"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": 1,
+                    "frames": 30,
+                    "__collapse": true
+                  },
+                  "id": "c23e6619-0da7-4575-a422-a01611608a3d"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "0",
+                    "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                    "__collapse": true
+                  },
+                  "id": "897b257a-6cd9-4bf6-af4d-3836001778b8"
+                },
+                {
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "51",
+                    "__collapse": true
+                  },
+                  "id": "e747b421-335e-48d4-890f-d4373323a2f5"
+                },
+                {
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "51",
+                    "__collapse": true
+                  },
+                  "id": "91afc124-5f48-4d3f-a4d0-5bed3af692ca"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "gt",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "51"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 5
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "51",
+                          "value": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "__collapse": false
+                        },
+                        "id": "4f7c9bfa-4deb-4360-8670-efb599d2a17e"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "5eedcab3-1f35-4a7b-a605-8e9d3c2395ad"
+                }
+              ]
+            }
+          },
+          {
+            "id": "678b9cec-5387-413a-a395-f9ce4ef6f065",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false,
+              "__label": "Blue Tang"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "1"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Blue Tang Fed",
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "source",
+                          "spriteSheetId": "41b50431-627b-43b5-b61c-c92a5e40ba7f",
+                          "spriteStateId": "",
+                          "actorId": "1",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": false,
+                          "__presetId": "ff06be9b-3275-4846-8fc9-7bb3f096ed80"
+                        },
+                        "id": "70fdfc9d-caac-44fa-96d5-be78f8cd03f4"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "953f0408-af13-4a3e-a8b7-afe2bbe560c4"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "1",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "2d9934e8-f46d-40a9-8dc9-abfda8f6211f"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "52",
+                          "__collapse": true
+                        },
+                        "id": "6c831937-3fa0-40b2-8adc-4573ff837cc5"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "52",
+                          "__collapse": true
+                        },
+                        "id": "0961f217-4702-4c3d-bc2f-8854c265e752"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "52"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "52",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": true
+                              },
+                              "id": "840f7254-580f-45a8-a57b-6d0528cda09a"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "766a2f19-7419-4c4a-bf46-366fed9d5b7c"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "5bddc996-b48c-455b-a04a-27c54b808900"
+                }
+              ]
+            }
+          },
+          {
+            "id": "1df29229-d360-43ff-8306-30ecb765b62c",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Angelfish",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "3"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Angelfish Fed",
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "source",
+                          "spriteSheetId": "41b50431-627b-43b5-b61c-c92a5e40ba7f",
+                          "spriteStateId": "",
+                          "actorId": "2",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": true,
+                          "__presetId": "ff06be9b-3275-4846-8fc9-7bb3f096ed80"
+                        },
+                        "id": "5fea2822-332c-43d8-800b-b407f08a9f94"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "4ab9e188-0749-4249-a70a-e3c95301b894"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "2",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "4a5ec829-7b6a-4c85-af1e-ca4310a4ff2e"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "53",
+                          "__collapse": true
+                        },
+                        "id": "c92efafc-0ddb-41bc-a21f-f6e65ffcdbf2"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "53",
+                          "__collapse": true
+                        },
+                        "id": "8a7b9d22-e917-4c14-8a18-5b90c9d478c9"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "53"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true,
+                          "__collapse": true
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "53",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": false
+                              },
+                              "id": "8c05d922-e3cf-4abf-9a83-16cf1bd6efce"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "e9b1a4b6-cd3e-4fa7-82da-74441d83ddd0"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "b5a27e5a-6a68-4c6c-a5c5-5137d9d08d5a"
+                }
+              ]
+            }
+          },
+          {
+            "id": "bbe416e2-2888-44fb-8730-2411ca5afcaa",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Seahorse",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "4"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Seahorse Fed",
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "source",
+                          "spriteSheetId": "41b50431-627b-43b5-b61c-c92a5e40ba7f",
+                          "spriteStateId": "",
+                          "actorId": "3",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": true,
+                          "__presetId": "ff06be9b-3275-4846-8fc9-7bb3f096ed80"
+                        },
+                        "id": "f3f1c76d-a5ea-4398-a2d1-4f0d061e209d"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "74a0a513-bedb-4362-9a5f-d9c69820b6d3"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "3",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "e8508f72-6886-4709-bcec-e1aebb9d6acb"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "54",
+                          "__collapse": true
+                        },
+                        "id": "912f7f71-9007-4807-8b7f-bfb43172caca"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "54",
+                          "__collapse": true
+                        },
+                        "id": "711eb484-e977-4de5-a21f-88f97a2d0600"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "54"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "54",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": false
+                              },
+                              "id": "b17c0929-6e4b-4297-bda2-90cf859770b5"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "b8407f45-52f6-4583-b3bc-c0bf2bb89702"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "f1bbe624-5ed9-4d0a-9dea-0f4da5e00892"
+                }
+              ]
+            }
+          },
+          {
+            "id": "873740d8-84e8-4e5f-af92-3fe27afea80b",
+            "command": "EVENT_GROUP",
+            "args": {
+              "__label": "Pufferfish",
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "5"
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__label": "Pufferfish",
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "source",
+                          "spriteSheetId": "41b50431-627b-43b5-b61c-c92a5e40ba7f",
+                          "spriteStateId": "",
+                          "actorId": "4",
+                          "x": 0,
+                          "y": 12,
+                          "directionType": "direction",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "L0",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 0,
+                          "animSpeed": 15,
+                          "lifeTime": 0.85,
+                          "loopAnim": false,
+                          "destroyOnHit": false,
+                          "collisionGroup": "3",
+                          "collisionMask": [],
+                          "__label": "Food",
+                          "__collapse": true,
+                          "__presetId": "ff06be9b-3275-4846-8fc9-7bb3f096ed80"
+                        },
+                        "id": "7313ba6f-e155-4bc5-87d0-ba9af96f1510"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": 1,
+                          "frames": 30,
+                          "__collapse": true
+                        },
+                        "id": "c7e47880-da55-4249-a74b-415caa56231f"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "4",
+                          "emoteId": "edf96d29-9a08-4813-b2d3-46e0996f89f2",
+                          "__collapse": true
+                        },
+                        "id": "0c6c6202-cd29-4358-bebf-29c482adaf63"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "50",
+                          "__collapse": true
+                        },
+                        "id": "1dddbbbc-1476-4c8c-84d4-e58a6059794d"
+                      },
+                      {
+                        "command": "EVENT_INC_VALUE",
+                        "args": {
+                          "variable": "50",
+                          "__collapse": true
+                        },
+                        "id": "52f35ed4-1dbf-45da-a889-e7c939337754"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "50"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 5
+                            }
+                          },
+                          "__collapseElse": false,
+                          "__disableElse": true,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "50",
+                                "value": {
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                "__collapse": false
+                              },
+                              "id": "6c3d1367-c8c6-433a-8dcc-b305fa8ffdb4"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "840ecf51-f8bb-4699-8916-57d6fa6a730a"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "383ad894-951d-4439-9a31-3928c102ebab"
+                }
+              ]
+            }
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "e33fc1b2-bbcb-4968-8804-66dea009d515"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "The Reef fish \nhave been fed."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "9459d634-54da-4e17-9740-164ff117f99c"
+          }
+        ],
+        "false": []
+      },
+      "id": "e940597a-fb0c-4ffc-9832-816a85d652aa"
+    }
+  ]
+}

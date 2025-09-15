@@ -1,0 +1,657 @@
+{
+  "_resourceType": "actor",
+  "id": "970c0226-d9ea-421d-9760-4ac5176dbf86",
+  "name": "Angelfish",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "82836585-b37a-4398-8f1b-cd5e05d65947",
+  "prefabId": "",
+  "direction": "left",
+  "moveSpeed": 0.5,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_30",
+  "script": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "cc26d6c3-f596-4be9-8561-5dbf53429d68",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 8,
+        "y": 8,
+        "directionType": "direction",
+        "otherActorId": "$self$",
+        "direction": "left",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 0,
+        "animSpeed": 15,
+        "lifeTime": 0.85,
+        "loopAnim": true,
+        "destroyOnHit": false,
+        "collisionGroup": "3",
+        "collisionMask": [],
+        "__label": "Bubbles on Click",
+        "__collapse": true
+      },
+      "id": "b5e0f447-1920-4aa5-8fb0-8e316f791b32"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.5,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "48f750f5-909f-4ed2-b849-09e1183d54f4"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "84f3b5dc-3144-421d-a28d-42cadea348cc",
+        "x": {
+          "type": "number",
+          "value": 15
+        },
+        "y": {
+          "type": "number",
+          "value": 14
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": false
+      },
+      "id": "319d89cd-fbfb-4ead-8c61-8e1241eb8f5f"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "3"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "3f6aade6-927d-455d-a027-20badbd1a68f"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "55"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "L3",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 4
+                      }
+                    },
+                    "__collapse": true
+                  },
+                  "id": "e30963c1-8970-4dcb-b7db-9ce3cc181dcf"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L3"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Angelfish - LEFT",
+                          "loopAnim": true,
+                          "__collapse": false
+                        },
+                        "id": "d45f1320-ec88-4660-8af3-fcb6347c9e4e"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 17
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 13
+                          },
+                          "__collapse": true
+                        },
+                        "id": "e1a4d285-5fc2-4689-822f-c3bc9a47d3bd"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "257dab83-b36b-4a61-9287-667169003062"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L3"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Angelfish - LEFT",
+                          "loopAnim": true,
+                          "__collapse": false
+                        },
+                        "id": "37a16580-e142-4377-bfb9-507894e36f7b"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 7
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "__collapse": false
+                        },
+                        "id": "2cc43d5e-5c3e-4e55-99ac-cb1d27e0fdf2"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "2cbbe119-57a9-4fe6-92dc-e2563e2975b8"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L3"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Angelfish - LEFT",
+                          "loopAnim": true,
+                          "__collapse": false
+                        },
+                        "id": "168f5f34-2338-410c-9a43-73fb4ddb61e1"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 15
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 6
+                          },
+                          "__collapse": false
+                        },
+                        "id": "f2d770ef-13be-45ed-8bdb-f65456e9c018"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "b8c4a509-5df2-47af-8567-5ddbd0ff0f84"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L3"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 4
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Angelfish - LEFT",
+                          "loopAnim": true,
+                          "__collapse": true
+                        },
+                        "id": "09f7e080-5281-4088-85b1-037eb81e04a8"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 9
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 13
+                          },
+                          "__collapse": true
+                        },
+                        "id": "89a12aaf-4c31-4157-a49d-a518b0ddb79e"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "a5029e40-13f1-4066-a8ad-0060d6426701"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 17
+                    }
+                  },
+                  "id": "3300fe7e-eb0e-40f0-ade3-76017b046176"
+                }
+              ]
+            },
+            "id": "a279d647-5661-4dc8-bf72-9d256acd4ad1"
+          }
+        ]
+      },
+      "id": "7acbda09-3029-415a-ad03-90366aa4d809"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "55"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 5
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "a20bbfc5-51ed-4b69-9609-e15aea70cd27"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 5.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "29900ba8-7a7b-4d70-8586-c648b9b35bd5"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "b1a222a6-e7ee-4c9d-977a-dd35a4cbd91d"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 14
+              },
+              "y": {
+                "type": "number",
+                "value": 1
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "97fc9e09-1082-4454-bff2-7f265a6fe1ab"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 6.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "27a65729-6523-4c8c-b54b-b4cabae4bf11"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Angelfish - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "5e36ba95-f16d-458a-b66a-4209e6660f4b"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 7
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "811a737e-3d39-4fbb-89a9-a6d1902e348c"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 4.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "019c9171-45de-4bb7-bd9f-c2ac16f065ca"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Angelfish - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "e4b8b671-8fb9-4c9a-8baa-66d73c6484d4"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 2
+              },
+              "y": {
+                "type": "number",
+                "value": 4
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "758a075c-f890-4abb-874e-aa649ad6dd8b"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "efed4d3f-604b-4747-9c68-299a7e972a29"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "a28d7892-d2f6-45a0-bdf0-789f34608821"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 12
+              },
+              "y": {
+                "type": "number",
+                "value": 6
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "4e663a31-5189-4f4f-bc12-8536bd966dad"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 7.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "10a1f446-8eee-4fe2-9c18-382f1bb8f1d6"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Angelfish - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "318c0ae4-d4c0-4322-b6a0-52cc70aae1dd"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 1
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "76884cb9-8f7f-4211-bb25-6a161b78fadf"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 4.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "b06f0df6-6b47-431c-bbd5-e7689365b68f"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "5831e364-a8c0-4cc7-b706-6654f47ac4ee"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 8
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "fa45522d-0dd8-4413-b5b2-3d24ffde96a3"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "4ad8e30d-46af-471d-a7b6-870751a7cfea"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Angelfish - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "7ad57336-a20a-41d5-aee0-4f51dc919645"
+          }
+        ],
+        "false": []
+      },
+      "id": "66e74bf0-bb59-429a-a634-82a80a2d05bb"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 8,
+  "y": 9,
+  "_index": 3
+}

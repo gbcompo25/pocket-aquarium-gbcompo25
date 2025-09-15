@@ -1,0 +1,23 @@
+{
+  "_resourceType": "trigger",
+  "id": "dc63f7ec-6f60-4413-b2d6-319e82018b03",
+  "name": "Left Wall",
+  "prefabId": "",
+  "x": 0,
+  "y": 0,
+  "symbol": "trigger_18",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 124,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "b5c97da2-dc78-464d-b65b-43ee0712f986"
+      },
+      "id": "d50a2a77-be75-4e37-8fb2-eb3babc07d9a"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 0
+}

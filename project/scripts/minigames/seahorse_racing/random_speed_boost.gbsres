@@ -1,0 +1,57 @@
+{
+  "_resourceType": "script",
+  "id": "d82b5da2-c658-4b08-a745-e680209b06b2",
+  "name": "Minigames/Seahorse Racing/Random Speed Boost",
+  "description": "",
+  "variables": {},
+  "actors": {
+    "0": {
+      "id": "0",
+      "name": "Racer"
+    }
+  },
+  "symbol": "script_16",
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "args": {
+        "actorId": "0",
+        "speed": 4,
+        "__collapse": true
+      },
+      "id": "d69e27ec-1b3d-497d-9896-f91545804bb1"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "824724ef-eb89-45f4-bec4-36e4003431f9",
+        "priority": "high",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0,
+        "__collapse": true
+      },
+      "id": "57e5d92c-a159-4ac7-a980-17fb6774ffa3"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.4,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "56b23392-c651-41e7-a267-154d2b8e86f5"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "args": {
+        "actorId": "0",
+        "speed": 3.1,
+        "__collapse": true
+      },
+      "id": "4fecbfa4-d2cf-4b9b-a79c-e7dad0c8bc9f"
+    }
+  ]
+}

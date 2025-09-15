@@ -1,0 +1,183 @@
+{
+  "_resourceType": "actor",
+  "id": "72ba3a86-201b-434f-8f5a-5cdea3c973ba",
+  "name": "Food Button",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "e83550fd-3ccd-4408-b3b2-20d573bdd8e2",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_27",
+  "script": [
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "L0",
+        "items": 2,
+        "option1": "Basic Food ($09$)",
+        "option2": "Fancy Food ($10$)",
+        "option3": "",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "__collapse": true,
+        "__label": "Basic or Fancy?"
+      },
+      "id": "68769ae3-8eff-47b2-9037-05c758969bd9"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true,
+        "__label": "Basic Food Feedin Time"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_PLAYER_SET_SPRITE",
+            "args": {
+              "spriteSheetId": "24c2131c-de99-4e82-b0a1-60d8d34bd1af"
+            },
+            "id": "316aff2f-6c86-40c6-9f28-8838c599ad65"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "9"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": true,
+              "__disableElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_PLAYER_SET_SPRITE",
+                  "args": {
+                    "spriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+                    "__collapse": true
+                  },
+                  "id": "e62bc24b-8213-4a18-ad40-0379af9f399f"
+                },
+                {
+                  "command": "EVENT_SET_INPUT_SCRIPT",
+                  "args": {
+                    "input": [
+                      "b"
+                    ],
+                    "override": true,
+                    "__scriptTabs": "press",
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_PLAYER_SET_SPRITE",
+                        "args": {
+                          "spriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+                          "__collapse": true
+                        },
+                        "id": "06dd6410-31b9-470e-ae83-f4a96b9eecd5"
+                      }
+                    ]
+                  },
+                  "id": "51b04cff-d339-484f-84ec-d28d7df2d3a3"
+                }
+              ],
+              "false": []
+            },
+            "id": "46a07e4c-0550-4ce3-8851-52dd514cf1ad"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "ne",
+                "valueA": {
+                  "type": "variable",
+                  "value": "9"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "7",
+                    "value": {
+                      "type": "true"
+                    }
+                  },
+                  "id": "6aa75fee-604a-4bd3-9791-e73820fc2bec"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "7",
+                    "value": {
+                      "type": "false"
+                    }
+                  },
+                  "id": "1af1f54a-f933-44c5-93ad-4cc1494ad939"
+                }
+              ]
+            },
+            "id": "804f5da0-73e2-4b98-859b-2004b361784b"
+          }
+        ],
+        "false": []
+      },
+      "id": "5487817d-7f18-42ec-8030-d9e16a45452e"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 1,
+  "y": 6,
+  "_index": 2
+}

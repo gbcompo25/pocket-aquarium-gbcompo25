@@ -1,0 +1,9 @@
+{
+  "_resourceType": "sound",
+  "id": "683bf308-e24e-44cd-b7b0-f0950e9f3d80",
+  "name": "GBFX2.sav",
+  "symbol": "sound_gbfx2_sav",
+  "filename": "GBFX2.sav",
+  "type": "fxhammer",
+  "numEffects": 60
+}

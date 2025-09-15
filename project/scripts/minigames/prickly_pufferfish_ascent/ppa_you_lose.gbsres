@@ -1,0 +1,161 @@
+{
+  "_resourceType": "script",
+  "id": "b5c97da2-dc78-464d-b65b-43ee0712f986",
+  "name": "Minigames/Prickly Pufferfish Ascent/PPA You Lose",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_19",
+  "script": [
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "f1558989-b11e-4a1c-820e-30d6b72b9b4d",
+        "priority": "high",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0,
+        "__collapse": true
+      },
+      "id": "d08c9119-5b5d-439d-b267-b74989aa9771"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "player",
+        "spriteStateId": "Puffed Up",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "2b0f0267-f668-4a0e-ad46-3014c0dd78bb"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Good try, but you\nneed more practice\nif you want true \nmastery of your\nspikes."
+        ],
+        "__section": "behavior",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "text",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true,
+        "__comment": false
+      },
+      "id": "ee086c4e-e878-447f-9ae8-f143ac2fcd13"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "82"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "bb64713f-4336-4ad0-8c42-bcfdce0b3620",
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "36fc8429-6fb3-4ef6-b44b-080ba4188316"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "dd9b52b0-0b41-4bbe-9481-0cf1c8685ceb"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+              "__collapse": true
+            },
+            "id": "48025efa-9347-4d3a-acfb-85cde4884e3a"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "17",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "ea28774b-07f5-47a1-bb5b-dd7713dc102a"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "044d6b73-451f-45f7-a6b8-992868c701d8",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "72fb916e-ca1f-4460-9c52-6450a0286d51"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+            "args": {
+              "actorId": "$self$",
+              "speed": 1,
+              "__collapse": true
+            },
+            "id": "7b961c56-6172-407b-acec-ed70a7b14194"
+          }
+        ]
+      },
+      "id": "240c30cb-6639-4a54-bed9-314d204fa282"
+    }
+  ]
+}

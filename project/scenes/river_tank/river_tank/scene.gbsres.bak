@@ -1,0 +1,133 @@
+{
+  "_resourceType": "scene",
+  "id": "27a5296f-186d-4bb2-9127-f48053571924",
+  "_index": 8,
+  "type": "TOPDOWN",
+  "name": "River Tank/River Tank",
+  "symbol": "scene_4",
+  "labelColor": "red",
+  "x": 72,
+  "y": 960,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "b5042ee6-2bba-4772-92fc-c6ae279fc572",
+  "tilesetId": "",
+  "paletteIds": [
+    "",
+    "",
+    "",
+    "default-bg-4"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true,
+        "__comment": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 16
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              }
+            },
+            "id": "90b2f835-795c-4fb2-beaa-17ba76090ece"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "7",
+              "value": {
+                "type": "false"
+              },
+              "__collapse": true
+            },
+            "id": "435bcb9e-e0b1-4956-86eb-60f9b8dc7cba"
+          },
+          {
+            "command": "EVENT_PLAYER_SET_SPRITE",
+            "args": {
+              "spriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde"
+            },
+            "id": "6ad1f327-d119-46f3-999d-7c8e7fe7da40"
+          }
+        ]
+      },
+      "id": "652fa9f3-ad2c-4e1a-8893-a6ffbe43daee"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "9",
+        "value": {
+          "type": "number",
+          "value": 5
+        },
+        "__collapse": true
+      },
+      "id": "6c68b14a-f3a4-4e57-9db4-5132a3e367f9"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "9"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "7",
+              "value": {
+                "type": "false"
+              }
+            },
+            "id": "9361cbcc-8138-47ad-a7e4-c69a94a1b054"
+          },
+          {
+            "command": "EVENT_PLAYER_SET_SPRITE",
+            "args": {
+              "spriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde"
+            },
+            "id": "f620b86e-6283-45fa-9d1f-28db33860236"
+          }
+        ],
+        "false": []
+      },
+      "id": "1f1ec9f2-bf80-46a9-91ee-f585ff4d52aa"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f15+002+0f!00f+0f6+00e+0f2+0012+0f2+0012+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+002+0f!00f+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f29+"
+}

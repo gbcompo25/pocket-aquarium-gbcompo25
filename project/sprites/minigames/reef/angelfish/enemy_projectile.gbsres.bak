@@ -1,0 +1,115 @@
+{
+  "_resourceType": "sprite",
+  "id": "92d15742-6c64-4abc-8113-286379a54f4d",
+  "name": "Minigames/Reef/AngelFish/Enemy Projectile",
+  "symbol": "sprite_minigames_reef_angel_8",
+  "numFrames": 0.5,
+  "filename": "Minigames/Reef/AngelFish/Enemy Projectile.png",
+  "checksum": "12b3748175f613a20e1c5fb77f6146de30828c9c",
+  "width": 8,
+  "height": 8,
+  "states": [
+    {
+      "id": "5e612a61-6211-4db7-9657-ac3cfda6772f",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d5a23aa1-1c78-4877-ad68-bbf29ba5ae66",
+          "frames": [
+            {
+              "id": "226783ca-bee2-44d2-9430-9ce7028b3c28",
+              "tiles": [
+                {
+                  "id": "389b81e1-9f28-4efe-aec2-02929589e226",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 7,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1baf0f08-2293-4158-85fd-b13054ea1bcf",
+          "frames": [
+            {
+              "id": "c77716c7-3fcf-4fa0-abfd-077aa89de7ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7f4f03cd-d091-4748-b12e-18adce9d48f4",
+          "frames": [
+            {
+              "id": "2dd9dd2a-c0cc-4817-8430-468f412233bc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f1edf3a6-0c5d-4874-b444-a91a4c2aa7c7",
+          "frames": [
+            {
+              "id": "8f04b8ab-6b9c-4e87-bb2b-599d61ff5040",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3128a5d6-d1b1-4b2f-be5f-773abccf0d02",
+          "frames": [
+            {
+              "id": "6748a53b-f035-43a0-bdab-404741c7be76",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a4b1152f-ca53-4bec-9098-4dc891d092d7",
+          "frames": [
+            {
+              "id": "e72f49c9-6efc-4407-9536-2fb64360c7ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0e15a286-6315-4a6d-873e-3de6b5661204",
+          "frames": [
+            {
+              "id": "4846ca4f-25d9-4675-bbcd-c62998eab4ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "18ebeb8c-e350-4719-8781-4e05b1df7a33",
+          "frames": [
+            {
+              "id": "f6e51ae1-a18c-4520-9669-b47c65b45336",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasWidth": 8,
+  "canvasHeight": 16,
+  "boundsX": -4,
+  "boundsY": -4,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

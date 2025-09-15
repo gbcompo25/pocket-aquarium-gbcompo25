@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "45edd06b-ce77-4147-a383-40ac84e75a8d",
+  "name": "Tanks/Pufferfish Bio",
+  "symbol": "bg_pufferfish_bio",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Tanks/Pufferfish Bio.png",
+  "tileColors": "0150+0021+015+00f+016+00e+016+00e+016+0065+013+0011+013c+",
+  "autoColor": false
+}

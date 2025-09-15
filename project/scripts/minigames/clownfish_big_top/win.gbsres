@@ -1,0 +1,166 @@
+{
+  "_resourceType": "script",
+  "id": "34495c00-0210-4441-bc49-dfe0613dd2a9",
+  "name": "Minigames/Clownfish Big Top/Win!",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_31",
+  "script": [
+    {
+      "command": "EVENT_TIMER_DISABLE",
+      "args": {
+        "timer": 1,
+        "__collapse": true
+      },
+      "id": "2f46d908-0dfe-4e68-8610-c839cfaf35c2"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Yay! We knew he\ncould do it!",
+          "You win!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "3c20c474-142c-48a6-855b-8f762d883fde"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "82"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "17",
+              "operation": "set",
+              "other": "val",
+              "vectorY": "V0",
+              "value": 5,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": false,
+              "__collapse": true
+            },
+            "id": "9d291bf5-51b2-4a13-8ba7-6a02fb0dac1c"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "bb64713f-4336-4ad0-8c42-bcfdce0b3620",
+              "__collapse": true
+            },
+            "id": "976be7c3-164e-4870-b41c-642e2357b601"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "c59ae790-47a0-4516-9434-a30cab7eb2fa",
+              "__collapse": true
+            },
+            "id": "b1a65b16-39b7-4f93-8a8b-2970f0fb9db4"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 8
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "c9503d33-8163-4c53-bf02-35f1d3bb751b"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "82",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "c6dc36b9-a475-4056-adb6-a16984646d08"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "c59ae790-47a0-4516-9434-a30cab7eb2fa",
+              "__collapse": true
+            },
+            "id": "1bc97bf0-ab2a-4b08-873f-25b486b27956"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "8c6f3c36-9b20-4227-8cc9-e003d49be2c6",
+              "__collapse": true
+            },
+            "id": "a5efe4d9-1280-418d-8aa0-19af737f9bfd"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "cbc6669b-7e74-485b-aa4b-df068d60a1d4",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "024d11bc-61e2-43e1-8c48-543bd5798063"
+          }
+        ]
+      },
+      "id": "00807986-a40a-497a-a9cf-5ad7e8d0138c"
+    }
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "_resourceType": "actor",
+  "id": "65f7b20a-3196-48e7-9f57-f4a958fbb1b5",
+  "name": "Blue Tang",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "61993aed-ea2b-47e7-964c-653206181840",
+  "prefabId": "",
+  "direction": "right",
+  "moveSpeed": 0.5,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_3",
+  "script": [
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "cc26d6c3-f596-4be9-8561-5dbf53429d68",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": -8,
+        "y": 8,
+        "directionType": "direction",
+        "otherActorId": "$self$",
+        "direction": "left",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 0,
+        "animSpeed": 15,
+        "lifeTime": 0.85,
+        "loopAnim": true,
+        "destroyOnHit": false,
+        "collisionGroup": "3",
+        "collisionMask": [],
+        "__label": "Bubbles on Click",
+        "__collapse": true
+      },
+      "id": "f6f05c41-8d11-45a0-b1e2-5c069c95d8e6"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.5,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "8c3a20f1-d07d-4a45-8511-2768662060d0"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "f29322ee-e5bb-4e4e-8761-d8e4077754cd",
+        "x": {
+          "type": "number",
+          "value": 10
+        },
+        "y": {
+          "type": "number",
+          "value": 13
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "12878510-a909-44a3-b2e9-47ea3a915f06"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "ff0463bb-6f02-4c59-ba26-9902aba7cde4"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "55"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "L1",
+                    "value": {
+                      "type": "rnd",
+                      "value": {
+                        "type": "number",
+                        "value": 4
+                      }
+                    },
+                    "__collapse": true
+                  },
+                  "id": "eb7468dd-4fba-4b05-b0f4-d54e783e9ebb"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L1"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 1
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Blue Tang - LEFT",
+                          "loopAnim": true,
+                          "__collapse": true
+                        },
+                        "id": "1c2350e1-d1e9-4fca-8041-3436951edef4"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 12
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "__collapse": true
+                        },
+                        "id": "2ab773bf-2989-4b17-ba83-1429b327438e"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "54aee765-598b-45d5-9064-3cf409d1d3aa"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L1"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 1
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 3
+                          },
+                          "__collapse": false
+                        },
+                        "id": "b7e2e2d5-0ea0-498a-a976-d2437f9feb82"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "e3c2a732-ab1c-49c3-af26-8f523027d1c6"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L1"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Blue Tang - LEFT",
+                          "loopAnim": true,
+                          "__collapse": true
+                        },
+                        "id": "305a7c52-601d-490f-83ff-697998b1b695"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 17
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 17
+                          },
+                          "__collapse": false
+                        },
+                        "id": "186a4ad7-1493-4568-a721-fe24442fd893"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "12cffdfc-396d-4d64-8b5e-5b2ebd14b916"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L1"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 4
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteStateId": "Blue Tang - LEFT",
+                          "loopAnim": true,
+                          "__collapse": true
+                        },
+                        "id": "f66af147-4d46-46ae-99c0-ccdb75e813cf"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_POSITION",
+                        "args": {
+                          "actorId": "$self$",
+                          "x": {
+                            "type": "number",
+                            "value": 11
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 11
+                          },
+                          "__collapse": false
+                        },
+                        "id": "3b37cd1c-c5be-4bcf-99b4-619ea951930d"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "88e08f78-3b98-4738-a586-d1d0467ca299"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "Blue Tang - LEFT",
+                    "loopAnim": true,
+                    "__collapse": true
+                  },
+                  "id": "48358290-4aef-44cc-bcf8-0e58e4cec71f"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 15
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 17
+                    },
+                    "__collapse": true
+                  },
+                  "id": "88d592ee-a814-46ae-a07c-bd4d3e5dcaf6"
+                }
+              ]
+            },
+            "id": "7aead10a-e16a-48ea-ade2-9e6010e64f42"
+          }
+        ]
+      },
+      "id": "eb7e16d1-5a1d-43f2-b086-0b22f43d5918"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "55"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 7
+              },
+              "y": {
+                "type": "number",
+                "value": 1
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "270b8763-5a10-4762-8d8e-b2e2d1b3c24d"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 4.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "e6f290cd-e251-4b67-9f72-b0cf6af6a58d"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "37f6fc5c-5210-4a85-8474-056e4a454cb8"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 16
+              },
+              "y": {
+                "type": "number",
+                "value": 5
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "e1aab740-f63c-4411-a58b-2a73e1c72307"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 3.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "f3ae94f8-6c86-4c1b-8edd-07bb2039cae1"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Blue Tang - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "996e9dd5-5668-43c7-9fff-290a4d3ba0fa"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 7
+              },
+              "y": {
+                "type": "number",
+                "value": 7
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "58581e78-540c-4358-b141-d659d78bf5ba"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 4.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "a3966ccb-3ada-41ce-a3a8-e9fa3734eaed"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Blue Tang - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "e4c0aba2-3b51-4d03-9372-7fab0d199ddb"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 1
+              },
+              "y": {
+                "type": "number",
+                "value": 4
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "2021dc2f-0d7f-4f17-a2f5-69f4a61bd3b1"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 4.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "ad86e9f4-726e-470a-9ca2-3c207e5b381b"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "9de83fdd-b892-4769-a0c4-fc99010d21c6"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 5
+              },
+              "y": {
+                "type": "number",
+                "value": 12
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "0c77f4da-c0af-4adf-aadd-5704dade7068"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 7.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "b01dc508-ffd1-4e58-a621-fb7738002ca3"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 17
+              },
+              "y": {
+                "type": "number",
+                "value": 1
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "7cca4f22-5708-4676-9c24-8c9382f6ac70"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "03c518f5-0236-41ec-9339-72ab93c2eb5c"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Blue Tang - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "141e5967-52bd-48a8-9e6b-cfb638f07af0"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 11
+              },
+              "y": {
+                "type": "number",
+                "value": 13
+              },
+              "moveType": "diagonal",
+              "useCollisions": false,
+              "__collapse": true
+            },
+            "id": "63dbf926-9452-45bf-8069-8158cfb06897"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 2.5,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "9e06ab18-cd1f-4ecb-a61b-5f2ee25407b7"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Blue Tang - LEFT",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "a339f003-7872-424e-94bf-9d55162b563c"
+          }
+        ],
+        "false": []
+      },
+      "id": "300a1d3c-3d59-44c4-8d24-9ccb8b5aaaa2"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 14,
+  "y": 13,
+  "_index": 1
+}

@@ -1,0 +1,88 @@
+{
+  "_resourceType": "scene",
+  "id": "f167786e-5e3e-498a-8ac0-93e6ca97f382",
+  "_index": 4,
+  "type": "POINTNCLICK",
+  "name": "Pet Store - Starter Tank Fish",
+  "symbol": "scene_0",
+  "x": 776,
+  "y": 240,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "06281e82-b6cd-4834-9d70-78bf5407534b",
+  "tilesetId": "",
+  "paletteIds": [
+    "dmg",
+    "68a07b32-b957-4c3b-9749-31ce95368ef2",
+    "default-bg-1"
+  ],
+  "spritePaletteIds": [
+    "50e505e0-ada3-4a68-b30c-7b928190e67c",
+    "",
+    "",
+    "",
+    "5252982c-aec2-472a-860c-9d352d41c58b",
+    "5252982c-aec2-472a-860c-9d352d41c58b"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "$00$",
+        "x": 3,
+        "y": 16,
+        "location": "background",
+        "__collapse": true
+      },
+      "id": "c2b52cd6-c6a0-42cd-9a83-bc070645540d"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "2",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "a4c5daa0-2028-49c1-b7bf-e928f1361bde"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 3
+              }
+            },
+            "id": "adfa2997-b42c-4241-ae77-6f1c104e0d19"
+          }
+        ]
+      },
+      "id": "a8ee3900-8ded-4c6d-a57c-1405cf89ad33"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

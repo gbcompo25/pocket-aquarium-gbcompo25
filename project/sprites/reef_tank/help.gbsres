@@ -1,0 +1,128 @@
+{
+  "_resourceType": "sprite",
+  "id": "709f53ed-077d-4263-8f08-1837f6317f10",
+  "name": "Reef Tank/Help",
+  "symbol": "sprite_reef_tank_help",
+  "numFrames": 1,
+  "filename": "Reef Tank/Help.png",
+  "checksum": "b1c6d1c44c609201f44126bd093f0a1354e8fc77",
+  "width": 16,
+  "height": 16,
+  "states": [
+    {
+      "id": "2fbb4b8e-9f84-4e8e-9e31-21527cd34129",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "4bb32e52-96a6-4776-8021-ae9249870426",
+          "frames": [
+            {
+              "id": "d0c311cd-98c7-4016-b605-4e5fc7900a81",
+              "tiles": [
+                {
+                  "id": "6649b9ec-d0de-4be9-af7c-f2ff9f1080b0",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "832464fd-1bb1-45f7-97da-b68aa59516da",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "421428c9-930c-4d42-93f4-022858bd7763",
+          "frames": [
+            {
+              "id": "7d1a981e-c6a7-49c1-9bd0-e9af1b899195",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f84b1a8f-f839-414d-a480-3b6728754648",
+          "frames": [
+            {
+              "id": "54793af6-bacf-4074-a2af-ac4ad77cecd3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ff69740-ae33-4746-b5e8-5971c2b58e68",
+          "frames": [
+            {
+              "id": "1dec6e9c-e666-45b7-a0a6-f7c3ccb8536a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b37ccdde-3c11-4bcc-ab87-4b6cca17c5f5",
+          "frames": [
+            {
+              "id": "51ce8aff-76fa-48c3-9088-3baa0a2b05ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7af2ae13-19c4-4b16-9847-2cc4ab75b4aa",
+          "frames": [
+            {
+              "id": "fcf67b27-c9e6-414b-a0b3-37aaeceb2366",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c4bc824f-eb53-4358-8a30-7f3e1f2e83a1",
+          "frames": [
+            {
+              "id": "c62ad185-6e6c-418e-91a1-91accee24096",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "53db413c-3614-4dda-80fc-63fd50721b1b",
+          "frames": [
+            {
+              "id": "6d474224-44c1-4e4b-bba5-0efef86c8932",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

@@ -1,0 +1,90 @@
+{
+  "_resourceType": "actor",
+  "id": "bccabebd-fbf8-4349-9c79-54cf04a73435",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "a45f823e-719c-4573-966d-6bcab03d61ec",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 255,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_37",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "not",
+          "value": {
+            "type": "variable",
+            "value": "11"
+          }
+        },
+        "__collapseElse": true,
+        "__disableElse": true,
+        "__label": "Not Fed",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_FRAME",
+            "args": {
+              "actorId": "$self$",
+              "frame": {
+                "type": "number",
+                "value": 2
+              }
+            },
+            "id": "2786391b-4b5b-4e68-b2c2-e2bb8a674d6e"
+          }
+        ],
+        "false": []
+      },
+      "id": "9f057ff2-2407-43b0-9fa9-2c34efb91724"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "11"
+        },
+        "__collapseElse": true,
+        "__label": "Fed",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_FRAME",
+            "args": {
+              "actorId": "$self$",
+              "frame": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "90b74a14-b109-4ab2-b1f1-e8b8255f642d"
+          }
+        ],
+        "false": []
+      },
+      "id": "7ff1aba3-f699-4509-800c-26b6a2615eb2"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 17,
+  "y": 10,
+  "_index": 2
+}

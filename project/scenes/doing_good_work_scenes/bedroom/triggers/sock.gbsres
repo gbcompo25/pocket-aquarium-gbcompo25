@@ -1,0 +1,109 @@
+{
+  "_resourceType": "trigger",
+  "id": "e69b4439-bd69-4151-929d-6aafae78b554",
+  "name": "Sock",
+  "prefabId": "",
+  "x": 1,
+  "y": 13,
+  "symbol": "trigger_9",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 3,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Bubble",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "c91fece9-0e8b-4721-bbec-c1489c29daf4"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "939282c4-1ba9-4fcc-8556-6c6d66f6b74b"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Stinky... I can't\nbelieve I used to\nstore money here",
+                "before I got my\npiggy bank!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 8,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 6,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "0f92f062-5548-4540-ac4e-a928e9bb48bc"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Bubble",
+              "loopAnim": true,
+              "__collapse": false
+            },
+            "id": "26096648-6f57-4bd6-96bf-7cd69fb866e0"
+          }
+        ]
+      },
+      "id": "63a13e25-bdf5-4a8e-9d0e-865d2b453295"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "c3a0d015-b147-4de7-a7ca-df8f2799e84e"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "",
+        "loopAnim": true,
+        "__collapse": false
+      },
+      "id": "8573e803-1688-400a-9e3e-d7aa5d3ca618"
+    }
+  ],
+  "_index": 6
+}

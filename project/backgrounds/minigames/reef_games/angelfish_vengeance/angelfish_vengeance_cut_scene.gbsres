@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "b86fa479-8b78-4905-ab1b-58457064d1eb",
+  "name": "Minigames/Reef Games/Angelfish Vengeance/Angelfish Vengeance Cut scene",
+  "symbol": "bg_minigames_reef_games_ang",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Minigames/Reef Games/Angelfish Vengeance/Angelfish Vengeance Cut scene.png",
+  "tileColors": "00!022+0012+022+0011+02!003+024+00c+02!003+024+00d+023+00!022+00!02!00c+023+00!022+00!02!00b+02!002+022+002+022+00b+02!002+022+002+022+00c+022+002+022+00e+022+002+022+00d+022+009e+",
+  "autoColor": false
+}

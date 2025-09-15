@@ -1,0 +1,52 @@
+{
+  "_resourceType": "settings",
+  "worldScrollX": 107.2727279663086,
+  "worldScrollY": 518.1818237304688,
+  "zoom": 245,
+  "navigatorSplitSizes": [
+    205,
+    30,
+    257,
+    366
+  ],
+  "showNavigator": true,
+  "showCollisions": true,
+  "showConnections": "selected",
+  "previewAsMono": false,
+  "showCollisionSlopeTiles": false,
+  "favoriteEvents": [
+    "EVENT_TEXT",
+    "EVENT_SWITCH_SCENE",
+    "EVENT_LAUNCH_PROJECTILE",
+    "EVENT_IF::EVENT_IF_VALUE"
+  ],
+  "debuggerEnabled": false,
+  "debuggerScriptType": "editor",
+  "debuggerVariablesFilter": "watched",
+  "debuggerCollapsedPanes": [
+    "breakpoints",
+    "state"
+  ],
+  "debuggerPauseOnScriptChanged": false,
+  "debuggerPauseOnWatchedVariableChanged": false,
+  "debuggerBreakpoints": [
+    {
+      "scriptEventId": "b95412d5-304a-497d-bb5b-8c1af46c8a68",
+      "context": {
+        "type": "entity",
+        "entityType": "actor",
+        "entityId": "2af8eea2-3ad7-43ae-9541-683ae293aea2",
+        "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+        "scriptKey": "script"
+      }
+    }
+  ],
+  "debuggerWatchedVariables": [
+    "0",
+    "82",
+    "18",
+    "40",
+    "17"
+  ],
+  "openBuildLogOnWarnings": true
+}

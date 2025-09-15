@@ -1,0 +1,295 @@
+{
+  "_resourceType": "scene",
+  "id": "84f3b5dc-3144-421d-a28d-42cadea348cc",
+  "_index": 22,
+  "type": "POINTNCLICK",
+  "name": "Reef Tank/Fish Details/Angelfish Details",
+  "symbol": "scene_2",
+  "labelColor": "blue",
+  "x": 488,
+  "y": 640,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "40cb0f0a-ad8a-4bc4-9714-ad702fbe99fb",
+  "tilesetId": "",
+  "paletteIds": [
+    "0594fd16-a759-43fd-9947-3e14b0337dbe",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "spritePaletteIds": [
+    "",
+    "7f3f2cb7-9a8e-4abb-bc5d-c215482755bb",
+    "36b5a23d-9f30-4eab-8a24-5824e4852f8c",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "18",
+        "operation": "set",
+        "other": "rnd",
+        "vectorY": "V0",
+        "value": "0",
+        "minValue": 1,
+        "maxValue": 3,
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "f08c4818-0b2d-442c-8747-565eb1160f79"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "15edf4ce-d14c-4698-adcb-4a3e3269f406"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "18"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "There are over 80 \ntypes of angelfish.\n",
+              "x": 0,
+              "y": 15,
+              "location": "background",
+              "__collapse": false
+            },
+            "id": "98ff6107-ec4a-4be1-b1b7-424c7fdddd57"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "An Emperor Angelfish\ncan claim territory\nup to 10,760 sq.ft.\n",
+                    "x": 0,
+                    "y": 15,
+                    "location": "background",
+                    "__collapse": false
+                  },
+                  "id": "b1ba5a53-df6e-467d-8f65-031f6b51009a"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "18"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT_DRAW",
+                        "args": {
+                          "text": "Emperor Angelfish \nchange patterns as \nthey age.",
+                          "x": 0,
+                          "y": 15,
+                          "location": "background",
+                          "__collapse": false
+                        },
+                        "id": "8b24e074-90dc-4bfa-8234-4cbb3f1915b0"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "",
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "96d5d137-9e90-4493-8eb0-f2638ccd9632"
+                      }
+                    ]
+                  },
+                  "id": "ee6ea1d4-be8c-4497-8b18-b7b5ed420f02"
+                }
+              ]
+            },
+            "id": "9f340d6a-6913-4fea-820a-33f36349af2e"
+          }
+        ]
+      },
+      "id": "200a3904-ab9f-4647-8bc1-ca21a3cdd9b8"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MUTE_CHANNEL",
+            "args": {
+              "channels": [
+                0,
+                1,
+                3,
+                2
+              ],
+              "__collapse": false
+            },
+            "id": "8f769c15-64f1-460a-a446-64a90a4aa9c6"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "4d1f9b49-22d8-469c-93aa-2d8fdc4e5d86"
+          }
+        ]
+      },
+      "id": "777ab62d-36c0-4c7e-8a3c-cbdf959a9d9e"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Click",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "307fdad9-c5c7-4947-acf0-c14379913cd7"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.8,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "a44782f9-06f3-4631-9aa8-785321f992e7"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "5ce449a1-6344-4747-9293-44d55b1c0731"
+          }
+        ]
+      },
+      "id": "8d3fce8d-2df2-413a-9ed8-640672619e3c"
+    },
+    {
+      "command": "EVENT_MUTE_CHANNEL",
+      "args": {
+        "channels": [
+          2,
+          0
+        ],
+        "__collapse": true
+      },
+      "id": "7d7b534f-939b-4155-97c2-1f268455cf06"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

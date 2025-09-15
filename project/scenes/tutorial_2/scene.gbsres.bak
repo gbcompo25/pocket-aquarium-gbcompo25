@@ -1,0 +1,94 @@
+{
+  "_resourceType": "scene",
+  "id": "a5da10a7-f81a-4301-88c8-79bb6cbf4aae",
+  "_index": 26,
+  "name": "Tutorial 2",
+  "backgroundId": "7bd578a4-bf4c-4282-bda8-51e48b99c038",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc",
+    "0c4340e8-6b71-4658-a5d4-28b778b218a2",
+    "ca0a0ca3-6095-4d9f-b027-4eb2f89524fc",
+    "809d00b2-d415-4f42-99a5-9a19cd46dec5",
+    "acf027ef-bb04-4ee0-88b0-86a55ccd377a",
+    "2ba4128f-41e2-4491-b18f-d77615c3116c",
+    "117b820f-687e-4482-8f63-afe75223f3ed",
+    "d9895f57-d8f3-4d0e-baf8-03376b2e0a5c"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_27",
+  "x": 528,
+  "y": 48,
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "9cd9b2ab-757e-4f0f-98c0-7d13963d04fc",
+        "__collapse": true
+      },
+      "id": "eb4c5316-5865-4eb1-9c2c-71b901a7da47"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "ab3f8ae4-c15b-4a34-a8df-b453df53332b"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "This is your room!\nHow cozy. You can\ncheck on your fish",
+          "by interacting\nwith the aquarium."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": false
+      },
+      "id": "76894f6c-dd72-4326-b72d-e2fe2135fc5c"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "ce027a66-cab6-43fc-8f40-c8f644e920f8",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "9e9bebe9-9a99-47e6-afb9-661e3871ec7d"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "autoFadeEventCollapse": true
+}

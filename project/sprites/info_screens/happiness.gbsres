@@ -1,0 +1,663 @@
+{
+  "_resourceType": "sprite",
+  "id": "47b06c00-fbc5-4d51-89a4-81260470d30f",
+  "name": "Info Screens/Happiness",
+  "symbol": "sprite_info_screens_happine",
+  "numFrames": 5,
+  "filename": "Info Screens/Happiness.png",
+  "checksum": "348dd167f65cc48bf6fc2c4d86e59cf0fb9db9ce",
+  "width": 80,
+  "height": 16,
+  "states": [
+    {
+      "id": "3802e9ac-3c2b-4738-baf1-a8ccb29f380a",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "c5af1a04-3ec3-4dda-a6a0-10519bfbe8b0",
+          "frames": [
+            {
+              "id": "dbf9cbfb-a5cf-41af-bca6-ac36622b6408",
+              "tiles": [
+                {
+                  "id": "5044d480-2e55-4560-b36f-7fe7cfcdf280",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                },
+                {
+                  "id": "30a99ea7-701c-4f9f-93dc-87ca6a8251e4",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e3d3609f-195b-45a1-ae51-853e0cc4b663",
+          "frames": [
+            {
+              "id": "04abbf4d-bffa-483c-b024-9547cdd02a42",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43bd9549-708d-403e-bd8a-6ca86d80870d",
+          "frames": [
+            {
+              "id": "5215ede0-4d76-4104-873e-01e89c5c93ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa3693db-6f24-4112-adfb-e5fe35e49418",
+          "frames": [
+            {
+              "id": "4267ac78-d99d-4309-9eb7-94f9cd0e2065",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d861022f-4e84-4067-b9ef-1afc97ef8d68",
+          "frames": [
+            {
+              "id": "c9341fb9-60ee-435f-b10f-1d5d38e197c2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b9e7d5c7-c547-47d8-acb1-6faa6daf2336",
+          "frames": [
+            {
+              "id": "10954696-f1d2-4c3b-84de-275d97822d9e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6b7efc29-f3ef-4039-8d66-f69225dd5772",
+          "frames": [
+            {
+              "id": "e1d9769d-ee98-43d9-b039-5e60cdb893ff",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f45189d-fdc1-4444-a16a-19db189d8e9e",
+          "frames": [
+            {
+              "id": "38221308-ec36-4fc5-b080-90a583a5bd78",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6ce7d21-c8bd-47cd-b4e0-fdd5bed921e4",
+      "name": "Happiness - 5",
+      "animations": [
+        {
+          "id": "bdbb9793-ee23-4659-bbe2-f740c3dcad90",
+          "frames": [
+            {
+              "id": "35a6ca0d-b5d3-447c-94c6-1cc90316f547",
+              "tiles": [
+                {
+                  "id": "bc01f398-7962-4e61-8c5e-0f0f0bd274fe",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 64,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                },
+                {
+                  "id": "dc63c1a9-80e5-43bd-b374-8a31d3cce673",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 72,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b9bcbf2f-cb01-4c5b-a82a-e29b78f283fa",
+          "frames": [
+            {
+              "id": "e1161d9a-b873-4186-8161-e1712b6da47c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ada0beb8-8935-4bce-986c-c781b22bc18a",
+          "frames": [
+            {
+              "id": "e245ef6c-e8e6-4f99-ae51-6a490b6bc957",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "731dd731-4eed-432f-add4-76a0d1291fff",
+          "frames": [
+            {
+              "id": "17ae126a-8a88-4a65-89b1-506e70c48a08",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea145915-0483-4009-bbc9-ebc1a440f836",
+          "frames": [
+            {
+              "id": "9728ab6e-5da0-4c68-933f-6eb13d6cd5e7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90a0f3bf-3c57-4efb-87a6-ddcf0ebfc4e9",
+          "frames": [
+            {
+              "id": "1446f974-c395-4bea-942a-c53c9fb443eb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "96c3856e-c6f6-4991-9caf-aaec0f2247f4",
+          "frames": [
+            {
+              "id": "a87137f6-0a04-4ec9-b05d-617858e1ea05",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d3f6be39-cc14-4cb9-8fd7-e6fba7c77507",
+          "frames": [
+            {
+              "id": "5e907a7a-de12-4ff6-bc05-7c02326a9559",
+              "tiles": []
+            }
+          ]
+        }
+      ],
+      "animationType": "fixed",
+      "flipLeft": true
+    },
+    {
+      "id": "af4441a5-e761-4daa-be50-59ac62dbadac",
+      "name": "Happiness - 4",
+      "animations": [
+        {
+          "id": "dbceed25-cfc5-42c5-8e33-f3b59114db7a",
+          "frames": [
+            {
+              "id": "6793fc33-629b-407b-a89a-1b0e5957ecce",
+              "tiles": [
+                {
+                  "id": "60211751-fc99-4b3b-8d02-58d28b98f6ac",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 48,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                },
+                {
+                  "id": "89217297-dba5-495d-8507-abae2590198e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 56,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "78fe2469-d0a0-408e-91f8-d8c60401aaae",
+          "frames": [
+            {
+              "id": "504bffda-965c-4c41-b43d-0b3fca1c5303",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0d6557a6-8cf9-4923-8ac2-3e5113832260",
+          "frames": [
+            {
+              "id": "7a1601a7-e6d0-4239-aa05-8730d1f37e2a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94344896-2fdf-45b6-a86a-b477c032d336",
+          "frames": [
+            {
+              "id": "61a3d3fc-a4ea-49e5-ab28-1f70c8025ded",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8213a4b6-f185-4b4f-a2d0-c66df6cd81c1",
+          "frames": [
+            {
+              "id": "81a44b1a-eb2a-4114-9192-a031bead1fe0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fa9f1d25-3cae-411e-a7c9-3c1872b258d2",
+          "frames": [
+            {
+              "id": "d1786773-b07a-47ce-945b-9eea9b89619c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7ce93597-c55d-40ee-af6d-97e5e722f7ca",
+          "frames": [
+            {
+              "id": "1a26d0cc-3ff4-438d-b4a0-7ec5f2108869",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "713f1fb9-ce0a-4cbc-af9d-9cb9c76de34e",
+          "frames": [
+            {
+              "id": "1eba9769-bcfe-449c-9633-ed553ffba7c4",
+              "tiles": []
+            }
+          ]
+        }
+      ],
+      "animationType": "fixed",
+      "flipLeft": true
+    },
+    {
+      "id": "ddc1931e-ccb4-44e6-a0a3-da4c9dc45654",
+      "name": "Happiness - 3",
+      "animations": [
+        {
+          "id": "87582d3f-e999-4e8d-bc50-957dd13fbeee",
+          "frames": [
+            {
+              "id": "c0b2e2e8-37d8-4450-9454-c053fbc48787",
+              "tiles": [
+                {
+                  "id": "5acdf16d-dbb5-4307-832b-dd0f23ac1beb",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                },
+                {
+                  "id": "5ff32428-2ec0-45a2-9039-9e1e48e01b09",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "592f56f1-e0c2-400a-9eaf-f06ec8be3fd9",
+          "frames": [
+            {
+              "id": "24d03e62-94f2-41fc-9eee-79a9167f5ddd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3633e9c-7f5e-4fb6-9b59-3b6ffe52c540",
+          "frames": [
+            {
+              "id": "403771f3-c5a8-46a9-8abe-55c3354b11aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2a32c817-7f3d-4e37-a376-6e4f246f5be3",
+          "frames": [
+            {
+              "id": "e8bd3f97-4bb3-45cb-89e9-9924db660830",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7abbe9e7-f6b7-4b37-a0ae-bf178303ba27",
+          "frames": [
+            {
+              "id": "cfa70827-0386-4466-bcbf-6b7f6826965c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5241655-874c-48b7-9202-55038e9d301d",
+          "frames": [
+            {
+              "id": "2a6f0f3b-43eb-4e80-9550-bd380939da0a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1ef710bf-644f-4986-82c1-a23ddb2aec08",
+          "frames": [
+            {
+              "id": "6d1d827e-e42c-4bd1-8fc0-a2847caf5bc1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6277877f-8165-4eec-85dc-d45263c1d38d",
+          "frames": [
+            {
+              "id": "1790e741-0590-4f8e-9291-61b9ba4e4f41",
+              "tiles": []
+            }
+          ]
+        }
+      ],
+      "animationType": "fixed",
+      "flipLeft": true
+    },
+    {
+      "id": "293842cd-6d8b-45ba-bfa5-f5d8f2f6cfb1",
+      "name": "Happiness - 2",
+      "animations": [
+        {
+          "id": "6118de57-6fb8-4696-aef9-c8d4df4cc972",
+          "frames": [
+            {
+              "id": "ac926468-68c8-429d-b7a3-5009545813e1",
+              "tiles": [
+                {
+                  "id": "4cb65fa5-ac46-468d-9c03-3088055fe68c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                },
+                {
+                  "id": "0a5f8e87-089f-4946-bf26-cb2c7e88d91e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "54d365c7-9d7a-46ed-9fc5-5eb5f3f48fa7",
+          "frames": [
+            {
+              "id": "7600b7a7-d197-443d-b613-c47f5e4ecac4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e53e9295-7245-4368-8cdd-02171edb4615",
+          "frames": [
+            {
+              "id": "c0e957f6-451d-406c-b139-666cca330f51",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aea02fdd-ebf4-4cc4-a69e-4e6834d17132",
+          "frames": [
+            {
+              "id": "bb14956b-ea37-4a51-9a9a-41c253795f88",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7fa5d21e-a79e-4f01-b7ef-ac5c41fda903",
+          "frames": [
+            {
+              "id": "23ad4707-d558-47d1-bc1d-bec5bd5527cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ade90e9f-105f-4920-a2b2-874179baddf9",
+          "frames": [
+            {
+              "id": "29e0fc07-a467-49ad-9ca1-4938350408bd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1661036c-4c46-4160-8f20-4e842bb89211",
+          "frames": [
+            {
+              "id": "7347daf1-6a03-48cc-a2b3-6cda4434743a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ef3fad4-a55d-453d-9f84-fc58ab5ab305",
+          "frames": [
+            {
+              "id": "d2f214fb-f5a5-4ef6-8a27-5067f2785167",
+              "tiles": []
+            }
+          ]
+        }
+      ],
+      "animationType": "fixed",
+      "flipLeft": true
+    },
+    {
+      "id": "3dad319f-0850-4308-9ecc-1c830d17aa62",
+      "name": "Happiness - 1",
+      "animations": [
+        {
+          "id": "82f5ea8c-0101-4cad-8b82-c9a03399214c",
+          "frames": [
+            {
+              "id": "176153ed-e245-4acf-8510-9f8a1e6066ae",
+              "tiles": [
+                {
+                  "id": "d50c85bd-5410-416a-b4b4-ecd7bec32809",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                },
+                {
+                  "id": "da07b821-3533-4198-9fb7-fd33330d784e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "45f7d85a-794b-4dd6-a093-ca18ed8b0481",
+          "frames": [
+            {
+              "id": "99a35c21-8555-48f4-aeda-6d87895f915d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9682d803-392f-4395-8a7e-477568c94aaf",
+          "frames": [
+            {
+              "id": "63df0ccb-53bf-4e42-bc62-236dc675495a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "25e38eb9-f001-4044-a3c7-1e9f1e740c82",
+          "frames": [
+            {
+              "id": "ae41d6e6-0461-45b0-b7fb-4b4fbadc4024",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "25d9f8db-e218-4997-a84b-0583c3fe462f",
+          "frames": [
+            {
+              "id": "aea92c3a-71e6-49a8-9945-daa3e6cbe9ee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6ac7be95-d7b8-4e8d-9686-a378e7e79b50",
+          "frames": [
+            {
+              "id": "b3f4a4b6-489c-4fab-9d9b-3511f8dbad76",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "95672d72-fc8a-49ca-a4b4-441e7a396dba",
+          "frames": [
+            {
+              "id": "66a86c0a-7779-43ae-92f2-8aad9d1b8e14",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ef926b3-5d6c-471d-9154-324e5ab42c93",
+          "frames": [
+            {
+              "id": "9b514a88-e957-4c8c-9ba5-dbd860c6c1cb",
+              "tiles": []
+            }
+          ]
+        }
+      ],
+      "animationType": "fixed",
+      "flipLeft": true
+    }
+  ],
+  "numTiles": 5,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

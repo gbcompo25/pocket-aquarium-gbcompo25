@@ -1,0 +1,75 @@
+{
+  "_resourceType": "scene",
+  "id": "648dc2e0-97d6-4218-a40b-85c327d2094e",
+  "_index": 6,
+  "name": "Clownfish Details",
+  "backgroundId": "cb85c459-8ba7-43cf-b30b-9acd4e1014d0",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "paletteIds": [
+    "ac6ba8ee-0395-489b-af61-604cecde3bea"
+  ],
+  "spritePaletteIds": [
+    null,
+    "94486947-8ec4-4d71-9504-eb1d3f1398ee"
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_7",
+  "x": 312,
+  "y": 584,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a",
+          "start",
+          "select"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "abd0474d-93c6-4b00-a37b-615d1b10ad3a"
+          }
+        ]
+      },
+      "id": "f0e7d7ef-8e43-451b-85b7-436ddb455b4b"
+    },
+    {
+      "command": "EVENT_MUTE_CHANNEL",
+      "args": {
+        "channels": [
+          2,
+          0
+        ]
+      },
+      "id": "87e62ac7-dc51-4294-ab10-4f6f48a7c25b"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde"
+}

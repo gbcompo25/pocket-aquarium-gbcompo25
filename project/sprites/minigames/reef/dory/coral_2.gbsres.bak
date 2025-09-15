@@ -1,0 +1,141 @@
+{
+  "_resourceType": "sprite",
+  "id": "e329cef8-19fe-4f92-986c-1f55adf270f9",
+  "name": "Minigames/Reef/Dory/Coral 2",
+  "symbol": "sprite_minigames_reef_coral_1",
+  "numFrames": 1,
+  "filename": "Minigames/Reef/Dory/Coral 2.png",
+  "checksum": "ce838fce74b3aa79bd5b9d9e14553ed30230088e",
+  "width": 16,
+  "height": 16,
+  "states": [
+    {
+      "id": "cfbe892d-6e9d-4a5b-93b8-0ca9e696b9b2",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "fdf21257-d450-4827-b74f-96d9bd534d32",
+          "frames": [
+            {
+              "id": "1ea42da8-cdc8-43dd-8726-c2e6085a661e",
+              "tiles": [
+                {
+                  "id": "992003c7-b30e-4a07-8bde-1e757f039a3c",
+                  "x": -4,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                },
+                {
+                  "id": "4fe9062e-1237-45d4-beae-8bbaa5db9b09",
+                  "x": 4,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                },
+                {
+                  "id": "a1d2da47-5507-4947-b844-d93bdd76e376",
+                  "x": 12,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f28a0b2b-bd08-47db-86d8-76923fd1396c",
+          "frames": [
+            {
+              "id": "fb818936-9023-4f99-b31a-6e21bd44f22a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "616b437c-fb50-4220-97b3-7c12da37a488",
+          "frames": [
+            {
+              "id": "6a625475-fec9-4e8f-aacd-38aefba6eb94",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0796ff7f-75f4-446f-ace7-344160ce54c8",
+          "frames": [
+            {
+              "id": "21cf7032-5457-4810-814d-ebb6ed05b025",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "21187a97-c9e9-460f-a4d5-3ef68821ed06",
+          "frames": [
+            {
+              "id": "f2490141-fabc-4ace-80aa-d55c0447897a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b89a6e56-73e5-48da-882d-3bcd400d351d",
+          "frames": [
+            {
+              "id": "3ed03836-fed8-4fc1-9a28-63e70ec90620",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd64bc52-a95c-4032-8b17-dd6badc69de4",
+          "frames": [
+            {
+              "id": "6dc165c0-adb2-4b9c-989c-4854d2defdd5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aad3ade4-f738-4bea-a0c5-00260eacba41",
+          "frames": [
+            {
+              "id": "f553ffc8-70af-4683-9872-06dc054a7009",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 3,
+  "canvasWidth": 24,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

@@ -1,0 +1,23 @@
+{
+  "_resourceType": "trigger",
+  "id": "1484f075-e5f5-44d6-97e7-b4c00e21d6e7",
+  "name": "Stage 4",
+  "prefabId": "",
+  "x": 0,
+  "y": 62,
+  "symbol": "trigger_47",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "17"
+      },
+      "id": "07fb4e0b-a4d3-4cee-bc58-8ef34685f1ea"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 17
+}

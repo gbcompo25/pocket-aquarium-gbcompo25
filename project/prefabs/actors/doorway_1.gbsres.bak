@@ -1,0 +1,29 @@
+{
+  "_resourceType": "actorPrefab",
+  "id": "35224c9e-b0de-4696-bea0-0acbaf38471c",
+  "name": "Doorway 1",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "a8ce2d21-6b40-47f3-9db1-98cde4603abb",
+  "moveSpeed": 1,
+  "animSpeed": 63,
+  "paletteId": "",
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_STOP_UPDATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": false
+      },
+      "id": "5f86a5ce-9182-4750-978e-60da67e5d83b"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "40cb0f0a-ad8a-4bc4-9714-ad702fbe99fb",
+  "name": "Tanks/Angelfish Bio",
+  "symbol": "bg_angelfish_bio",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "Tanks/Angelfish Bio.png",
+  "tileColors": "0150+0021+016+00e+016+00e+016+00e+016+0065+013+0011+013c+",
+  "autoColor": false
+}

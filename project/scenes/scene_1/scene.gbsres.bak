@@ -1,0 +1,50 @@
+{
+  "_resourceType": "scene",
+  "id": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+  "_index": 0,
+  "type": "ADVENTURE",
+  "name": "Scene 1",
+  "symbol": "scene_1",
+  "labelColor": "blue",
+  "x": 85,
+  "y": 43,
+  "width": 30,
+  "height": 18,
+  "backgroundId": "b6ce92c4-1226-4ae5-9955-153a0a745d9a",
+  "tilesetId": "",
+  "paletteIds": [
+    "50e505e0-ada3-4a68-b30c-7b928190e67c",
+    "dmg",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "default-bg-5"
+  ],
+  "spritePaletteIds": [
+    "dmg",
+    "dmg",
+    "default-sprite",
+    "default-bg-1",
+    "dmg",
+    "dmg",
+    "dmg",
+    "dmg"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d484dc95-2036-4e2a-89d8-9523b3d6d543",
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "b19b89ce-cdc2-4ade-9961-829afbd271f1"
+      },
+      "id": "d84abdf0-9db6-4338-bcb3-ef51da0750d8"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f1f+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f2+001c+0f3d+"
+}

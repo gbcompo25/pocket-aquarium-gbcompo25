@@ -1,0 +1,47 @@
+{
+  "_resourceType": "script",
+  "id": "32b8612a-ab59-4a0b-ac73-142942c279b0",
+  "name": "Minigames/Blue Tang Hideaway/BT Clean Up",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_7",
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "25",
+        "value": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "c9623591-a3ac-4d9d-a892-8cb608bf4c3d"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "27",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "9684d1fd-01ec-45c8-a16b-461f50591cf7"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "28",
+        "value": {
+          "type": "number",
+          "value": 0
+        },
+        "__collapse": true
+      },
+      "id": "d2192185-4908-42f8-8ad6-4213665867ae"
+    }
+  ]
+}

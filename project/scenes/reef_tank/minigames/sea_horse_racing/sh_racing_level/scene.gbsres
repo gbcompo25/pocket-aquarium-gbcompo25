@@ -1,0 +1,293 @@
+{
+  "_resourceType": "scene",
+  "id": "90a58b59-992e-47ca-9a91-595c5d785ed6",
+  "_index": 12,
+  "name": "Reef Tank/Minigames/Sea Horse Racing/SH Racing Level",
+  "backgroundId": "8d2c02e0-d683-4145-9063-93be0fe9cdc0",
+  "tilesetId": "",
+  "width": 123,
+  "height": 18,
+  "type": "PLATFORM",
+  "paletteIds": [
+    "37954ba4-8ebe-47b2-8b92-b50445a411e7",
+    "741d5d47-8c9f-446c-9ee5-f21efc660701"
+  ],
+  "spritePaletteIds": [
+    "4ee07b15-f7f4-401a-90ea-0aeb17abdd43",
+    "acf027ef-bb04-4ee0-88b0-86a55ccd377a"
+  ],
+  "collisions": "00269+0f!007a+0f!0078+0f7b+004ce+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_19",
+  "x": 672,
+  "y": 1584,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true,
+        "__comment": true
+      },
+      "id": "8747c87d-33c9-4813-9f56-4c482d00757c"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c3720c2c-3eb9-41ac-885d-e83f97c24207",
+        "__collapse": true
+      },
+      "id": "d41b3619-905d-4d21-a15a-151562b41a41"
+    },
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "3bb817c0-b560-469e-bc43-f472f54023eb",
+        "__collapse": true,
+        "__comment": true
+      },
+      "id": "7bb9dd0f-89b0-4b81-9878-b5d4e2bfbece"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "args": {
+        "actorId": "$self$",
+        "speed": 2.75,
+        "__collapse": true
+      },
+      "id": "7c15c1e6-14dc-4a5d-9219-31c74cb62bae"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "82"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__disableElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Welcome to the \nSeahorse Derby\nRaceway! ",
+                "Our seahorse has\nmade it to the\nfinal race. Cheer\nhim on!",
+                "Press the A or B\nbuttons to give\nhim a boost.",
+                "Be careful though,\nhe only has four\nboosts!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 5,
+              "maxHeight": 9,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 9,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "any",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "bfb199cf-9a1e-4956-bde3-0cc183c4873d"
+          }
+        ],
+        "false": []
+      },
+      "id": "d44cb6c3-6843-496e-b963-6ffd05d190ac"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "34",
+        "value": {
+          "type": "number",
+          "value": 4
+        },
+        "__collapse": true
+      },
+      "id": "e4dd7a67-8ee2-4656-a0df-923658b32ca0"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f9432b6a-c9d7-4060-9310-b27ae6e2636d",
+        "__collapse": true
+      },
+      "id": "bfdff2cb-98ae-48af-8ec2-48e61d3e3cd0"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "473cd84b-9f72-443d-a6a4-4e24ebecac0e",
+        "$actor[0]$": "45d7070d-8cc4-4bc0-a289-a47fcdf8508f",
+        "$actor[1]$": "fb7f9470-6ec0-464e-afa5-c5aa78667699",
+        "$actor[2]$": "fed45a7b-688f-454e-a2ad-7a543bcf5260",
+        "$actor[3]$": "4d7fd0cb-2aac-4faf-9d0c-5dacad142b6b",
+        "__collapse": true
+      },
+      "id": "4e9a76c0-8437-48bb-a5a9-9301997fde4a"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "lt",
+                "valueA": {
+                  "type": "variable",
+                  "value": "29"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 4
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 3.9375,
+                    "__collapse": false
+                  },
+                  "id": "d922d85c-7be6-4827-a712-399677e8366c"
+                },
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "e85a0034-51f5-4983-bd7c-3e6bdaa9d5d3",
+                    "priority": "high",
+                    "pitch": 4,
+                    "frequency": 200,
+                    "duration": 0.5,
+                    "wait": true,
+                    "effect": 0,
+                    "__collapse": false
+                  },
+                  "id": "fb85bb60-accf-46e6-934f-0a397f78a9a2"
+                },
+                {
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "29",
+                    "__collapse": true
+                  },
+                  "id": "6d9f1e57-eb0c-49ac-a0c2-f239302d1dbf"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": 0.5,
+                    "frames": 30,
+                    "__collapse": true
+                  },
+                  "id": "fa372222-3159-49f5-8eb2-4fbf95166fbe"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 3,
+                    "__collapse": true
+                  },
+                  "id": "7470d8ba-f41a-4984-b911-de367f796a71"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_SET_INPUT_SCRIPT",
+                  "args": {
+                    "input": [
+                      "b",
+                      "a"
+                    ],
+                    "override": true,
+                    "__scriptTabs": "press",
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_SOUND_PLAY_EFFECT",
+                        "args": {
+                          "type": "eb94bff5-5eb5-4980-9a02-b2d3381f48bc",
+                          "priority": "high",
+                          "pitch": 4,
+                          "frequency": 200,
+                          "duration": 0.5,
+                          "wait": true,
+                          "effect": 0,
+                          "__collapse": false
+                        },
+                        "id": "81af8093-a803-42c5-821c-7cb167de54c7"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "$self$",
+                          "emoteId": "3c769dca-51f3-426c-942f-71c4d3af6202",
+                          "__collapse": true
+                        },
+                        "id": "d3a11cbe-a938-4717-be61-b0bb035652f0"
+                      }
+                    ]
+                  },
+                  "id": "4f1ec9d5-51bc-4bc4-b7ac-86faf6db370c"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "$self$",
+                    "emoteId": "3c769dca-51f3-426c-942f-71c4d3af6202",
+                    "__collapse": true
+                  },
+                  "id": "3eb832c2-d50e-4758-a9fb-5501bc0968be"
+                }
+              ]
+            },
+            "id": "fd5b2773-ac30-4554-8938-9f676d1d98dc"
+          }
+        ]
+      },
+      "id": "1350623a-a0c1-43a5-ae19-31035e800292"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "blue",
+  "playerSpriteSheetId": "8dc349fa-fedd-41d5-9388-1f9f0dd0621d",
+  "autoFadeEventCollapse": true
+}

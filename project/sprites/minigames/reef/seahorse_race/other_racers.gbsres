@@ -1,0 +1,159 @@
+{
+  "_resourceType": "sprite",
+  "id": "beb4b68b-c184-41f7-9d87-86becd5fe9aa",
+  "name": "Minigames/Reef/Seahorse Race/Other Racers",
+  "symbol": "sprite_minigames_reef_seaho",
+  "numFrames": 2,
+  "filename": "Minigames/Reef/Seahorse Race/Other Racers.png",
+  "checksum": "bcc053a472a7479e19bb1080bab50726bfc39df1",
+  "width": 32,
+  "height": 16,
+  "states": [
+    {
+      "id": "1971e0cc-9481-4274-bd3a-73adcadf66e7",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "c0085650-a7de-449a-b437-2c6b19821e21",
+          "frames": [
+            {
+              "id": "050bf0af-8fc3-4b84-9614-b40335b067dc",
+              "tiles": [
+                {
+                  "id": "7ee22508-83ea-4518-875e-9f133e1068d0",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "afba6f11-dea7-4c9f-8992-4e0eaca78fad",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "336ab611-9fb7-4527-bff5-735436089395",
+              "tiles": [
+                {
+                  "id": "dbaa9f53-8523-4e42-b2ce-7b2a7f06e092",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "98fccf16-a820-4864-9e74-1c6a0472b1dc",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "411df32c-c579-4eee-a01e-a207a339cc23",
+          "frames": [
+            {
+              "id": "e53f2c65-76b2-4e5a-a8ea-8468c8a6602c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5c4a924a-ffc3-49b0-bfa0-744ab7ce94e7",
+          "frames": [
+            {
+              "id": "c1aff782-2396-4644-9dda-e35fe4bae5aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5babbba7-5870-4199-9b99-5ce226bac236",
+          "frames": [
+            {
+              "id": "80b3e504-27fe-4248-a8ee-490ba2e1d305",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8072c3e5-1844-4e66-a555-afcda15f6de0",
+          "frames": [
+            {
+              "id": "06292ee4-a018-4492-9210-a07b6f955b0d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "67ae76c1-6204-4f42-b3d2-1c458f00bc5a",
+          "frames": [
+            {
+              "id": "82d99677-2638-4aae-90bf-34a74c933fa4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d71654f-f80e-438d-8cbf-6f116acf23de",
+          "frames": [
+            {
+              "id": "a24461f2-3bb8-461e-8cee-0204cb6ed2b8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "04cfe359-527b-45c3-8da8-140785a32cbb",
+          "frames": [
+            {
+              "id": "2c445757-595b-402f-ab43-5cb009fd4fe6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

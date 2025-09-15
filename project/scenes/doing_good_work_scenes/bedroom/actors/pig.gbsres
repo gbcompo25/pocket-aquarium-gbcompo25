@@ -1,0 +1,54 @@
+{
+  "_resourceType": "actor",
+  "id": "ee997a7a-716c-427f-b3da-76334a9f3d6d",
+  "name": "Pig",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "f593d863-540b-4fe8-bd67-063242e49c0f",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_36",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Money:$00$\nBasic Food:$09$\nFancy Food:$10$\nTotal Days: $63$"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "06dd3eae-a1d2-4022-b961-b28a787b2d51"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 17,
+  "y": 10,
+  "_index": 2
+}

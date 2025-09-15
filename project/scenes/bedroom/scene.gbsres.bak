@@ -1,0 +1,118 @@
+{
+  "_resourceType": "scene",
+  "id": "c2e0b8ff-2dad-4348-a196-791c5839fe8f",
+  "_index": 2,
+  "name": "Bedroom",
+  "backgroundId": "f62154f6-3add-4ea3-8526-b189fee333c8",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [
+    ""
+  ],
+  "spritePaletteIds": [],
+  "collisions": "0f56+002+0f!003+0f2+003+0f9+00b+0f6+00e+0f6+00e+0f8+00c+0f9+00b+0f8+00c+0f6+00e+0f6+00d+0f7+00d+0f7+00c+0fe+002+0f31+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_3",
+  "x": 136,
+  "y": 232,
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "default-bg-1",
+        "__collapse": true
+      },
+      "id": "bec6ff32-fca2-4714-a049-25853e6fda3b"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "6df19eb5-64c7-497c-a90a-ccf7aa6be1de"
+      },
+      "id": "a38d8fc0-c408-48bf-aefc-63d34f07331e"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "$00$",
+        "x": 3,
+        "y": 16,
+        "location": "background"
+      },
+      "id": "8bbbbc42-b516-480e-80da-02900180e704"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "select"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "You have $$00$,\n$09$ Basic Food,"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "4b5bd362-5504-4d22-94f3-9f66bf7a82ae"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "$10$ Fancy Food,\nand $08$ Tickets."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "fb6fa8fe-cf54-44d7-a158-736520859d73"
+          }
+        ]
+      },
+      "id": "c50c7adc-c810-46a3-8711-57302135fcf7"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "cad67a05-0ef7-45f0-909f-dc7b0c6d076b",
+  "autoFadeEventCollapse": true
+}

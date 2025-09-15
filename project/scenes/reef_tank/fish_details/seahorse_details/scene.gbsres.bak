@@ -1,0 +1,295 @@
+{
+  "_resourceType": "scene",
+  "id": "2dd68066-6590-4edd-b621-1ff0086a72f2",
+  "_index": 23,
+  "type": "POINTNCLICK",
+  "name": "Reef Tank/Fish Details/Seahorse Details",
+  "symbol": "scene_10",
+  "labelColor": "blue",
+  "x": 664,
+  "y": 640,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "a20dcff5-1bda-4921-9e03-ea6e8f752bbf",
+  "tilesetId": "",
+  "paletteIds": [
+    "4ee07b15-f7f4-401a-90ea-0aeb17abdd43",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    "default-bg-4"
+  ],
+  "spritePaletteIds": [
+    "",
+    "7f3f2cb7-9a8e-4abb-bc5d-c215482755bb",
+    "36b5a23d-9f30-4eab-8a24-5824e4852f8c",
+    "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+    null,
+    null,
+    null,
+    "4e13ad7b-1e0b-41b5-aec7-2076ce150eba"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "d28c64bd-9333-4f98-9f87-e3670f556fde",
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "c9e31b45-0ee0-4446-957f-f2e39fdc4dd6",
+        "__collapse": true
+      },
+      "id": "4d2e1ac0-338d-4380-bc00-913a94b0b3ad"
+    },
+    {
+      "command": "EVENT_VARIABLE_MATH",
+      "args": {
+        "vectorX": "18",
+        "operation": "set",
+        "other": "rnd",
+        "vectorY": "V0",
+        "value": "0",
+        "minValue": 1,
+        "maxValue": 3,
+        "clamp": false,
+        "__collapse": true
+      },
+      "id": "656e7d2b-aa97-48c0-af0a-8e9f04b77aaa"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "18"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "Seahorses are ambush\npredators, eating\nsmall prey whole.",
+              "x": 0,
+              "y": 15,
+              "location": "background",
+              "__collapse": false
+            },
+            "id": "219feffb-6e3c-4aa3-97ea-5fb173e8b4c1"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "Seahorses use a gas\npocket called a swim\nbladder to swim up.",
+                    "x": 0,
+                    "y": 15,
+                    "location": "background",
+                    "__collapse": false
+                  },
+                  "id": "d177d0e9-c781-4068-991c-87fe75061067"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "18"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 3
+                      }
+                    },
+                    "__collapseElse": false,
+                    "__disableElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT_DRAW",
+                        "args": {
+                          "text": "Baby seahorses link\ntheir tails to stay\ntogether.",
+                          "x": 0,
+                          "y": 15,
+                          "location": "background",
+                          "__collapse": false
+                        },
+                        "id": "8c6bcd0f-17d3-4091-a2d5-4f25318b2356"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": "",
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "80e28e25-7d7a-437e-be3e-11ac2442c84f"
+                      }
+                    ]
+                  },
+                  "id": "dae32945-802c-491b-92db-8121d06ea5fc"
+                }
+              ]
+            },
+            "id": "3980cc8e-88c8-484c-be50-1e657e24bbbf"
+          }
+        ]
+      },
+      "id": "fff19dfe-6fbf-47b3-b1d1-1b5080c2aa72"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MUTE_CHANNEL",
+            "args": {
+              "channels": [
+                0,
+                1,
+                3,
+                2
+              ],
+              "__collapse": true
+            },
+            "id": "9c7217e4-4f32-43d1-a707-cbf426856392"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21eb623c-4253-41da-8c11-a4ae5c5d6223",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 8
+              },
+              "direction": "",
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "366732db-4f08-4a11-8fcd-fd032c138845"
+          }
+        ]
+      },
+      "id": "ca5a6245-9fc2-4f8d-80a8-73cd51ae3a23"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Click",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "402c8abd-e463-49eb-a0ff-2e470da01b4a"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.8,
+              "frames": 30,
+              "__collapse": true
+            },
+            "id": "c1148d5b-f0c4-4de2-8119-5a070f52a98b"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "64473c02-6f06-43d6-9e89-0fed6a5b461f"
+          }
+        ]
+      },
+      "id": "1c0adfe1-cd29-427d-a08c-ed069443177c"
+    },
+    {
+      "command": "EVENT_MUTE_CHANNEL",
+      "args": {
+        "channels": [
+          2,
+          0
+        ],
+        "__collapse": true
+      },
+      "id": "29f2693b-4cf4-4f17-842a-c29d7fe3f878"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

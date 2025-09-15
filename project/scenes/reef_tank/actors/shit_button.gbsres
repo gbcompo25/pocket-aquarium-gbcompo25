@@ -1,0 +1,147 @@
+{
+  "_resourceType": "actor",
+  "id": "010f7403-60a5-47b3-aafb-5ca1d907af45",
+  "name": "Shit button",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "88311b3c-e213-4698-a0fa-af00f1dc55f3",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_44",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "510"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_FADE_OUT",
+            "args": {
+              "speed": 2,
+              "__collapse": true
+            },
+            "id": "1dbdff45-b45a-48dc-b26e-b80e3f845172"
+          },
+          {
+            "command": "EVENT_PALETTE_SET_BACKGROUND",
+            "args": {
+              "palette0": "restore",
+              "palette1": "restore",
+              "palette2": "restore",
+              "palette3": "restore",
+              "palette4": "restore",
+              "palette5": "restore",
+              "palette6": "restore",
+              "palette7": "restore",
+              "__collapse": true
+            },
+            "id": "84c3edd3-28c6-40fa-a00f-efa3add63c75"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": "2",
+              "__collapse": true
+            },
+            "id": "711ca44d-8ad5-410f-abe4-82676a0d397e"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "510",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "dfac90dc-22b3-40b7-a970-55a2b87600a9"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "The tank is clean\nnow!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "ae5ef637-cae9-4513-840a-00b7b80a08e6"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "The tank is \nalready clean!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "779dc1df-2e0b-4bd3-a040-bfb89e7fe4a4"
+          }
+        ]
+      },
+      "id": "234d23cc-ca8e-405e-8609-d3d4e8e86d16"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 3,
+  "y": 2,
+  "_index": 7
+}
